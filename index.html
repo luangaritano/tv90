@@ -140,6 +140,10 @@
   body.m-tv .tvdica { display: block; position: fixed; left: 0; right: 0; bottom: 2vh; text-align: center; color: #cfc6bb;
     font-size: 2.2vh; text-shadow: 0 0 6px #000; transition: opacity .6s; z-index: 30; pointer-events: none; }
   body.m-tv #guide .tabs span.foco { outline: .35vh solid #fff; }
+  /* anúncio do YouTube rodando: mostra o player inteiro e deixa tocar em "Pular anúncio" */
+  body.anuncio #clique { pointer-events: none; }
+  body.anuncio #player { transform: none; }
+  body.anuncio .scan, body.anuncio .flicker, body.anuncio .vignette { opacity: .35; }
 </style>
 </head>
 <body>
@@ -351,18 +355,35 @@ async function sintonizar() {
 // Vigia: se o vídeo não começar (autoplay bloqueado, rede lenta, erro), tenta destravar e avisa na tela.
 let vigia = 0, ultimoErro = null, jaTocou = false;
 function aviso(txt) { const a = $('#aviso'); a.textContent = txt || ''; a.style.display = txt ? 'block' : 'none'; }
+// anúncio: o player diz "não começou" (-1) mas já está carregando conteúdo
+const emAnuncio = () => player.getPlayerState && player.getPlayerState() === -1 && (player.getVideoLoadedFraction() || 0) > 0;
+let pollAnuncio = 0;
+function modoAnuncio(meu) {
+  chiado(false); aviso(''); document.body.classList.add('anuncio');
+  clearInterval(pollAnuncio);
+  pollAnuncio = setInterval(() => {
+    const st = player.getPlayerState();
+    if (meu !== sintonia || !ligada || st === YT.PlayerState.PLAYING || st === YT.PlayerState.ENDED) {
+      clearInterval(pollAnuncio); document.body.classList.remove('anuncio');
+    }
+  }, 1000);
+}
 function vigiar(meu) {
-  clearTimeout(vigia); ultimoErro = null; aviso('');
+  clearTimeout(vigia); clearInterval(pollAnuncio); document.body.classList.remove('anuncio');
+  ultimoErro = null; aviso('');
   const tocando = () => player.getPlayerState && player.getPlayerState() === YT.PlayerState.PLAYING;
   vigia = setTimeout(() => {
     if (meu !== sintonia || !ligada || tocando()) return;
+    if (emAnuncio()) return modoAnuncio(meu);
     player.playVideo();                                  // 1ª tentativa: só mandar tocar
     vigia = setTimeout(() => {
       if (meu !== sintonia || !ligada || tocando()) return;
+      if (emAnuncio()) return modoAnuncio(meu);
       player.mute(); player.playVideo();                 // 2ª: navegador costuma liberar autoplay sem som
       vigia = setTimeout(() => {
         if (meu !== sintonia || !ligada) return;
         if (tocando()) { if (!mudo) aviso('O navegador bloqueou o som — clique na tela para ativar'); return; }
+        if (emAnuncio()) return modoAnuncio(meu);
         const est = player.getPlayerState ? player.getPlayerState() : '?';
         // vídeo que nunca começa (bloqueado sem avisar erro): pula sozinho para o próximo item
         if ((est === -1 || est === 5) && atual && jaTocou) {   // só se o autoplay já funcionou antes (senão é bloqueio do navegador)
