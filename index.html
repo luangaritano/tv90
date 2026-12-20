@@ -254,10 +254,10 @@ function posicao(canal, agora = Date.now()) {
   if (canal.faixas) {
     const fx = faixaEm(canal, agora); if (!fx) return null;
     faixa = fx.f; fimFaixa = fx.fim;
-    itens = faixa.itens.filter(ok);
+    itens = faixa.itens;
     abs = diaIdx(fx.ini) * ((fx.fim - fx.ini) / 1000) + (agora - fx.ini) / 1000 + aj;
   } else {
-    itens = canal.itens.filter(ok);
+    itens = canal.itens;
     abs = (agora - meiaNoite(agora)) / 1000 + aj;
   }
   const total = itens.reduce((s, it) => s + it.dur, 0);
@@ -326,8 +326,13 @@ function nomeItem(it, ep) { return it.serie ? `${series[it.serie].titulo} – ep
 async function sintonizar() {
   if (!ligada || !ready) return;
   const meu = ++sintonia;
-  const p = posicao(canais[idx]);
-  if (!p) { chiado(true); return; }
+  let p = posicao(canais[idx]);
+  // item marcado como indisponível nesta sessão: adianta o relógio do canal até o próximo (sem mexer na sequência)
+  for (let n = 0; p && !ok(p.item) && n < 60; n++) {
+    ajuste[canais[idx].numero] = (ajuste[canais[idx].numero] || 0) + (p.item.dur - p.offset) + 0.5;
+    p = posicao(canais[idx]);
+  }
+  if (!p || !ok(p.item)) { chiado(true); return; }
   let vid = p.item.id;
   if (p.item.serie) {
     const e = await episodio(p.item.serie, p.ep);

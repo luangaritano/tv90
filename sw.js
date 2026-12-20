@@ -1,5 +1,5 @@
 // TV 90 — service worker: rede primeiro (pega atualizações), cache como reserva para abrir rápido/offline do app
-const CACHE = 'tv90-v4';
+const CACHE = 'tv90-v5';
 const BASE = ['./', 'index.html', 'grade.json', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(BASE)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => {
