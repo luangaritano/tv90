@@ -344,7 +344,7 @@ async function sintonizar() {
 }
 
 // Vigia: se o vídeo não começar (autoplay bloqueado, rede lenta, erro), tenta destravar e avisa na tela.
-let vigia = 0, ultimoErro = null;
+let vigia = 0, ultimoErro = null, jaTocou = false;
 function aviso(txt) { const a = $('#aviso'); a.textContent = txt || ''; a.style.display = txt ? 'block' : 'none'; }
 function vigiar(meu) {
   clearTimeout(vigia); ultimoErro = null; aviso('');
@@ -359,6 +359,12 @@ function vigiar(meu) {
         if (meu !== sintonia || !ligada) return;
         if (tocando()) { if (!mudo) aviso('O navegador bloqueou o som — clique na tela para ativar'); return; }
         const est = player.getPlayerState ? player.getPlayerState() : '?';
+        // vídeo que nunca começa (bloqueado sem avisar erro): pula sozinho para o próximo item
+        if ((est === -1 || est === 5) && atual && jaTocou) {   // só se o autoplay já funcionou antes (senão é bloqueio do navegador)
+          console.warn('Vídeo não começou, pulando:', atual.vid, atual.item.titulo);
+          if (atual.item.serie) return pular();
+          ruins.add(atual.item.id); chiado(true); return setTimeout(() => { chiado(false); sintonizar(); }, 700);
+        }
         aviso(`Sem sinal (estado ${est}${ultimoErro ? ', erro ' + ultimoErro : ''}) — clique na tela para tentar de novo`);
       }, 4000);
     }, 3000);
@@ -391,7 +397,7 @@ window.onYouTubeIframeAPIReady = () => {
     events: {
       onReady: () => { ready = true; if (ligada) sintonizar(); },
       onStateChange: e => {
-        if (e.data === YT.PlayerState.PLAYING) chiado(false);
+        if (e.data === YT.PlayerState.PLAYING) { chiado(false); jaTocou = true; }
         if (e.data === YT.PlayerState.BUFFERING) setTimeout(() => {
           if (player.getPlayerState && player.getPlayerState() === YT.PlayerState.BUFFERING) chiado(true);
         }, 600);
