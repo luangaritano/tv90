@@ -380,6 +380,8 @@ function cliqueTela() {
   aviso('');
   if (player.getPlayerState() === YT.PlayerState.PLAYING) { mudo = false; aplicarVolume(); return; }
   player.playVideo(); setTimeout(aplicarVolume, 300);
+  // depois de um toque o navegador já libera o vídeo: se mesmo assim não começar, o vídeo está bloqueado e a vigia pula
+  jaTocou = true; vigiar(sintonia);
 }
 
 // Vídeo acabou (ou falhou) antes do que a grade dizia: adianta este canal até o próximo item.
