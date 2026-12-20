@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#15100c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="TV 90">
+<!-- o YouTube exige Referer nos embeds (sem ele dá erro 152/153) -->
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>TV 90</title>
+<style>
+  :root { --osd: #7dff6a; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: #1a1410; color: #eee;
+    font-family: "Courier New", ui-monospace, monospace; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; gap: 28px;
+    background: radial-gradient(ellipse at 50% 30%, #3a2a1e 0%, #15100c 70%); }
+
+  /* ---------- Gabinete da TV ---------- */
+  .tv { position: relative; width: min(78vw, 132vh); aspect-ratio: 4 / 3.35;
+    background: linear-gradient(160deg, #4a4540 0%, #2b2825 55%, #1d1b19 100%);
+    border-radius: 28px; padding: 3.2% 3.2% 9% 3.2%;
+    box-shadow: 0 30px 60px rgba(0,0,0,.6), inset 0 2px 0 rgba(255,255,255,.08), inset 0 -6px 12px rgba(0,0,0,.5); }
+  .bezel { position: relative; width: 100%; height: 100%; background: #0b0b0b;
+    border-radius: 22px; padding: 2.2%; box-shadow: inset 0 0 25px #000; }
+  .screen { position: relative; width: 100%; height: 100%; overflow: hidden;
+    border-radius: 18% / 14%; background: #000; }
+  #player, #player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  /* esconde título/branding do YouTube cortando as bordas */
+  #player { transform: scale(1.18); transform-origin: 50% 50%; }
+
+  .fx { position: absolute; inset: 0; pointer-events: none; border-radius: inherit; }
+  .scan { background: repeating-linear-gradient(to bottom, rgba(0,0,0,.28) 0 1px, transparent 1px 3px);
+    mix-blend-mode: multiply; }
+  .vignette { box-shadow: inset 0 0 90px 30px rgba(0,0,0,.85); }
+  .glare { background: radial-gradient(ellipse at 30% 18%, rgba(255,255,255,.10), transparent 45%); }
+  .flicker { animation: flick .12s infinite; background: rgba(255,255,255,.015); }
+  @keyframes flick { 50% { opacity: .4; } }
+
+  #static { position: absolute; inset: 0; width: 100%; height: 100%; display: none; image-rendering: pixelated; }
+  #off { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center;
+    justify-content: center; gap: 18px; background: #050505; z-index: 5; }
+  #off button { font: inherit; font-size: clamp(14px, 2vw, 22px); letter-spacing: 3px; padding: 14px 28px;
+    background: #111; color: var(--osd); border: 2px solid var(--osd); border-radius: 6px; cursor: pointer; }
+  #off button:hover { background: var(--osd); color: #000; }
+  #off small { color: #777; font-size: 13px; text-align: center; line-height: 1.6; }
+
+  .osd { position: absolute; color: var(--osd); text-shadow: 0 0 6px rgba(125,255,106,.8), 2px 2px 0 #000;
+    font-weight: bold; pointer-events: none; z-index: 4; }
+  #osdCh { top: 7%; right: 9%; font-size: clamp(22px, 4.2vw, 54px); display: none; }
+  #osdVol { bottom: 10%; left: 50%; transform: translateX(-50%); font-size: clamp(12px, 1.6vw, 20px); display: none; white-space: pre; }
+  #info { position: absolute; left: 7%; right: 7%; bottom: 7%; z-index: 4; display: none; pointer-events: none;
+    background: rgba(0,0,30,.78); border: 2px solid #8fa8ff; padding: 10px 14px; font-size: clamp(11px, 1.35vw, 17px);
+    line-height: 1.5; color: #fff; text-shadow: 1px 1px 0 #000; }
+  #info b { color: #ffe36a; }
+  #info .bar { height: 6px; background: #334; margin-top: 6px; }
+  #info .bar i { display: block; height: 100%; background: #ffe36a; }
+
+  #guide { position: absolute; inset: 6% 7%; z-index: 6; display: none; background: rgba(0,0,60,.92);
+    border: 3px solid #8fa8ff; padding: 14px 18px; overflow: auto; font-size: clamp(11px, 1.3vw, 16px); }
+  #guide h2 { margin: 0 0 8px; color: #ffe36a; font-size: 1.2em; letter-spacing: 2px; }
+  #guide .row { display: grid; grid-template-columns: 5.5em 1fr; gap: 6px; padding: 2px 0; }
+  #guide .now { background: #ffe36a; color: #000; }
+  #guide .tabs { margin-bottom: 8px; display: flex; flex-wrap: wrap; gap: 6px; }
+  #guide .tabs span { padding: 2px 8px; border: 1px solid #8fa8ff; cursor: pointer; }
+  #guide .tabs span.sel { background: #8fa8ff; color: #000; }
+
+  /* ---------- painel inferior da TV ---------- */
+  .panel { position: absolute; left: 3.2%; right: 3.2%; bottom: 1.6%; height: 6%;
+    display: flex; align-items: center; justify-content: space-between; padding: 0 2%; }
+  .brand { color: #b9b2a8; letter-spacing: 6px; font-size: clamp(10px, 1.4vw, 16px); font-weight: bold; }
+  .grill { flex: 1; height: 55%; margin: 0 4%;
+    background: repeating-linear-gradient(90deg, #151311 0 3px, #2e2a27 3px 6px); border-radius: 4px; }
+  .led { width: 10px; height: 10px; border-radius: 50%; background: #300; box-shadow: inset 0 0 2px #000; }
+  .led.on { background: #ff3b2f; box-shadow: 0 0 8px #ff3b2f; }
+
+  /* ---------- controle remoto ---------- */
+  .remote { width: 150px; padding: 18px 14px 26px; border-radius: 36px 36px 46px 46px;
+    background: linear-gradient(180deg, #2c2c2c, #151515); box-shadow: 0 20px 40px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.1);
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 9px; user-select: none; }
+  .remote button { font: inherit; font-size: 13px; height: 34px; border-radius: 10px; border: 0; cursor: pointer;
+    background: #3d3d3d; color: #ddd; box-shadow: 0 3px 0 #0b0b0b; }
+  .remote button:active { transform: translateY(2px); box-shadow: 0 1px 0 #0b0b0b; }
+  .remote .pw { background: #b0221a; color: #fff; grid-column: 3; }
+  .remote .wide { grid-column: span 3; }
+  .remote .ch { background: #2b4a8a; }
+  .remote .lbl { grid-column: span 3; text-align: center; color: #888; font-size: 10px; letter-spacing: 2px; margin-top: 4px; }
+  @media (max-width: 900px) { body.m-pc .remote { display: none; } }
+
+  /* ---------- barra de controle (celular) e dica (TV) ---------- */
+  .mbar, .tvdica { display: none; }
+  .mbar button { font: inherit; border: 0; border-radius: 12px; background: #2f2c29; color: #eee;
+    box-shadow: 0 3px 0 #0b0b0b; font-size: 15px; min-height: 48px; cursor: pointer; touch-action: manipulation; }
+  .mbar button:active { transform: translateY(2px); box-shadow: 0 1px 0 #0b0b0b; }
+  .mbar .pw { background: #b0221a; } .mbar .ch { background: #2b4a8a; font-size: 20px; }
+  .mbar .chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 2px; }
+  .mbar .chips button { flex: none; padding: 0 14px; min-height: 40px; font-size: 13px; background: #23201d; }
+  .mbar .chips button.sel { background: var(--osd); color: #000; }
+
+  /* ---------- modo CELULAR ---------- */
+  body.m-mobile { flex-direction: column; justify-content: flex-start; gap: 0; height: 100dvh;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+    overscroll-behavior: none; touch-action: none; -webkit-user-select: none; user-select: none; }
+  body.m-mobile .remote, body.m-mobile .panel { display: none; }
+  body.m-mobile .tv { width: 100%; aspect-ratio: 4 / 3; padding: 8px; border-radius: 0 0 18px 18px; flex: none; }
+  body.m-mobile .bezel { border-radius: 14px; padding: 6px; }
+  body.m-mobile .screen { border-radius: 10% / 8%; }
+  body.m-mobile #off small { display: none; }
+  body.m-mobile .mbar { display: grid; gap: 10px; padding: 14px; width: 100%; flex: 1; align-content: start;
+    grid-template-columns: repeat(3, 1fr); touch-action: manipulation; }
+  body.m-mobile .mbar .chips { grid-column: 1 / -1; }
+  body.m-mobile .mbar .dica { grid-column: 1 / -1; color: #8a8178; font-size: 12px; text-align: center; line-height: 1.5; }
+  body.m-mobile #guide { inset: 3%; font-size: 13px; }
+  body.m-mobile #info { left: 4%; right: 4%; bottom: 4%; font-size: 12px; padding: 7px 9px; }
+  /* celular deitado: a tela ocupa tudo e a barra aparece por cima ao tocar */
+  @media (orientation: landscape) {
+    body.m-mobile .tv { height: 100%; width: auto; aspect-ratio: 4 / 3; margin: 0 auto; border-radius: 0; padding: 4px; }
+    body.m-mobile .mbar { position: fixed; left: 0; right: 0; bottom: 0; flex: none; background: rgba(15,12,10,.92);
+      grid-template-columns: repeat(6, 1fr); padding: 10px max(14px, env(safe-area-inset-left)) max(10px, env(safe-area-inset-bottom));
+      transform: translateY(105%); transition: transform .25s; z-index: 20; }
+    body.m-mobile.barra .mbar { transform: none; }
+    body.m-mobile .mbar .dica { display: none; }
+  }
+
+  /* ---------- modo TV (navegador da Smart TV, controle remoto) ---------- */
+  body.m-tv { gap: 0; }
+  body.m-tv .remote, body.m-tv .panel, body.m-tv #off small { display: none; }
+  body.m-tv .tv { width: min(100vw, 133.33vh); aspect-ratio: 4 / 3; padding: 1.2%; border-radius: 1.5vh; }
+  body.m-tv .bezel { border-radius: 1.2vh; padding: 1%; }
+  body.m-tv #off button { font-size: 3.2vh; padding: 2vh 4vh; }
+  body.m-tv #off button:focus { outline: .5vh solid #fff; outline-offset: .6vh; }
+  body.m-tv #info { font-size: 2.4vh; } body.m-tv #guide { font-size: 2.2vh; } body.m-tv #osdCh { font-size: 7vh; }
+  body.m-tv #osdVol { font-size: 3vh; }
+  body.m-tv .tvdica { display: block; position: fixed; left: 0; right: 0; bottom: 2vh; text-align: center; color: #cfc6bb;
+    font-size: 2.2vh; text-shadow: 0 0 6px #000; transition: opacity .6s; z-index: 30; pointer-events: none; }
+  body.m-tv #guide .tabs span.foco { outline: .35vh solid #fff; }
+</style>
+</head>
+<body>
+
+<div class="tv">
+  <div class="bezel">
+    <div class="screen" id="screen">
+      <div id="player"></div>
+      <canvas id="static" width="320" height="240"></canvas>
+      <div class="fx scan"></div>
+      <div class="fx flicker"></div>
+      <div class="fx glare"></div>
+      <div class="fx vignette"></div>
+      <div class="osd" id="osdCh"></div>
+      <div class="osd" id="osdVol"></div>
+      <div id="aviso" style="position:absolute;left:8%;right:8%;top:42%;z-index:5;display:none;text-align:center;padding:10px;
+        background:rgba(0,0,0,.75);color:#ffe36a;font-size:clamp(12px,1.5vw,18px);border:2px solid #ffe36a;cursor:pointer"></div>
+      <div id="clique" style="position:absolute;inset:0;z-index:3;cursor:pointer"></div>
+      <div id="info"></div>
+      <div id="guide"></div>
+      <div id="resolver" style="position:absolute;left:-10000px;top:0;width:200px;height:120px;overflow:hidden"></div>
+      <div id="off">
+        <button id="powerBtn">⏻ LIGAR A TV</button>
+        <small>↑ ↓ ou PgUp/PgDn troca de canal · números sintonizam direto<br>
+               I = informação · G = guia · M = mudo · + / − volume · F = tela cheia</small>
+      </div>
+    </div>
+  </div>
+  <div class="panel">
+    <span class="brand">TV 90</span>
+    <div class="grill"></div>
+    <span class="led" id="led"></span>
+  </div>
+</div>
+
+<div class="remote" id="remote">
+  <span></span><span></span><button class="pw" data-k="power">⏻</button>
+  <button data-k="1">1</button><button data-k="2">2</button><button data-k="3">3</button>
+  <button data-k="4">4</button><button data-k="5">5</button><button data-k="6">6</button>
+  <button data-k="7">7</button><button data-k="8">8</button><button data-k="9">9</button>
+  <button data-k="info">INFO</button><button data-k="0">0</button><button data-k="guide">GUIA</button>
+  <div class="lbl">CANAL</div>
+  <button class="ch" data-k="chdown">▼</button><button data-k="mute">MUDO</button><button class="ch" data-k="chup">▲</button>
+  <div class="lbl">VOLUME</div>
+  <button data-k="voldown">−</button><button data-k="full">⛶</button><button data-k="volup">+</button>
+</div>
+
+<!-- controles do celular -->
+<div class="mbar" id="mbar">
+  <div class="chips" id="chips"></div>
+  <button class="pw" data-k="power">⏻</button><button class="ch" data-k="chdown">▼ CH</button><button class="ch" data-k="chup">CH ▲</button>
+  <button data-k="mute">MUDO</button><button data-k="info">INFO</button><button data-k="guide">GUIA</button>
+  <div class="dica">Deslize na tela para cima ou para baixo para trocar de canal · toque para ver o que está passando</div>
+</div>
+<!-- dica do controle da TV -->
+<div class="tvdica" id="tvdica">▲ ▼ canal · ◀ ▶ volume · OK mostra o que está passando · OK de novo abre o guia · números sintonizam direto</div>
+
+<script>
+// ================== estado ==================
+let canais = [], series = {};
+let idx = 0;                // canal atual (índice em canais)
+let player = null, ready = false, ligada = false;
+let volume = 70, mudo = false;
+let atual = null;           // posição que está tocando
+const ruins = new Set();    // vídeos que falharam nesta sessão
+let digitos = '', digTimer = null, osdTimer = null, volTimer = null;
+let ajuste = {};            // pulos locais quando um vídeo termina antes do previsto
+let sintonia = 0;
+
+const $ = s => document.querySelector(s);
+const fmt = d => new Date(d).toTimeString().slice(0, 5);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const DIA = 86400000;
+const EPOCA = new Date(2026, 11, 4).getTime();      // dia 0 da contagem de episódios (dia 1 de cada série)
+const hm = s => +s.slice(0, 2) * 3600 + +s.slice(3, 5) * 60;
+const ok = it => !ruins.has(it.id || 'serie:' + it.serie);
+const enfeite = it => /^(Intervalo|Vinheta)/.test(it.titulo);   // não aparece no guia
+
+// ================== grade / sincronização ==================
+function meiaNoite(t = Date.now()) { const d = new Date(t); d.setHours(0, 0, 0, 0); return d.getTime(); }
+const diaIdx = t => Math.round((meiaNoite(t) - EPOCA) / DIA);
+
+// faixas válidas num dia (filtra pelos dias da semana), ordenadas pelo horário
+function faixasDoDia(canal, t) {
+  const wd = new Date(t).getDay();
+  return canal.faixas.filter(f => !f.dias || f.dias.includes(wd))
+    .map(f => ({ f, s: hm(f.inicio) })).sort((a, b) => a.s - b.s);
+}
+// faixa no ar: {f, ini, fim} em ms. Uma faixa vai até a próxima começar (mesmo que seja no dia seguinte).
+function faixaEm(canal, agora) {
+  const m0 = meiaNoite(agora), secs = (agora - m0) / 1000;
+  let cur = null, ini;
+  for (const x of faixasDoDia(canal, m0)) if (x.s <= secs) cur = x;
+  if (cur) ini = m0 + cur.s * 1000;
+  else {
+    const ont = faixasDoDia(canal, m0 - DIA); cur = ont[ont.length - 1];
+    if (!cur) return null; ini = meiaNoite(m0 - DIA / 2) + cur.s * 1000;
+  }
+  let fim = null;
+  for (let d = 0; d < 3 && !fim; d++) {
+    const base = meiaNoite(meiaNoite(ini) + d * DIA + 3600e3);
+    const n = faixasDoDia(canal, base).find(x => base + x.s * 1000 > ini);
+    if (n) fim = base + n.s * 1000;
+  }
+  return { f: cur.f, ini, fim: fim || ini + DIA };
+}
+
+// Onde o canal está agora. Dentro da faixa os itens rodam em loop; a cada dia a faixa continua de onde parou.
+function posicao(canal, agora = Date.now()) {
+  const aj = ajuste[canal.numero] || 0;
+  let itens, abs, faixa = null, fimFaixa = null;
+  if (canal.faixas) {
+    const fx = faixaEm(canal, agora); if (!fx) return null;
+    faixa = fx.f; fimFaixa = fx.fim;
+    itens = faixa.itens.filter(ok);
+    abs = diaIdx(fx.ini) * ((fx.fim - fx.ini) / 1000) + (agora - fx.ini) / 1000 + aj;
+  } else {
+    itens = canal.itens.filter(ok);
+    abs = (agora - meiaNoite(agora)) / 1000 + aj;
+  }
+  const total = itens.reduce((s, it) => s + it.dur, 0);
+  if (!total) return null;
+  const ciclo = Math.floor(abs / total);
+  let t = abs - ciclo * total;
+  for (let i = 0; i < itens.length; i++) {
+    if (t < itens[i].dur) return { canal, faixa, fimFaixa, item: itens[i], i, ciclo, offset: t, itens, ep: epDe(itens, i, ciclo) };
+    t -= itens[i].dur;
+  }
+  return null;
+}
+function nomeFaixaEm(canal, t) { const fx = canal.faixas && faixaEm(canal, t); return fx ? fx.f.nome : ''; }
+// nº de exibições anteriores dessa série nesta faixa = próximo episódio da sequência
+function epDe(itens, i, ciclo) {
+  const it = itens[i]; if (!it.serie) return null;
+  let n = 0, antes = 0;
+  itens.forEach((x, k) => { if (x.serie === it.serie) { n++; if (k < i) antes++; } });
+  return ciclo * n + antes;
+}
+
+// ================== séries (episódios em ordem a partir de playlists) ==================
+const cachePl = {};
+let filaPl = Promise.resolve();
+function idsDaPlaylist(pl) {
+  if (cachePl[pl]) return cachePl[pl];
+  try {
+    const c = JSON.parse(localStorage.getItem('tv90pl:' + pl) || 'null');
+    if (c && Date.now() - c.t < 7 * DIA) return cachePl[pl] = Promise.resolve(c.ids);
+  } catch (e) {}
+  // um player escondido carrega a playlist só para ler a lista de vídeos (um por vez)
+  cachePl[pl] = filaPl = filaPl.then(() => new Promise(res => {
+    const el = document.createElement('div'); $('#resolver').appendChild(el);
+    let feito = false, iv = null, p = null;
+    const fim = ids => {
+      if (feito) return; feito = true; clearInterval(iv); clearTimeout(to);
+      try { p.destroy(); } catch (e) {} el.remove(); res(ids && ids.length ? ids : null);
+    };
+    const to = setTimeout(() => fim(null), 15000);
+    p = new YT.Player(el, { width: 200, height: 120,
+      playerVars: { listType: 'playlist', list: pl, autoplay: 0, origin: location.origin },
+      events: { onReady: () => { iv = setInterval(() => { const l = p.getPlaylist && p.getPlaylist(); if (l && l.length) fim(l); }, 300); } } });
+  })).then(ids => {
+    if (ids) try { localStorage.setItem('tv90pl:' + pl, JSON.stringify({ t: Date.now(), ids })); } catch (e) {}
+    else delete cachePl[pl];
+    return ids;
+  });
+  return cachePl[pl];
+}
+function totalEps(s) { return s.ids ? s.ids.length : s.playlists.reduce((a, p) => a + p.ate - p.de + 1, 0); }
+function numEp(key, ep) { const n = totalEps(series[key]); return ((ep % n) + n) % n + 1; }
+async function episodio(key, ep) {
+  const s = series[key]; if (!s) return null;
+  const total = totalEps(s), num = numEp(key, ep);
+  if (s.ids) return { id: s.ids[num - 1], num, total };
+  let k = num - 1;
+  for (const p of s.playlists) {
+    const n = p.ate - p.de + 1;
+    if (k < n) { const ids = await idsDaPlaylist(p.id); const id = ids && ids[p.de + k]; return id ? { id, num, total } : null; }
+    k -= n;
+  }
+  return null;
+}
+function nomeItem(it, ep) { return it.serie ? `${series[it.serie].titulo} – ep. ${numEp(it.serie, ep)}/${totalEps(series[it.serie])}` : it.titulo; }
+
+async function sintonizar() {
+  if (!ligada || !ready) return;
+  const meu = ++sintonia;
+  const p = posicao(canais[idx]);
+  if (!p) { chiado(true); return; }
+  let vid = p.item.id;
+  if (p.item.serie) {
+    const e = await episodio(p.item.serie, p.ep);
+    if (meu !== sintonia) return;                       // trocou de canal enquanto resolvia
+    if (!e) { ruins.add('serie:' + p.item.serie); return sintonizar(); }
+    vid = e.id;
+  }
+  atual = p; p.vid = vid;
+  const cfg = { videoId: vid, startSeconds: Math.floor((p.item.inicio || 0) + p.offset) };
+  if (p.item.fim) cfg.endSeconds = p.item.fim;
+  player.loadVideoById(cfg);
+  aplicarVolume();
+  vigiar(meu);
+}
+
+// Vigia: se o vídeo não começar (autoplay bloqueado, rede lenta, erro), tenta destravar e avisa na tela.
+let vigia = 0, ultimoErro = null;
+function aviso(txt) { const a = $('#aviso'); a.textContent = txt || ''; a.style.display = txt ? 'block' : 'none'; }
+function vigiar(meu) {
+  clearTimeout(vigia); ultimoErro = null; aviso('');
+  const tocando = () => player.getPlayerState && player.getPlayerState() === YT.PlayerState.PLAYING;
+  vigia = setTimeout(() => {
+    if (meu !== sintonia || !ligada || tocando()) return;
+    player.playVideo();                                  // 1ª tentativa: só mandar tocar
+    vigia = setTimeout(() => {
+      if (meu !== sintonia || !ligada || tocando()) return;
+      player.mute(); player.playVideo();                 // 2ª: navegador costuma liberar autoplay sem som
+      vigia = setTimeout(() => {
+        if (meu !== sintonia || !ligada) return;
+        if (tocando()) { if (!mudo) aviso('O navegador bloqueou o som — clique na tela para ativar'); return; }
+        const est = player.getPlayerState ? player.getPlayerState() : '?';
+        aviso(`Sem sinal (estado ${est}${ultimoErro ? ', erro ' + ultimoErro : ''}) — clique na tela para tentar de novo`);
+      }, 4000);
+    }, 3000);
+  }, 5000);
+}
+function cliqueTela() {
+  if (!ligada || !ready) return;
+  aviso('');
+  if (player.getPlayerState() === YT.PlayerState.PLAYING) { mudo = false; aplicarVolume(); return; }
+  player.playVideo(); setTimeout(aplicarVolume, 300);
+}
+
+// Vídeo acabou (ou falhou) antes do que a grade dizia: adianta este canal até o próximo item.
+function pular() {
+  if (!atual) return;
+  const p = posicao(canais[idx]);
+  if (p && p.item === atual.item && p.ep === atual.ep) {
+    ajuste[canais[idx].numero] = (ajuste[canais[idx].numero] || 0) + (p.item.dur - p.offset) + 0.5;
+  }
+  chiado(true); setTimeout(() => { chiado(false); sintonizar(); }, 700);
+}
+const terminou = pular;
+
+// ================== YouTube ==================
+window.onYouTubeIframeAPIReady = () => {
+  player = new YT.Player('player', {
+    width: '100%', height: '100%',
+    playerVars: { autoplay: 1, controls: 0, disablekb: 1, fs: 0, rel: 0, modestbranding: 1,
+                  iv_load_policy: 3, playsinline: 1, cc_load_policy: 0, origin: location.origin },
+    events: {
+      onReady: () => { ready = true; if (ligada) sintonizar(); },
+      onStateChange: e => {
+        if (e.data === YT.PlayerState.PLAYING) chiado(false);
+        if (e.data === YT.PlayerState.BUFFERING) setTimeout(() => {
+          if (player.getPlayerState && player.getPlayerState() === YT.PlayerState.BUFFERING) chiado(true);
+        }, 600);
+        if (e.data === YT.PlayerState.ENDED) terminou();
+      },
+      onError: e => {            // vídeo removido / sem permissão de embed
+        ultimoErro = e && e.data;
+        console.warn('YouTube erro', ultimoErro);
+        if (!atual) return;
+        console.warn('Pulando vídeo indisponível:', atual.vid, atual.item.titulo);
+        if (atual.item.serie) return pular();          // episódio indisponível: segue para o próximo item
+        ruins.add(atual.item.id);
+        chiado(true); setTimeout(() => { chiado(false); sintonizar(); }, 900);
+      }
+    }
+  });
+};
+
+// ================== chiado (estática + ruído branco) ==================
+const cv = $('#static'), cx = cv.getContext('2d');
+let chiando = false, raf = 0, audio = null, ruido = null;
+function desenhaEstatica() {
+  const img = cx.createImageData(cv.width, cv.height), d = img.data;
+  for (let i = 0; i < d.length; i += 4) { const v = Math.random() * 255 | 0; d[i] = d[i+1] = d[i+2] = v; d[i+3] = 255; }
+  cx.putImageData(img, 0, 0);
+  if (chiando) raf = requestAnimationFrame(desenhaEstatica);
+}
+function chiado(on) {
+  if (on === chiando) return;
+  chiando = on; cv.style.display = on ? 'block' : 'none';
+  if (on) desenhaEstatica(); else cancelAnimationFrame(raf);
+  if (ruido) ruido.gain.setTargetAtTime(on && !mudo ? 0.05 * volume / 100 : 0, audio.currentTime, 0.02);
+}
+function iniciaAudio() {
+  audio = new (window.AudioContext || window.webkitAudioContext)();
+  const buf = audio.createBuffer(1, audio.sampleRate * 2, audio.sampleRate), ch = buf.getChannelData(0);
+  for (let i = 0; i < ch.length; i++) ch[i] = Math.random() * 2 - 1;
+  const src = audio.createBufferSource(); src.buffer = buf; src.loop = true;
+  ruido = audio.createGain(); ruido.gain.value = 0;
+  src.connect(ruido).connect(audio.destination); src.start();
+}
+
+// ================== OSD ==================
+function mostraCanal() {
+  const c = canais[idx];
+  $('#osdCh').textContent = String(c.numero).padStart(2, '0') + ' ' + c.nome;
+  $('#osdCh').style.display = 'block';
+  clearTimeout(osdTimer); osdTimer = setTimeout(() => $('#osdCh').style.display = 'none', 3500);
+  mostraInfo(4500);
+}
+// próximos programas (sem intervalos/vinhetas) a partir da posição p, até o fim da faixa
+function proximos(p, max) {
+  const out = []; let t = Date.now() - p.offset * 1000, i = p.i, ciclo = p.ciclo;
+  for (let k = 0; k < 400 && out.length < max; k++) {
+    if (p.fimFaixa && t >= p.fimFaixa) break;
+    const it = p.itens[i];
+    const nome = nomeItem(it, epDe(p.itens, i, ciclo)).replace(/ \(parte \d+\/\d+\)$/, '');
+    if (!enfeite(it) && (!out.length || out[out.length - 1].nome !== nome)) out.push({ t, nome });
+    t += it.dur * 1000;
+    if (++i >= p.itens.length) { i = 0; ciclo++; }
+  }
+  return out;
+}
+function mostraInfo(ms = 6000) {
+  const p = posicao(canais[idx]); if (!p) return;
+  const agora = Date.now(), ini = agora - p.offset * 1000, fim = ini + p.item.dur * 1000;
+  let nome = nomeItem(p.item, p.ep);
+  if (p.item.serie && atual && atual.vid && player.getVideoData) {
+    const vd = player.getVideoData(); if (vd && vd.video_id === atual.vid && vd.title) nome += ` <span style="color:#aab">· ${esc(vd.title)}</span>`;
+  } else nome = esc(nome);
+  const prox = proximos(p, 3).slice(1)[0];
+  const seguir = prox ? `${fmt(prox.t)} ${esc(prox.nome)}` : (p.fimFaixa ? `${fmt(p.fimFaixa)} ${esc(nomeFaixaEm(p.canal, p.fimFaixa + 1000))}` : '');
+  $('#info').innerHTML = `<b>${String(p.canal.numero).padStart(2, '0')} ${esc(p.canal.nome)}</b> · ${fmt(agora)}${p.faixa ? ' · ' + esc(p.faixa.nome) : ''}<br>
+    AGORA: ${nome} <span style="color:#aab">(${fmt(ini)}–${fmt(fim)})</span><br>
+    A SEGUIR: ${seguir}
+    <div class="bar"><i style="width:${(p.offset / p.item.dur * 100).toFixed(1)}%"></i></div>`;
+  $('#info').style.display = 'block';
+  clearTimeout(mostraInfo.t); mostraInfo.t = setTimeout(() => $('#info').style.display = 'none', ms);
+}
+function mostraVol() {
+  const n = Math.round(volume / 5);
+  $('#osdVol').textContent = mudo ? 'MUDO' : 'VOLUME ' + '|'.repeat(n) + '.'.repeat(20 - n);
+  $('#osdVol').style.display = 'block';
+  clearTimeout(volTimer); volTimer = setTimeout(() => $('#osdVol').style.display = 'none', 1800);
+}
+function aplicarVolume() { if (!player || !ready) return; player.setVolume(volume); mudo ? player.mute() : player.unMute(); }
+
+// ================== guia ==================
+let guiaCanal = 0;
+function guia(toggle = true) {
+  const g = $('#guide');
+  if (toggle && g.style.display === 'block') { g.style.display = 'none'; return; }
+  const c = canais[guiaCanal], p = posicao(c);
+  let html = '<h2>GUIA DE PROGRAMAÇÃO</h2><div class="tabs">' +
+    canais.map((k, i) => `<span data-g="${i}" class="${i === guiaCanal ? 'sel foco' : ''}">${k.numero} ${esc(k.nome)}</span>`).join('') + '</div>';
+  if (c.faixas) {          // grade do dia, faixa por faixa
+    const hoje = faixasDoDia(c, Date.now());
+    html += '<div style="color:#ffe36a;margin:6px 0 2px">HOJE</div>' + hoje.map(x =>
+      `<div class="row ${p && x.f === p.faixa ? 'now' : ''}"><span>${x.f.inicio}</span><span>${esc(x.f.nome)}</span></div>`).join('');
+  }
+  if (p) {                 // o que vem a seguir na faixa atual
+    html += `<div style="color:#ffe36a;margin:10px 0 2px">AGORA${p.faixa ? ' – ' + esc(p.faixa.nome).toUpperCase() : ''}</div>`;
+    proximos(p, 25).forEach((x, k) => html += `<div class="row ${k === 0 ? 'now' : ''}"><span>${fmt(x.t)}</span><span>${esc(x.nome)}</span></div>`);
+  }
+  const dicaGuia = MODO === 'tv' ? '◀ ▶ muda o canal · ▲ ▼ rola · OK sintoniza · VOLTAR fecha' : MODO === 'mobile' ? 'Toque num canal para ver a grade · GUIA fecha' : 'G fecha · clique no canal para ver a grade';
+  g.innerHTML = html + `<div style="color:#889;margin-top:8px">${dicaGuia}</div>`;
+  g.style.display = 'block';
+  g.querySelectorAll('[data-g]').forEach(s => s.onclick = () => { guiaCanal = +s.dataset.g; guia(false); });
+}
+
+// ================== controles ==================
+// modo de tela: ?modo=pc|mobile|tv força; senão detecta pelo aparelho
+const MODO = (() => {
+  const q = (new URLSearchParams(location.search).get('modo') || '').toLowerCase();
+  if (['pc', 'mobile', 'tv'].includes(q)) return q;
+  const ua = navigator.userAgent;
+  if (/SMART-TV|SmartTV|Tizen|Web0S|webOS|NetCast|GoogleTV|Android TV|AFT[A-Z]|BRAVIA|Roku|HbbTV|CrKey|VIDAA/i.test(ua)) return 'tv';
+  const toque = matchMedia('(pointer: coarse)').matches || 'ontouchstart' in window;
+  if (toque && Math.min(screen.width, screen.height) < 900) return 'mobile';
+  return 'pc';
+})();
+document.body.classList.add('m-' + MODO);
+
+function trocar(novo) {
+  idx = (novo + canais.length) % canais.length; guiaCanal = idx;
+  chiado(true); mostraCanal(); marcaChip();
+  if ($('#guide').style.display === 'block') guia(false);
+  // no PC espera um pouco (zapear rápido); no celular/TV carrega já, ainda dentro do toque (libera o som)
+  clearTimeout(trocar.t);
+  if (MODO === 'pc') trocar.t = setTimeout(sintonizar, 350); else sintonizar();
+}
+function sintonizarCanal(n) { const i = canais.findIndex(c => c.numero === n); if (i >= 0) trocar(i); }
+function digitar(d) {
+  digitos += d; $('#osdCh').textContent = digitos.padEnd(2, '-'); $('#osdCh').style.display = 'block';
+  clearTimeout(digTimer);
+  digTimer = setTimeout(() => {
+    const n = +digitos; digitos = '';
+    const i = canais.findIndex(c => c.numero === n);
+    if (i >= 0) trocar(i); else { $('#osdCh').textContent = String(n).padStart(2, '0') + ' --'; chiado(true);
+      setTimeout(() => { chiado(false); mostraCanal(); }, 1200); }
+  }, digitos.length >= 2 ? 150 : 1200);
+}
+
+// mantém a tela do celular acesa enquanto a TV estiver ligada
+let wake = null;
+async function telaAcesa(on) {
+  try {
+    if (on && 'wakeLock' in navigator && !document.hidden) { wake = await navigator.wakeLock.request('screen'); }
+    else if (!on && wake) { await wake.release(); wake = null; }
+  } catch (e) {}
+}
+function ligar() {
+  if (ligada) {             // desligar
+    ligada = false; player && player.stopVideo(); chiado(false); aviso(''); telaAcesa(false);
+    $('#off').style.display = 'flex'; $('#led').classList.remove('on'); focaLigar(); return;
+  }
+  ligada = true; if (!audio) iniciaAudio(); audio.resume();
+  $('#off').style.display = 'none'; $('#led').classList.add('on');
+  chiado(true); mostraCanal(); marcaChip(); sintonizar(); telaAcesa(true);
+  if (MODO === 'tv') { const d = $('#tvdica'); d.style.opacity = 1; clearTimeout(ligar.t); ligar.t = setTimeout(() => d.style.opacity = 0, 8000); }
+  if (MODO === 'mobile' && !document.fullscreenElement && document.documentElement.requestFullscreen && !navigator.standalone &&
+      !matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches) {
+    document.documentElement.requestFullscreen().catch(() => {});
+  }
+}
+function acao(k) {
+  if (k === 'power') return ligar();
+  if (!ligada) return;
+  if (/^\d$/.test(k)) return digitar(k);
+  ({
+    chup: () => trocar(idx + 1), chdown: () => trocar(idx - 1),
+    volup: () => { volume = Math.min(100, volume + 5); mudo = false; aplicarVolume(); mostraVol(); },
+    voldown: () => { volume = Math.max(0, volume - 5); aplicarVolume(); mostraVol(); },
+    mute: () => { mudo = !mudo; aplicarVolume(); mostraVol(); },
+    info: () => mostraInfo(), guide: () => guia(),
+    full: () => document.fullscreenElement ? document.exitFullscreen() : (MODO === 'mobile' ? document.documentElement : $('.tv')).requestFullscreen()
+  }[k] || (() => {}))();
+}
+
+// ---- teclado do PC e controle remoto da Smart TV ----
+const guiaAberto = () => $('#guide').style.display === 'block';
+const infoAberto = () => $('#info').style.display === 'block';
+const VOLTAR = new Set(['Backspace', 'Escape', 'GoBack', 'BrowserBack', 'XF86Back']);
+document.addEventListener('keydown', e => {
+  const kc = e.keyCode;
+  const voltar = VOLTAR.has(e.key) || kc === 10009 /* Tizen */ || kc === 461 /* webOS */ || kc === 8;
+  const ok = e.key === 'Enter' || kc === 13 || kc === 23 /* DPAD_CENTER */;
+  // TV desligada: OK liga
+  if (!ligada) { if (ok || e.key === 'p' || e.key === 'P') { e.preventDefault(); ligar(); } return; }
+  // dentro do guia: ◀ ▶ troca o canal mostrado, ▲ ▼ rola, OK sintoniza, voltar fecha
+  if (guiaAberto()) {
+    const g = $('#guide');
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); guiaCanal = (guiaCanal + (e.key === 'ArrowRight' ? 1 : -1) + canais.length) % canais.length; guia(false); return; }
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); g.scrollBy(0, (e.key === 'ArrowDown' ? 1 : -1) * g.clientHeight * .4); return; }
+    if (ok) { e.preventDefault(); g.style.display = 'none'; if (guiaCanal !== idx) trocar(guiaCanal); return; }
+    if (voltar || e.key === 'g' || e.key === 'G') { e.preventDefault(); g.style.display = 'none'; return; }
+  }
+  if (ok) { e.preventDefault(); if (infoAberto()) { $('#info').style.display = 'none'; guiaCanal = idx; guia(false); } else mostraInfo(); return; }
+  if (voltar) { if (infoAberto()) { e.preventDefault(); $('#info').style.display = 'none'; } return; }
+  const map = { ArrowUp: 'chup', PageUp: 'chup', ChannelUp: 'chup', ArrowDown: 'chdown', PageDown: 'chdown', ChannelDown: 'chdown',
+    ArrowRight: 'volup', ArrowLeft: 'voldown', AudioVolumeUp: 'volup', AudioVolumeDown: 'voldown', '+': 'volup', '=': 'volup',
+    '-': 'voldown', m: 'mute', M: 'mute', AudioVolumeMute: 'mute', i: 'info', I: 'info', Info: 'info', g: 'guide', G: 'guide',
+    Guide: 'guide', ColorF0Red: 'guide', f: 'full', F: 'full', p: 'power', P: 'power' };
+  const porCodigo = { 427: 'chup', 428: 'chdown', 33: 'chup', 34: 'chdown', 403: 'guide', 457: 'info', 166: 'chup', 167: 'chdown' };
+  let k = /^\d$/.test(e.key) ? e.key : (map[e.key] || porCodigo[kc]);
+  if (!k && kc >= 48 && kc <= 57) k = String(kc - 48);
+  if (!k && kc >= 96 && kc <= 105) k = String(kc - 96);
+  // volume no PC continua no + / −; setas laterais só mexem no volume na TV e no celular com teclado
+  if (MODO === 'pc' && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) return;
+  if (k) { e.preventDefault(); acao(k); }
+});
+function focaLigar() { if (MODO === 'tv') setTimeout(() => $('#powerBtn').focus(), 50); }
+
+// ---- toque no celular: deslizar troca de canal, tocar mostra informação ----
+let toqueY = null, toqueX = null, toqueT = 0;
+$('#clique').addEventListener('touchstart', e => { const t = e.touches[0]; toqueY = t.clientY; toqueX = t.clientX; toqueT = Date.now(); }, { passive: true });
+$('#clique').addEventListener('touchend', e => {
+  if (toqueY === null) return;
+  const t = e.changedTouches[0], dy = t.clientY - toqueY, dx = t.clientX - toqueX; toqueY = null;
+  if (Math.abs(dy) > 45 && Math.abs(dy) > Math.abs(dx)) { e.preventDefault(); acao(dy < 0 ? 'chup' : 'chdown'); return; }
+  if (Math.abs(dx) < 15 && Math.abs(dy) < 15 && Date.now() - toqueT < 500) {
+    e.preventDefault(); cliqueTela(); if (ligada) mostraInfo();
+    if (MODO === 'mobile') { document.body.classList.add('barra'); clearTimeout(cliqueTela.t); cliqueTela.t = setTimeout(() => document.body.classList.remove('barra'), 5000); }
+  }
+});
+function marcaChip() { document.querySelectorAll('#chips button').forEach(b => b.classList.toggle('sel', +b.dataset.n === canais[idx]?.numero)); }
+function montaChips() {
+  $('#chips').innerHTML = canais.map(c => `<button data-n="${c.numero}">${String(c.numero).padStart(2, '0')} ${esc(c.nome)}</button>`).join('');
+  marcaChip();
+}
+$('#mbar').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.n) { if (!ligada) ligar(); sintonizarCanal(+b.dataset.n); }
+  else acao(b.dataset.k);
+  clearTimeout(cliqueTela.t); cliqueTela.t = setTimeout(() => document.body.classList.remove('barra'), 5000);
+});
+
+$('#remote').addEventListener('click', e => { const b = e.target.closest('button'); if (b) acao(b.dataset.k); });
+$('#powerBtn').onclick = ligar;
+$('#clique').onclick = () => { if (MODO !== 'mobile') cliqueTela(); };
+$('#aviso').onclick = cliqueTela;
+// se a aba ficou em segundo plano, ressincroniza ao voltar
+document.addEventListener('visibilitychange', () => { if (!document.hidden && ligada) { sintonizar(); telaAcesa(true); } });
+
+// ================== boot ==================
+if (location.protocol === 'file:') {
+  $('#off small').innerHTML = '<b style="color:#ff6a6a">Abra pelo iniciar.bat (ou iniciar.sh)</b><br>O YouTube não toca vídeos em páginas abertas direto do arquivo (file://).';
+}
+fetch('grade.json').then(r => r.json()).then(g => {
+  canais = g.canais.slice().sort((a, b) => a.numero - b.numero);
+  series = g.series || {};
+  idx = Math.max(0, canais.findIndex(c => c.nome === 'GLOBO'));
+  guiaCanal = idx;
+  montaChips(); focaLigar();
+  const s = document.createElement('script'); s.src = 'https://www.youtube.com/iframe_api'; document.head.appendChild(s);
+}).catch(err => { $('#off small').textContent = 'Erro lendo grade.json: ' + err; });
+// app instalável: guarda a página e a grade para abrir rápido (vídeos continuam vindo do YouTube)
+if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,8707 @@
+{
+ "_comentario": "Grade da TV 90 local. Cada canal tem \"faixas\" de horário (inicio HH:MM, opcional \"dias\": 0=domingo … 6=sábado). Dentro de uma faixa os itens rodam em loop, sincronizados com o relógio, e a cada dia a faixa continua de onde parou no dia anterior. \"dur\" = duração em segundos; \"inicio\"/\"fim\" recortam um trecho do vídeo. Canais com \"itens\" (sem faixas) rodam um loop único a partir da meia-noite. Arquivo gerado por build_grade.py.",
+ "series": {
+  "MMPR": {
+   "titulo": "Power Rangers Mighty Morphin",
+   "dur": 1218,
+   "ids": [
+    "4KvSW6q6dSI",
+    "j_NpDW2egWM",
+    "cq-fm63BUnk",
+    "JBCCWkgqdzc",
+    "nrFUHKsjgH8",
+    "21vDX7247lY",
+    "g_yg94boh2I",
+    "gZJ84aBLPLk",
+    "pRaUAxjkOOs",
+    "gpQMcPUdTyQ",
+    "GkKbb3Axfz4",
+    "PyjL6MlB230",
+    "zlwTla1BKkE",
+    "KkmvlOrzFck",
+    "GMvzSsjFabc",
+    "3VPkhs28O7w",
+    "g3aF90zohIE",
+    "1XcqYUqLYl0",
+    "oRSfA8aBPnU",
+    "DWP2S9jE71I",
+    "6kxIty03spQ",
+    "mFuDXrF_Cwg",
+    "PnQ8Aqhszb8",
+    "HZWrZLbhpeA",
+    "gXh7WA_ko6M",
+    "9uXinbAHHD0",
+    "fg5GuLRw4RM",
+    "u6CaaeYW_C4",
+    "cld7HfuAeFo",
+    "dwZEYAGDReE",
+    "07lL49ziw_k",
+    "QBakBGsNU5M",
+    "j1xtDusvTlI",
+    "gsf1nUViMKs",
+    "nHkudCiBxys",
+    "SSnxzr8TwhM",
+    "Z6AXxTVqH9U",
+    "fUuERhL9Dlg",
+    "LxXVIVPsAnE",
+    "JLEc-VlycMo",
+    "UbmKAeUEl24",
+    "lRLZOmfGhwA",
+    "EJjvveh9JUs",
+    "PviYYrw8Qv4",
+    "V25EcGKuSVk",
+    "eJDPESXfp2E",
+    "y8DI8X1SNnA",
+    "Hidm-XYtQw8",
+    "rAH7ZIaJvG4",
+    "tAGZHymbPzk",
+    "LXqHECcIrXc",
+    "j6ZHzkxeDVc",
+    "T4AEJ5orbIk",
+    "t-iyjiQEdQY",
+    "LqwJMXkmZkE",
+    "7NNhvbdJWXg",
+    "5ipqz0xQMlo",
+    "I3LCtKnSeWc",
+    "ygWC_4XeScI",
+    "AH2BFpDBry8",
+    "7AU6d57b6NQ",
+    "DOL3Ir1QDiE",
+    "X05WaNirmVw",
+    "FIlfZylAdng",
+    "e3-v08UwC6M",
+    "yFH-6x-FNzU",
+    "t5AzVgC8Qxw",
+    "CKWA9mQII7I",
+    "P4ByjMkgblA",
+    "sMdXZLptLjU",
+    "iA3BdAnKVpU",
+    "-QtNFLsssaE",
+    "0rvr-f6X8I4",
+    "N4JEIljJ2Z4",
+    "xqB7NVAh5qo",
+    "v0_4zp79Fk4",
+    "QQhsQCalhAk",
+    "QrsH4Ox-IyI",
+    "4yABpljOz5k",
+    "E7zSTHIj7xs",
+    "9BKxUMQcZXo",
+    "-_zCpnkKKS8",
+    "dZn-9_Ra0j4",
+    "OVejELYW-Wc",
+    "2oHgOSMFt0c",
+    "GEPK64EVxZY",
+    "9upWL_o2HE4",
+    "WOuh5slDvsE",
+    "JKATrui11Q4",
+    "CLKu9BKGaBU",
+    "7XVyvD1QqOM",
+    "unvDc7b8mtY",
+    "TlCFcnnPLxE",
+    "3cmmPPPLDZ0",
+    "hR9vpyTimAU",
+    "GWpJo7jA2OM",
+    "1SmaNppcD1g",
+    "k7l5wrNCD0M",
+    "WEraEG_VKu0",
+    "3BzEvyMA4cs",
+    "DLSHIAqWLaQ",
+    "6ATAq1WOxYo",
+    "d0sbsEW0iZA",
+    "DhT0jx8pfgk",
+    "W3HDq9xfwaM",
+    "PU4vTI7sT2M",
+    "JUjR3uQn7NY",
+    "uro_aG9RNOc",
+    "O0QNhRfN3fI",
+    "SVZA4nEjfSI",
+    "Q6a7dmFi_NQ",
+    "mQZ4sbpwa5w",
+    "K1msi7cfYHU",
+    "kdfNhzMFnP4",
+    "60r903kBGd4",
+    "VMsbRzlR_1k",
+    "jn_DTmXzAbs",
+    "0ALG9Ne1Rs0",
+    "q43ggjTDiW0",
+    "0ZtLpjFi9E0",
+    "wsZh1keCcbI",
+    "P83diBca5eE",
+    "9MSqZ_56_X8",
+    "bUOWmZpiQ8Y",
+    "24_SAQJy-34",
+    "cmk_4MJuDFA",
+    "Dpgppg7uZ2o",
+    "5Rgk6peHR1s",
+    "2pFXwCjzVvc",
+    "qZEz7w7XGcE",
+    "KlPsSK3-9Fs",
+    "3UGxxP4uY48",
+    "GJOaeXK0dTI",
+    "Yqw6HoGtf7M",
+    "Pb_TIg--Mo8",
+    "pTLkJj-0skA",
+    "Wco5IaHbx5g",
+    "l3waCM3HcsQ",
+    "YxwIYbipVoo",
+    "vzQ72aD81X4",
+    "P1p6zQwIWQ8",
+    "iU-q5beh6Fo",
+    "J4z3AUeKYC8",
+    "ZxV1i9F7mrA",
+    "jDJ64vFTVIM"
+   ]
+  },
+  "ZEO": {
+   "titulo": "Power Rangers Zeo / Turbo",
+   "dur": 1250,
+   "ids": [
+    "k8RA6n_DcVQ",
+    "ZLoqNH8S3ro",
+    "2CEzfHANd3c",
+    "f_wP2BuphUI",
+    "CGG1LFeZzzA",
+    "-p7CGDQALMU",
+    "AnngyPUnntk",
+    "O9NDjqyvr9k",
+    "i6XZMIJ-luQ",
+    "DDwRgylABYo",
+    "rpegwDMB3iM",
+    "5FwKksvEH8k",
+    "ZgfvJgCfBr8",
+    "uRU4SUqAFW8",
+    "6FdaojsrQUI",
+    "ddJfeP9AaDs",
+    "AMMhQNf5NvQ",
+    "K7uMQzlU1Wg",
+    "wuM7ew6UVLg",
+    "oZjIFzF-Njc",
+    "X6k6tJgkaSc",
+    "-RQoGjn9FbE",
+    "b9Nxt-PwGYw",
+    "3EG2rNANEuQ",
+    "BXjkFfaJ3-Y",
+    "1Ch8sAD6lwE",
+    "-d974NQ5nxU",
+    "ruUeCw9MERs",
+    "cZr3V7l_T1s",
+    "aWYgkAMVnOM",
+    "oMGp3Tj-8zw",
+    "0B-DdPMUkA4",
+    "LwbSCbyns6w",
+    "zIgzNAmMQR0",
+    "LaefT7CHcGc",
+    "fmDgB8hxQWw",
+    "Af9MkavEjoQ",
+    "EuoqBSSL4pw",
+    "z1KWTIDs5S4",
+    "kCmycqbyMmE",
+    "glRSyH4q8TA",
+    "AwJj628-OjI",
+    "FV_7zaBOO4U",
+    "HKX0h_UrwhA",
+    "3fKzzYYHais",
+    "yghSKrgsSsI",
+    "mw9Dtev53bI",
+    "egBopJ0ZHgE",
+    "E15fg3DS-vo",
+    "h4n9E4FSSmw",
+    "K9DZk8cAirY",
+    "4Z-rxb5p1dI",
+    "lOV6YE2O5VE",
+    "18iuh7YJ69Q",
+    "YRH-cmEzzIQ",
+    "ipzTMSHukGs",
+    "RIhAjVaWyjs",
+    "s8MOsoLosKY",
+    "swKnHItNTBE",
+    "BekhPV6XOnk",
+    "DljQPosYhbg",
+    "qViO1T1mecQ",
+    "wMNEEn0edF4",
+    "nfx11v4iOGg",
+    "AWk2Ijj-d30",
+    "JgoghrS6vYw",
+    "HJBxzyGk7b0",
+    "IfXn8UKwQDs",
+    "l-Ylb4m8Q2w",
+    "QvuNNbOU4Ng",
+    "Tx609L-NkMw",
+    "jLU_wH4J0sU",
+    "jar7TrgZYSA",
+    "G3akTuM5EBY",
+    "eyjkXEBOw2I",
+    "fvu8QgvJWPI",
+    "YZu2vT0DRVc",
+    "8JsfIOXS_H0",
+    "ad1e_e1pW0I",
+    "7kqORKQpnhI",
+    "iOUmSpbf_R4",
+    "22K0rR0NmnQ",
+    "ecvyGqwh9Gc",
+    "9d18ccB9vgY",
+    "7PjRKJCbYvc",
+    "b8YNDpkykLs",
+    "zVEunqp1kmY",
+    "0MV4Br9Vz6c",
+    "x-zSXefcyqM",
+    "aTKVYPSeQOA",
+    "jLF-4ByERjM",
+    "BDW10sP0Qso",
+    "DisO4BpmZF8",
+    "LLzXOjMa69k",
+    "8h4zbzq-XGI"
+   ]
+  },
+  "BEETLE": {
+   "titulo": "Big Bad Beetleborgs",
+   "dur": 1230,
+   "ids": [
+    "zCCKxV7qUf4",
+    "dnllvdh5wfs",
+    "DQ42Nn_AWBc",
+    "voMvGgJBc1g",
+    "gZlxmap69rI",
+    "15uw1B2s1s0",
+    "nd2JZZHHpQI",
+    "I3rZjReplak",
+    "-nOAjR2_he8",
+    "bVjltFDjYp8",
+    "36OwtzLnZm4",
+    "76VLZVJB_Og",
+    "xNj69uICZSU",
+    "ZFBxXrqAcWA",
+    "UAEopEEvoHk",
+    "-DJ4UuJd-AY",
+    "ravZd_V_f1o",
+    "9Yqop-f7RnY",
+    "QvbrTMo7op4",
+    "DHi1FIs02UM",
+    "jtaUQGz_eRw",
+    "YnaPSI8-0XM",
+    "pH7w5Mrhuyk",
+    "3REG-1_Bft0",
+    "887sLhbn0Rc",
+    "zQwc0VrqmEs",
+    "W6790_osa3M",
+    "UWBuyvgpQ5w",
+    "Kb4GfRrKtDM",
+    "QapALScRvOs",
+    "EdvEF-rfgo0",
+    "ddeeQxoMEEA",
+    "Vel_XriL_gg",
+    "rtnhd0L7BUA",
+    "oba_7oU9Cho",
+    "Y9LAeyMKEoc",
+    "uT9yzo7uRBE",
+    "1XYJVYREysg",
+    "AMb8bmKo8H0",
+    "Iu0VUAWwOQ4",
+    "lb8uHtnSfww",
+    "LWve4T1mNmk",
+    "A7toejViBls",
+    "bReQdMJ7DDk",
+    "LOuV4YBRYeM",
+    "eW4dxRjC_aE",
+    "iwFYrIvHPhY",
+    "9M5xuhtyi3Q",
+    "tOlty6PHC-k",
+    "hKn-YAyAhc8",
+    "0JURUN8xYh4",
+    "GIf4mp12FNY",
+    "Au-bra-b6X4",
+    "GSwkG1m3IqU",
+    "Nw-nNUJPpZM",
+    "_RiKrQBYzzE",
+    "utUtY0Fl6II",
+    "sfttp64W85c",
+    "D9U2IiwBeGE",
+    "oOv1_zYm6x0",
+    "IHAidJSaEC0",
+    "2JyLZXkfAQc",
+    "NluZJq9wi9M",
+    "9tH9wyOlaiQ",
+    "VsZyuIhYV20",
+    "rcwt83Y-5DM",
+    "QyT5zj0Lu3M",
+    "zWWkd1Ewvn4",
+    "YysVsh3dZkM",
+    "9byTo4HKj08",
+    "kBF9gT-9sA4",
+    "I1D8TTUWHCU",
+    "xkLlZjfSQ0U",
+    "rmiyPi2tCNA",
+    "G_ZEN1uSN6c",
+    "RV-StqUecfM",
+    "qIGA_kkBWtg",
+    "UoEtN_bsVn4",
+    "lOgjc0Rylo8",
+    "2PjKd_4PPWA",
+    "k22wv7H7TZA",
+    "FnX8p0SH5P4",
+    "xpiocHiO9NI",
+    "V_kLbV9Z7Gk"
+   ]
+  },
+  "VR": {
+   "titulo": "VR Troopers",
+   "dur": 1277,
+   "ids": [
+    "K9qKozgpSrk",
+    "4Na174-wcrU",
+    "tk6u9J08Bus",
+    "R5UKcAsKk5M",
+    "jfkFxWjuFRs",
+    "_q6CPDYjpJw",
+    "0oCO8JI1ihg",
+    "W66dQtgSLh8",
+    "kTbBREPeAmw",
+    "Ekec_wh50lg",
+    "mD2d9iqgF4k",
+    "vyRtrPGpb68",
+    "dzmKUTYSPmk",
+    "0uJehz5woVI",
+    "54JtNAGRKZ8",
+    "Uvkxi2RPwrc",
+    "gPNxVMkm9Ss",
+    "nzXNyfBQMik",
+    "zoo-ku3RqLE",
+    "ibuENAnLyCY",
+    "wo_l6dzCsYI",
+    "PbPThLntGh8",
+    "RArB1h0Nmxg",
+    "_yiJ0uc2X0c",
+    "7Gnxwg2pdQg",
+    "Vu29YLyivDY",
+    "e-opj4Y9ZoY",
+    "DR337d1SVeU",
+    "lvJ5jMzZTR8",
+    "jHy3HRLtchY",
+    "xS4a6wf7ipI",
+    "ErIW9wnToLg",
+    "cSn6qUft8v4",
+    "Fice5jA0xDM",
+    "dimE2ilZ0Sg",
+    "McPCdc5tczw",
+    "cDhfnWsrnAA",
+    "iCJ6abCJAMA",
+    "qTY9V57Gzik",
+    "iTEmWr9RQsc",
+    "IAFFkih6oVA",
+    "swfEl7dJ_4A",
+    "ArAu9tvEK8A",
+    "R-_i6gLHT8c",
+    "iavf-rkaVpw",
+    "vMUMVGyKMRU",
+    "u8GVcSOSTxY",
+    "iaQsht4LnKw",
+    "5fCa-v1hPxo",
+    "oBZ6dRS-M0M",
+    "ZJvsdOPsdhI",
+    "xzUBX_qUIdY",
+    "j-eiMHUhIU0",
+    "7abvgCWUils",
+    "fF3xR4f8nrM",
+    "pLFwDw2pOe4",
+    "RcOKAXMo3PM",
+    "BYN2tiO0tus",
+    "aEOkHy8Nl5M"
+   ]
+  },
+  "ARANHA": {
+   "titulo": "Homem-Aranha (1994)",
+   "dur": 1210,
+   "ids": [
+    "PHgaL9KVJpo",
+    "k_u5HMXumrQ",
+    "tyos1439cFk",
+    "To4jZPn0UXE",
+    "xtzQp55KfGY",
+    "wYH590e-_Ss",
+    "b_8PxQl0x1o",
+    "wpDXgXo3L7g",
+    "MiCHCXjhRK4",
+    "nzb1NrX1-KM",
+    "ufQJ0bpvsD8",
+    "wy3pn1DN-0g",
+    "sDzpPQSyF8o",
+    "NS1scklZgTM",
+    "no9QgHf4YkQ",
+    "L5RZaRdKzt0",
+    "LCDPK4BsAmU",
+    "kXGt_1_PhcM",
+    "Xb-YRrB-t4Y",
+    "0vMFhuXfXZ0",
+    "FlOXjWLYn-k",
+    "ZdXOw5LbYG8",
+    "AVq2K4z-Gs4",
+    "rB5vk3RnHeM",
+    "aNw4BC09Xpw",
+    "EQVAgfHqgeg",
+    "WM37XdE11Ic",
+    "kdOGKKjDY60",
+    "XZnC9D8gHJ0",
+    "VDnNi0GOfBc",
+    "_bx_zDGGNVY",
+    "1Tl2Qp5RPOY",
+    "CjiVCgZQZu0",
+    "wxE8q0mxEWY",
+    "mCCS68E6nXY",
+    "hDxJEeQXA1U",
+    "KWet8XR9B64",
+    "eTzqt89X4KE",
+    "MYI5Y-TMHko",
+    "FWzfNHetlHc",
+    "SQTzoC03DxQ",
+    "UYKvoueAhr0",
+    "47kPbOiZRcY",
+    "8wiG8N9jlnw",
+    "oEDLVjHrO_o",
+    "xPay6-5ctKw",
+    "EPSm5dHfs40",
+    "nEowTOOrsxk",
+    "OJzGFxUC4h4",
+    "jZ83cqvB-Dg",
+    "tvastKk9kHw",
+    "EBpHPGqrBl4",
+    "PAvfNk36ORs",
+    "12p3nSQJxVk",
+    "tYWI7r1KR20",
+    "pqKbnXMl1sI",
+    "-MEEhEo4d60",
+    "psTCTvxzd5A",
+    "VKs77QLq7mk"
+   ]
+  },
+  "BOBBY": {
+   "titulo": "O Fantástico Mundo de Bobby",
+   "dur": 1275,
+   "ids": [
+    "halokThQcBo",
+    "VZv0beY8CYg",
+    "UZ4jtiaIcPg",
+    "kyWC3uT8xM8",
+    "cHuojdcsF5w",
+    "_wYP40E_EPM",
+    "mwQEa_AYS5A",
+    "7KAg6vY70E8",
+    "z0UgRVvJef8",
+    "c2NqUun6ZUE",
+    "M3bHKvFy8F4",
+    "u6hlxqlPbRY",
+    "indmSMUJuMU",
+    "KASNuih_mBU",
+    "TyjnfqsrKho",
+    "ad7sL00GesI",
+    "hKYHMoOPgsY",
+    "i_bPk_LCfrw",
+    "MN7x80KjA3E",
+    "02rDClMALow",
+    "Ax1VrmHiM-0",
+    "X2NyaTyHMsw",
+    "iyFDyEaJ2os",
+    "D09xascI5IU",
+    "p8mUnv62pvY",
+    "SNJwt6eWxm0",
+    "fOckHCytg9M",
+    "-1EtEDD5r6s",
+    "qmDEW_zJhZM",
+    "T3DiAdovhLQ",
+    "5mWBLPd-zlQ",
+    "FA5AbNBw5cw",
+    "xncjLO_5sxM",
+    "7PdNNlAuyWw",
+    "Iy3qEkCfmBE",
+    "jfZ3St5k6M8",
+    "2rGRiWFNZu8",
+    "St3PrYjxl3s",
+    "nKwYS7E3ymg",
+    "mkyQa8INAz8",
+    "xKTLLCyT1ZQ",
+    "yUu_uLg25Ho",
+    "Q59AZLrTFdY",
+    "HKfUyQ2cxUs",
+    "GEES4mXylAM",
+    "gGl-e_wr5lo",
+    "YYwoxOUr5wk",
+    "CGUcHpySG7U",
+    "Nrfrtcjh51k",
+    "I3Sa_ll76h8",
+    "C6p46OUsFcc",
+    "BXz6Xwb7rjI",
+    "7fi30yR_9Xc",
+    "vTATRxWRB9Q",
+    "lFzQVFvRDZM",
+    "S6ecHxGGgTc",
+    "eqMJXm9kxBs",
+    "UtfgvurHeAc",
+    "9VjBC9ygcDw",
+    "ItUdwtGHHUs",
+    "QOwM4Vl3MIE",
+    "uCIkoMVMPvs",
+    "Zrz3Sb2QiKU",
+    "4faFmdJEpfU",
+    "DDR1Oij6Djc",
+    "0wQwuo6r_zs",
+    "tmhga9-I4HE",
+    "h6LT_Nu3Z9w",
+    "6XaqcJemW6U",
+    "_CFMkYs9Chk",
+    "sg44DhkAhlQ",
+    "jKtQIzCyeIs",
+    "FbZd6ur3Tu4",
+    "SX8fckdZ6h0",
+    "-Jefwy0dciI",
+    "GcPcAfT_DUE",
+    "78dkGt71eaE"
+   ]
+  },
+  "EEK": {
+   "titulo": "Eek! The Cat",
+   "dur": 800,
+   "ids": [
+    "gPCb5M7dgbM",
+    "7jonODiwD7o",
+    "DsfPhoaTz4M",
+    "T7TaVkok3uw",
+    "_QWFTUt0uPk",
+    "dZtVwkesaQs",
+    "o0FRrF3nuus",
+    "qe1N49H63TE",
+    "rOg_khiWX0Y",
+    "wgQggjOWlFo",
+    "CIbETO2wM8U",
+    "d1Sm6zUIEU8",
+    "qbVc4ufnqlQ"
+   ]
+  },
+  "FERRO": {
+   "titulo": "Homem de Ferro (1994)",
+   "dur": 1365,
+   "ids": [
+    "2Oe4umkZrg4",
+    "c6LOXJblWC4",
+    "LwCeuWEkPME"
+   ]
+  }
+ },
+ "canais": [
+  {
+   "numero": 2,
+   "nome": "TELECURSO 2000",
+   "cor": "#2f7de1",
+   "itens": [
+    {
+     "id": "N62H2C3iGL4",
+     "titulo": "Vinheta Telecurso 2000",
+     "dur": 8
+    },
+    {
+     "id": "clUr3N0nSdU",
+     "titulo": "Física – Aula 01: Introdução",
+     "dur": 921
+    },
+    {
+     "id": "N62H2C3iGL4",
+     "titulo": "Vinheta Telecurso 2000",
+     "dur": 8
+    },
+    {
+     "id": "xOlKb88TM0k",
+     "titulo": "Química – Aula 01: Para que a Química?",
+     "dur": 896
+    },
+    {
+     "id": "N62H2C3iGL4",
+     "titulo": "Vinheta Telecurso 2000",
+     "dur": 8
+    },
+    {
+     "id": "GyitYKg1Jdc",
+     "titulo": "Matemática 1º Grau – Aula 01: Por que aprender Matemática",
+     "dur": 925
+    },
+    {
+     "id": "N62H2C3iGL4",
+     "titulo": "Vinheta Telecurso 2000",
+     "dur": 8
+    },
+    {
+     "id": "MHv9eDW5PCw",
+     "titulo": "Português 1º Grau – Aula 01: Situações de comunicação",
+     "dur": 778
+    },
+    {
+     "id": "N62H2C3iGL4",
+     "titulo": "Vinheta Telecurso 2000",
+     "dur": 8
+    },
+    {
+     "id": "t_Eqt9mlX-4",
+     "titulo": "História – Aula 20",
+     "dur": 937
+    },
+    {
+     "id": "UUCuLcWurao",
+     "titulo": "Créditos finais",
+     "dur": 56
+    },
+    {
+     "id": "FZZQteMjJns",
+     "titulo": "Telecurso 2000 na Globo – gravação de 08/01/2001",
+     "dur": 1925
+    },
+    {
+     "id": "ktkOuFmTMr8",
+     "titulo": "Transição Telecurso 2000 → Bom Dia (1997)",
+     "dur": 119
+    },
+    {
+     "id": "N62H2C3iGL4",
+     "titulo": "Vinheta Telecurso 2000",
+     "dur": 8
+    },
+    {
+     "id": "E3fOUamazz8",
+     "titulo": "Física – Aula 02: Grandezas e S.I.",
+     "dur": 887
+    },
+    {
+     "id": "N62H2C3iGL4",
+     "titulo": "Vinheta Telecurso 2000",
+     "dur": 8
+    },
+    {
+     "id": "NaAAf6sonbE",
+     "titulo": "Química – Aula 06: Limpando a água",
+     "dur": 900
+    },
+    {
+     "id": "N62H2C3iGL4",
+     "titulo": "Vinheta Telecurso 2000",
+     "dur": 8
+    },
+    {
+     "id": "zBCxSObYxPA",
+     "titulo": "Matemática 2º Grau – Aula 01",
+     "dur": 868
+    },
+    {
+     "id": "N62H2C3iGL4",
+     "titulo": "Vinheta Telecurso 2000",
+     "dur": 8
+    },
+    {
+     "id": "mHC2AdhoRwg",
+     "titulo": "Português – Aula 02: O senhor sabe o que está falando?",
+     "dur": 780
+    },
+    {
+     "id": "N62H2C3iGL4",
+     "titulo": "Vinheta Telecurso 2000",
+     "dur": 8
+    },
+    {
+     "id": "zVuiFkhvcRE",
+     "titulo": "História – Aula 23: A industrialização brasileira",
+     "dur": 853
+    },
+    {
+     "id": "UUCuLcWurao",
+     "titulo": "Créditos finais",
+     "dur": 56
+    },
+    {
+     "id": "N62H2C3iGL4",
+     "titulo": "Vinheta Telecurso 2000",
+     "dur": 8
+    },
+    {
+     "id": "EaBWPwraPRo",
+     "titulo": "Física – Aula 03: Cinemática",
+     "dur": 898
+    },
+    {
+     "id": "N62H2C3iGL4",
+     "titulo": "Vinheta Telecurso 2000",
+     "dur": 8
+    },
+    {
+     "id": "wkP75SmEK18",
+     "titulo": "Química – Aula 22: Ferro e ferrugem",
+     "dur": 890
+    },
+    {
+     "id": "N62H2C3iGL4",
+     "titulo": "Vinheta Telecurso 2000",
+     "dur": 8
+    },
+    {
+     "id": "BptZoZAZiLo",
+     "titulo": "Física – Aula 08: Leis de Newton",
+     "dur": 916
+    },
+    {
+     "id": "N62H2C3iGL4",
+     "titulo": "Vinheta Telecurso 2000",
+     "dur": 8
+    },
+    {
+     "id": "AKRC7t9vFDI",
+     "titulo": "Química – Aula 20: Reciclagem, fusão, sucata do ferro",
+     "dur": 907
+    },
+    {
+     "id": "N62H2C3iGL4",
+     "titulo": "Vinheta Telecurso 2000",
+     "dur": 8
+    },
+    {
+     "id": "7Ix-C-8E5pA",
+     "titulo": "Física – Aula 11: Movimento de rotação",
+     "dur": 913
+    },
+    {
+     "id": "UUCuLcWurao",
+     "titulo": "Créditos finais",
+     "dur": 56
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "nome": "SBT",
+   "cor": "#f2c200",
+   "faixas": [
+    {
+     "nome": "Madrugada – Jô Soares / TJ Brasil",
+     "inicio": "00:00",
+     "itens": [
+      {
+       "id": "H6P-XgdSEEs",
+       "titulo": "Jô Soares Onze e Meia (03/05/1996) (parte 1/5)",
+       "dur": 780,
+       "inicio": 0,
+       "fim": 780
+      },
+      {
+       "id": "H_CAA4Vvl2Y",
+       "titulo": "Intervalo – Sessão das Dez Especial 1996",
+       "dur": 189,
+       "inicio": 0,
+       "fim": 189
+      },
+      {
+       "id": "H6P-XgdSEEs",
+       "titulo": "Jô Soares Onze e Meia (03/05/1996) (parte 2/5)",
+       "dur": 780,
+       "inicio": 780,
+       "fim": 1560
+      },
+      {
+       "id": "H_CAA4Vvl2Y",
+       "titulo": "Intervalo – Sessão das Dez Especial 1996",
+       "dur": 189,
+       "inicio": 189,
+       "fim": 378
+      },
+      {
+       "id": "H6P-XgdSEEs",
+       "titulo": "Jô Soares Onze e Meia (03/05/1996) (parte 3/5)",
+       "dur": 781,
+       "inicio": 1560,
+       "fim": 2341
+      },
+      {
+       "id": "H_CAA4Vvl2Y",
+       "titulo": "Intervalo – Sessão das Dez Especial 1996",
+       "dur": 189,
+       "inicio": 378,
+       "fim": 567
+      },
+      {
+       "id": "H6P-XgdSEEs",
+       "titulo": "Jô Soares Onze e Meia (03/05/1996) (parte 4/5)",
+       "dur": 780,
+       "inicio": 2341,
+       "fim": 3121
+      },
+      {
+       "id": "H_CAA4Vvl2Y",
+       "titulo": "Intervalo – Sessão das Dez Especial 1996",
+       "dur": 190,
+       "inicio": 567,
+       "fim": 757
+      },
+      {
+       "id": "H6P-XgdSEEs",
+       "titulo": "Jô Soares Onze e Meia (03/05/1996) (parte 5/5)",
+       "dur": 781,
+       "inicio": 3121,
+       "fim": 3902
+      },
+      {
+       "id": "H_CAA4Vvl2Y",
+       "titulo": "Intervalo – Sessão das Dez Especial 1996",
+       "dur": 189,
+       "inicio": 757,
+       "fim": 946
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "q_qDtIThM2s",
+       "titulo": "TJ Brasil com Boris Casoy (12/05/1994)",
+       "dur": 2905
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "Dp60ONm8tME",
+       "titulo": "Jô Soares Onze e Meia (06/10/1997) (parte 1/5)",
+       "dur": 749,
+       "inicio": 0,
+       "fim": 749
+      },
+      {
+       "id": "H_CAA4Vvl2Y",
+       "titulo": "Intervalo – Sessão das Dez Especial 1996",
+       "dur": 189,
+       "inicio": 946,
+       "fim": 1135
+      },
+      {
+       "id": "Dp60ONm8tME",
+       "titulo": "Jô Soares Onze e Meia (06/10/1997) (parte 2/5)",
+       "dur": 749,
+       "inicio": 749,
+       "fim": 1498
+      },
+      {
+       "id": "H_CAA4Vvl2Y",
+       "titulo": "Intervalo – Sessão das Dez Especial 1996",
+       "dur": 189,
+       "inicio": 1135,
+       "fim": 1324
+      },
+      {
+       "id": "Dp60ONm8tME",
+       "titulo": "Jô Soares Onze e Meia (06/10/1997) (parte 3/5)",
+       "dur": 749,
+       "inicio": 1498,
+       "fim": 2247
+      },
+      {
+       "id": "H_CAA4Vvl2Y",
+       "titulo": "Intervalo – Sessão das Dez Especial 1996",
+       "dur": 190,
+       "inicio": 1324,
+       "fim": 1514
+      },
+      {
+       "id": "Dp60ONm8tME",
+       "titulo": "Jô Soares Onze e Meia (06/10/1997) (parte 4/5)",
+       "dur": 749,
+       "inicio": 2247,
+       "fim": 2996
+      },
+      {
+       "id": "CiTtshdOV9k",
+       "titulo": "Intervalo – Sessão das Dez 1997",
+       "dur": 139,
+       "inicio": 0,
+       "fim": 139
+      },
+      {
+       "id": "Dp60ONm8tME",
+       "titulo": "Jô Soares Onze e Meia (06/10/1997) (parte 5/5)",
+       "dur": 750,
+       "inicio": 2996,
+       "fim": 3746
+      },
+      {
+       "id": "CiTtshdOV9k",
+       "titulo": "Intervalo – Sessão das Dez 1997",
+       "dur": 140,
+       "inicio": 139,
+       "fim": 279
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "-uCEFYOwfYU",
+       "titulo": "Jô Soares Onze e Meia – Barros de Alencar (10/12/1996) (parte 1/2)",
+       "dur": 788,
+       "inicio": 0,
+       "fim": 788
+      },
+      {
+       "id": "bgISCNCOFys",
+       "titulo": "Intervalo – A Praça é Nossa 02/10/1999",
+       "dur": 172,
+       "inicio": 0,
+       "fim": 172
+      },
+      {
+       "id": "-uCEFYOwfYU",
+       "titulo": "Jô Soares Onze e Meia – Barros de Alencar (10/12/1996) (parte 2/2)",
+       "dur": 789,
+       "inicio": 788,
+       "fim": 1577
+      },
+      {
+       "id": "bgISCNCOFys",
+       "titulo": "Intervalo – A Praça é Nossa 02/10/1999",
+       "dur": 172,
+       "inicio": 172,
+       "fim": 344
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "5RNDX2CyDGI",
+       "titulo": "Jô Soares Onze e Meia – Roberto Carlos (1995) (parte 1/5)",
+       "dur": 892,
+       "inicio": 0,
+       "fim": 892
+      },
+      {
+       "id": "bgISCNCOFys",
+       "titulo": "Intervalo – A Praça é Nossa 02/10/1999",
+       "dur": 172,
+       "inicio": 344,
+       "fim": 516
+      },
+      {
+       "id": "5RNDX2CyDGI",
+       "titulo": "Jô Soares Onze e Meia – Roberto Carlos (1995) (parte 2/5)",
+       "dur": 892,
+       "inicio": 892,
+       "fim": 1784
+      },
+      {
+       "id": "2ZHxc6y5GKE",
+       "titulo": "Intervalo – A Praça é Nossa 18/07/1998",
+       "dur": 184,
+       "inicio": 0,
+       "fim": 184
+      },
+      {
+       "id": "5RNDX2CyDGI",
+       "titulo": "Jô Soares Onze e Meia – Roberto Carlos (1995) (parte 3/5)",
+       "dur": 892,
+       "inicio": 1784,
+       "fim": 2676
+      },
+      {
+       "id": "2ZHxc6y5GKE",
+       "titulo": "Intervalo – A Praça é Nossa 18/07/1998",
+       "dur": 185,
+       "inicio": 184,
+       "fim": 369
+      },
+      {
+       "id": "5RNDX2CyDGI",
+       "titulo": "Jô Soares Onze e Meia – Roberto Carlos (1995) (parte 4/5)",
+       "dur": 892,
+       "inicio": 2676,
+       "fim": 3568
+      },
+      {
+       "id": "2ZHxc6y5GKE",
+       "titulo": "Intervalo – A Praça é Nossa 18/07/1998",
+       "dur": 185,
+       "inicio": 369,
+       "fim": 554
+      },
+      {
+       "id": "5RNDX2CyDGI",
+       "titulo": "Jô Soares Onze e Meia – Roberto Carlos (1995) (parte 5/5)",
+       "dur": 893,
+       "inicio": 3568,
+       "fim": 4461
+      },
+      {
+       "id": "2ZHxc6y5GKE",
+       "titulo": "Intervalo – A Praça é Nossa 18/07/1998",
+       "dur": 185,
+       "inicio": 554,
+       "fim": 739
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "yEMlDhjwpmE",
+       "titulo": "Aqui Agora (08/04/1994)",
+       "dur": 3392
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      }
+     ]
+    },
+    {
+     "nome": "Bom Dia & Cia",
+     "inicio": "06:00",
+     "itens": [
+      {
+       "id": "Lts97ITjkpY",
+       "titulo": "Bom Dia & Cia com Eliana (1996)",
+       "dur": 890
+      },
+      {
+       "id": "PYtFt-rY2yc",
+       "titulo": "Intervalo – Sessão Desenho 1991",
+       "dur": 159,
+       "inicio": 0,
+       "fim": 159
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "leK4wJPytvc",
+       "titulo": "Bom Dia & Cia com Eliana (1996)",
+       "dur": 991
+      },
+      {
+       "id": "PYtFt-rY2yc",
+       "titulo": "Intervalo – Sessão Desenho 1991",
+       "dur": 159,
+       "inicio": 159,
+       "fim": 318
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "lXNtCtJ0n9o",
+       "titulo": "Bom Dia & Cia com Eliana (1996) (parte 1/2)",
+       "dur": 642,
+       "inicio": 0,
+       "fim": 642
+      },
+      {
+       "id": "tEH6C-Hb-VI",
+       "titulo": "Intervalo – Sessão Desenho 1993",
+       "dur": 252,
+       "inicio": 0,
+       "fim": 252
+      },
+      {
+       "id": "lXNtCtJ0n9o",
+       "titulo": "Bom Dia & Cia com Eliana (1996) (parte 2/2)",
+       "dur": 643,
+       "inicio": 642,
+       "fim": 1285
+      },
+      {
+       "id": "HM-bruyEqH8",
+       "titulo": "Intervalo – Chapolin/Chaves 16/01/1997",
+       "dur": 164,
+       "inicio": 0,
+       "fim": 164
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "ZLvoUWeIxDM",
+       "titulo": "Bom Dia & Cia (1996)",
+       "dur": 535
+      },
+      {
+       "id": "HM-bruyEqH8",
+       "titulo": "Intervalo – Chapolin/Chaves 16/01/1997",
+       "dur": 164,
+       "inicio": 164,
+       "fim": 328
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "ljpkm8hpoTg",
+       "titulo": "Show Maravilha (1991) (parte 1/3)",
+       "dur": 702,
+       "inicio": 0,
+       "fim": 702
+      },
+      {
+       "id": "HM-bruyEqH8",
+       "titulo": "Intervalo – Chapolin/Chaves 16/01/1997",
+       "dur": 164,
+       "inicio": 328,
+       "fim": 492
+      },
+      {
+       "id": "ljpkm8hpoTg",
+       "titulo": "Show Maravilha (1991) (parte 2/3)",
+       "dur": 703,
+       "inicio": 702,
+       "fim": 1405
+      },
+      {
+       "id": "HM-bruyEqH8",
+       "titulo": "Intervalo – Chapolin/Chaves 16/01/1997",
+       "dur": 164,
+       "inicio": 492,
+       "fim": 656
+      },
+      {
+       "id": "ljpkm8hpoTg",
+       "titulo": "Show Maravilha (1991) (parte 3/3)",
+       "dur": 703,
+       "inicio": 1405,
+       "fim": 2108
+      },
+      {
+       "id": "HM-bruyEqH8",
+       "titulo": "Intervalo – Chapolin/Chaves 16/01/1997",
+       "dur": 165,
+       "inicio": 656,
+       "fim": 821
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "iciYzYLfcrs",
+       "titulo": "2 anos de Show Maravilha (1989) (parte 1/4)",
+       "dur": 706,
+       "inicio": 0,
+       "fim": 706
+      },
+      {
+       "id": "O6h72e7aWPQ",
+       "titulo": "Intervalo – Chapolin/Chaves 15/01/1997",
+       "dur": 202,
+       "inicio": 0,
+       "fim": 202
+      },
+      {
+       "id": "iciYzYLfcrs",
+       "titulo": "2 anos de Show Maravilha (1989) (parte 2/4)",
+       "dur": 707,
+       "inicio": 706,
+       "fim": 1413
+      },
+      {
+       "id": "O6h72e7aWPQ",
+       "titulo": "Intervalo – Chapolin/Chaves 15/01/1997",
+       "dur": 203,
+       "inicio": 202,
+       "fim": 405
+      },
+      {
+       "id": "iciYzYLfcrs",
+       "titulo": "2 anos de Show Maravilha (1989) (parte 3/4)",
+       "dur": 706,
+       "inicio": 1413,
+       "fim": 2119
+      },
+      {
+       "id": "O6h72e7aWPQ",
+       "titulo": "Intervalo – Chapolin/Chaves 15/01/1997",
+       "dur": 202,
+       "inicio": 405,
+       "fim": 607
+      },
+      {
+       "id": "iciYzYLfcrs",
+       "titulo": "2 anos de Show Maravilha (1989) (parte 4/4)",
+       "dur": 707,
+       "inicio": 2119,
+       "fim": 2826
+      },
+      {
+       "id": "O6h72e7aWPQ",
+       "titulo": "Intervalo – Chapolin/Chaves 15/01/1997",
+       "dur": 203,
+       "inicio": 607,
+       "fim": 810
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "tt6JNa1gGKU",
+       "titulo": "Show Maravilha – estreia (1987) (parte 1/2)",
+       "dur": 718,
+       "inicio": 0,
+       "fim": 718
+      },
+      {
+       "id": "p7FFeuKGW14",
+       "titulo": "Intervalo – Chapolin/Chaves 17/01/1997",
+       "dur": 167,
+       "inicio": 0,
+       "fim": 167
+      },
+      {
+       "id": "tt6JNa1gGKU",
+       "titulo": "Show Maravilha – estreia (1987) (parte 2/2)",
+       "dur": 718,
+       "inicio": 718,
+       "fim": 1436
+      },
+      {
+       "id": "p7FFeuKGW14",
+       "titulo": "Intervalo – Chapolin/Chaves 17/01/1997",
+       "dur": 167,
+       "inicio": 167,
+       "fim": 334
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      }
+     ],
+     "dias": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "nome": "Disney Club / TV Cruj",
+     "inicio": "09:00",
+     "itens": [
+      {
+       "id": "EuPrQ_B3plc",
+       "titulo": "Disney Club – primeiro episódio (1997) (parte 1/2)",
+       "dur": 602,
+       "inicio": 0,
+       "fim": 602
+      },
+      {
+       "id": "PYtFt-rY2yc",
+       "titulo": "Intervalo – Sessão Desenho 1991",
+       "dur": 159,
+       "inicio": 0,
+       "fim": 159
+      },
+      {
+       "id": "EuPrQ_B3plc",
+       "titulo": "Disney Club – primeiro episódio (1997) (parte 2/2)",
+       "dur": 603,
+       "inicio": 602,
+       "fim": 1205
+      },
+      {
+       "id": "PYtFt-rY2yc",
+       "titulo": "Intervalo – Sessão Desenho 1991",
+       "dur": 159,
+       "inicio": 159,
+       "fim": 318
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "2BGY9xGhoMo",
+       "titulo": "Disney Club / TV Cruj (05/02/1999)",
+       "dur": 1858
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "Azndyt7WI-0",
+       "titulo": "Disney Club / TV Cruj (24/08/2000)",
+       "dur": 2187
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "R8pfLJBv2EM",
+       "titulo": "Disney Club / TV Cruj (21/09/2000)",
+       "dur": 3609
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "-QqDj_sJZl4",
+       "titulo": "Disney Club / TV Cruj (09/01/2001)",
+       "dur": 2436
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "G1xr7kyqOcc",
+       "titulo": "Disney Club / TV Cruj (fev/2000)",
+       "dur": 488
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "J_1oBWAUNlI",
+       "titulo": "TV Cruj – programa completo com desenhos",
+       "dur": 2831
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "AFhWLGz__ew",
+       "titulo": "TV Cruj – último episódio da 1ª fase (2001)",
+       "dur": 922
+      },
+      {
+       "id": "tEH6C-Hb-VI",
+       "titulo": "Intervalo – Sessão Desenho 1993",
+       "dur": 252,
+       "inicio": 0,
+       "fim": 252
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "Zt2eghQQ748",
+       "titulo": "TV Cruj – episódio especial (parte 1/2)",
+       "dur": 807,
+       "inicio": 0,
+       "fim": 807
+      },
+      {
+       "id": "HM-bruyEqH8",
+       "titulo": "Intervalo – Chapolin/Chaves 16/01/1997",
+       "dur": 164,
+       "inicio": 0,
+       "fim": 164
+      },
+      {
+       "id": "Zt2eghQQ748",
+       "titulo": "TV Cruj – episódio especial (parte 2/2)",
+       "dur": 807,
+       "inicio": 807,
+       "fim": 1614
+      },
+      {
+       "id": "HM-bruyEqH8",
+       "titulo": "Intervalo – Chapolin/Chaves 16/01/1997",
+       "dur": 164,
+       "inicio": 164,
+       "fim": 328
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "F19a936KvJw",
+       "titulo": "TV Cruj – especial de 5 anos (27/04/2002)",
+       "dur": 900
+      },
+      {
+       "id": "HM-bruyEqH8",
+       "titulo": "Intervalo – Chapolin/Chaves 16/01/1997",
+       "dur": 164,
+       "inicio": 328,
+       "fim": 492
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "htszeGr51UQ",
+       "titulo": "TV Cruj – Chroma Key & Parapastel (2001) (parte 1/2)",
+       "dur": 564,
+       "inicio": 0,
+       "fim": 564
+      },
+      {
+       "id": "HM-bruyEqH8",
+       "titulo": "Intervalo – Chapolin/Chaves 16/01/1997",
+       "dur": 164,
+       "inicio": 492,
+       "fim": 656
+      },
+      {
+       "id": "htszeGr51UQ",
+       "titulo": "TV Cruj – Chroma Key & Parapastel (2001) (parte 2/2)",
+       "dur": 564,
+       "inicio": 564,
+       "fim": 1128
+      },
+      {
+       "id": "HM-bruyEqH8",
+       "titulo": "Intervalo – Chapolin/Chaves 16/01/1997",
+       "dur": 165,
+       "inicio": 656,
+       "fim": 821
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "HGaXT8BEYsA",
+       "titulo": "Disney Club – Especial de Natal (1997)",
+       "dur": 6592
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      }
+     ],
+     "dias": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "nome": "Chiquititas (reprise)",
+     "inicio": "12:00",
+     "itens": [
+      {
+       "id": "oth2jwKiZq0",
+       "titulo": "Chiquititas – capítulo 598 (parte 1/3)",
+       "dur": 777,
+       "inicio": 0,
+       "fim": 777
+      },
+      {
+       "id": "PYtFt-rY2yc",
+       "titulo": "Intervalo – Sessão Desenho 1991",
+       "dur": 159,
+       "inicio": 0,
+       "fim": 159
+      },
+      {
+       "id": "oth2jwKiZq0",
+       "titulo": "Chiquititas – capítulo 598 (parte 2/3)",
+       "dur": 778,
+       "inicio": 777,
+       "fim": 1555
+      },
+      {
+       "id": "PYtFt-rY2yc",
+       "titulo": "Intervalo – Sessão Desenho 1991",
+       "dur": 159,
+       "inicio": 159,
+       "fim": 318
+      },
+      {
+       "id": "oth2jwKiZq0",
+       "titulo": "Chiquititas – capítulo 598 (parte 3/3)",
+       "dur": 778,
+       "inicio": 1555,
+       "fim": 2333
+      },
+      {
+       "id": "tEH6C-Hb-VI",
+       "titulo": "Intervalo – Sessão Desenho 1993",
+       "dur": 252,
+       "inicio": 0,
+       "fim": 252
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "V-VIR0aUQPE",
+       "titulo": "Chiquititas no Domingo Legal (1997) (parte 1/2)",
+       "dur": 664,
+       "inicio": 0,
+       "fim": 664
+      },
+      {
+       "id": "HM-bruyEqH8",
+       "titulo": "Intervalo – Chapolin/Chaves 16/01/1997",
+       "dur": 164,
+       "inicio": 0,
+       "fim": 164
+      },
+      {
+       "id": "V-VIR0aUQPE",
+       "titulo": "Chiquititas no Domingo Legal (1997) (parte 2/2)",
+       "dur": 664,
+       "inicio": 664,
+       "fim": 1328
+      },
+      {
+       "id": "HM-bruyEqH8",
+       "titulo": "Intervalo – Chapolin/Chaves 16/01/1997",
+       "dur": 164,
+       "inicio": 164,
+       "fim": 328
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      }
+     ],
+     "dias": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "nome": "Fantasia",
+     "inicio": "13:00",
+     "itens": [
+      {
+       "id": "EU131ql47KE",
+       "titulo": "O primeiro Fantasia (1997)",
+       "dur": 6153
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "Ydc46oH_FL0",
+       "titulo": "Fantasia (19/01/1998)",
+       "dur": 6867
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "-5cobDEgFFo",
+       "titulo": "Fantasia com Jackeline Petkovic (parte 1/3)",
+       "dur": 878,
+       "inicio": 0,
+       "fim": 878
+      },
+      {
+       "id": "AkJrVc7LzXM",
+       "titulo": "Intervalo – manhã de domingo 1995",
+       "dur": 189,
+       "inicio": 0,
+       "fim": 189
+      },
+      {
+       "id": "-5cobDEgFFo",
+       "titulo": "Fantasia com Jackeline Petkovic (parte 2/3)",
+       "dur": 878,
+       "inicio": 878,
+       "fim": 1756
+      },
+      {
+       "id": "AkJrVc7LzXM",
+       "titulo": "Intervalo – manhã de domingo 1995",
+       "dur": 190,
+       "inicio": 189,
+       "fim": 379
+      },
+      {
+       "id": "-5cobDEgFFo",
+       "titulo": "Fantasia com Jackeline Petkovic (parte 3/3)",
+       "dur": 879,
+       "inicio": 1756,
+       "fim": 2635
+      },
+      {
+       "id": "Pm6rrGabH0M",
+       "titulo": "Intervalo – SBT 1995",
+       "dur": 166,
+       "inicio": 0,
+       "fim": 166
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "264xDgDiQp4",
+       "titulo": "Último programa Fantasia (parte 1/4)",
+       "dur": 820,
+       "inicio": 0,
+       "fim": 820
+      },
+      {
+       "id": "Pm6rrGabH0M",
+       "titulo": "Intervalo – SBT 1995",
+       "dur": 166,
+       "inicio": 166,
+       "fim": 332
+      },
+      {
+       "id": "264xDgDiQp4",
+       "titulo": "Último programa Fantasia (parte 2/4)",
+       "dur": 821,
+       "inicio": 820,
+       "fim": 1641
+      },
+      {
+       "id": "Pm6rrGabH0M",
+       "titulo": "Intervalo – SBT 1995",
+       "dur": 166,
+       "inicio": 332,
+       "fim": 498
+      },
+      {
+       "id": "264xDgDiQp4",
+       "titulo": "Último programa Fantasia (parte 3/4)",
+       "dur": 821,
+       "inicio": 1641,
+       "fim": 2462
+      },
+      {
+       "id": "Pm6rrGabH0M",
+       "titulo": "Intervalo – SBT 1995",
+       "dur": 167,
+       "inicio": 498,
+       "fim": 665
+      },
+      {
+       "id": "264xDgDiQp4",
+       "titulo": "Último programa Fantasia (parte 4/4)",
+       "dur": 821,
+       "inicio": 2462,
+       "fim": 3283
+      },
+      {
+       "id": "35bVVxLj9E4",
+       "titulo": "Intervalo – SBT 1995",
+       "dur": 179,
+       "inicio": 0,
+       "fim": 179
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "Xkz9ru4HcYo",
+       "titulo": "Fantasia com Carla Perez (parte 1/2)",
+       "dur": 590,
+       "inicio": 0,
+       "fim": 590
+      },
+      {
+       "id": "35bVVxLj9E4",
+       "titulo": "Intervalo – SBT 1995",
+       "dur": 179,
+       "inicio": 179,
+       "fim": 358
+      },
+      {
+       "id": "Xkz9ru4HcYo",
+       "titulo": "Fantasia com Carla Perez (parte 2/2)",
+       "dur": 590,
+       "inicio": 590,
+       "fim": 1180
+      },
+      {
+       "id": "35bVVxLj9E4",
+       "titulo": "Intervalo – SBT 1995",
+       "dur": 180,
+       "inicio": 358,
+       "fim": 538
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      }
+     ],
+     "dias": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "nome": "Programa Livre",
+     "inicio": "15:00",
+     "itens": [
+      {
+       "id": "8UhZE2-SCrI",
+       "titulo": "Programa Livre com Mamonas Assassinas (1995) (parte 1/3)",
+       "dur": 769,
+       "inicio": 0,
+       "fim": 769
+      },
+      {
+       "id": "AkJrVc7LzXM",
+       "titulo": "Intervalo – manhã de domingo 1995",
+       "dur": 189,
+       "inicio": 0,
+       "fim": 189
+      },
+      {
+       "id": "8UhZE2-SCrI",
+       "titulo": "Programa Livre com Mamonas Assassinas (1995) (parte 2/3)",
+       "dur": 770,
+       "inicio": 769,
+       "fim": 1539
+      },
+      {
+       "id": "AkJrVc7LzXM",
+       "titulo": "Intervalo – manhã de domingo 1995",
+       "dur": 190,
+       "inicio": 189,
+       "fim": 379
+      },
+      {
+       "id": "8UhZE2-SCrI",
+       "titulo": "Programa Livre com Mamonas Assassinas (1995) (parte 3/3)",
+       "dur": 770,
+       "inicio": 1539,
+       "fim": 2309
+      },
+      {
+       "id": "Pm6rrGabH0M",
+       "titulo": "Intervalo – SBT 1995",
+       "dur": 166,
+       "inicio": 0,
+       "fim": 166
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "4bUqxXqYFUg",
+       "titulo": "Programa Livre com RPM (25/03/1992) (parte 1/4)",
+       "dur": 729,
+       "inicio": 0,
+       "fim": 729
+      },
+      {
+       "id": "Pm6rrGabH0M",
+       "titulo": "Intervalo – SBT 1995",
+       "dur": 166,
+       "inicio": 166,
+       "fim": 332
+      },
+      {
+       "id": "4bUqxXqYFUg",
+       "titulo": "Programa Livre com RPM (25/03/1992) (parte 2/4)",
+       "dur": 729,
+       "inicio": 729,
+       "fim": 1458
+      },
+      {
+       "id": "Pm6rrGabH0M",
+       "titulo": "Intervalo – SBT 1995",
+       "dur": 166,
+       "inicio": 332,
+       "fim": 498
+      },
+      {
+       "id": "4bUqxXqYFUg",
+       "titulo": "Programa Livre com RPM (25/03/1992) (parte 3/4)",
+       "dur": 729,
+       "inicio": 1458,
+       "fim": 2187
+      },
+      {
+       "id": "Pm6rrGabH0M",
+       "titulo": "Intervalo – SBT 1995",
+       "dur": 167,
+       "inicio": 498,
+       "fim": 665
+      },
+      {
+       "id": "4bUqxXqYFUg",
+       "titulo": "Programa Livre com RPM (25/03/1992) (parte 4/4)",
+       "dur": 730,
+       "inicio": 2187,
+       "fim": 2917
+      },
+      {
+       "id": "35bVVxLj9E4",
+       "titulo": "Intervalo – SBT 1995",
+       "dur": 179,
+       "inicio": 0,
+       "fim": 179
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "0PmHkyJN3hE",
+       "titulo": "Intervalos do Programa Livre (30/11/1995)",
+       "dur": 1196
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "Z_1fyMUpzZg",
+       "titulo": "Intervalos do Programa Livre (1996)",
+       "dur": 513
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      }
+     ],
+     "dias": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "nome": "Aqui Agora",
+     "inicio": "17:00",
+     "itens": [
+      {
+       "id": "1iQDOo6M1ls",
+       "titulo": "Aqui Agora (janeiro de 1994)",
+       "dur": 4217
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "yEMlDhjwpmE",
+       "titulo": "Aqui Agora (08/04/1994)",
+       "dur": 3392
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "zWAWnu8rb18",
+       "titulo": "Aqui Agora – O adeus a Ayrton Senna (1994)",
+       "dur": 718
+      },
+      {
+       "id": "AkJrVc7LzXM",
+       "titulo": "Intervalo – manhã de domingo 1995",
+       "dur": 189,
+       "inicio": 0,
+       "fim": 189
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "kInUXtbwEms",
+       "titulo": "Copa 94: TJ Brasil e Aqui Agora – Brasil na final",
+       "dur": 2921
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      }
+     ],
+     "dias": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "nome": "TJ Brasil",
+     "inicio": "19:00",
+     "itens": [
+      {
+       "id": "q_qDtIThM2s",
+       "titulo": "TJ Brasil com Boris Casoy (12/05/1994)",
+       "dur": 2905
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "TAwHi65FpNY",
+       "titulo": "TJ Brasil – trecho (maio de 1992)",
+       "dur": 444
+      },
+      {
+       "id": "AkJrVc7LzXM",
+       "titulo": "Intervalo – manhã de domingo 1995",
+       "dur": 189,
+       "inicio": 0,
+       "fim": 189
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      }
+     ],
+     "dias": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "nome": "Programa do Ratinho",
+     "inicio": "20:00",
+     "itens": [
+      {
+       "id": "UvLUEHeZFXo",
+       "titulo": "Programa do Ratinho (08/10/1998)",
+       "dur": 6120
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "ptpaoWzpjys",
+       "titulo": "Programa do Ratinho (09/09/1998)",
+       "dur": 4767
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "uQLBDT_rzqI",
+       "titulo": "Programa do Ratinho (12/10/1998)",
+       "dur": 3931
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "9GKgJmUHHlE",
+       "titulo": "Programa do Ratinho (10/10/1998)",
+       "dur": 3586
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "K4t9n6xr3j0",
+       "titulo": "Programa do Ratinho (26/09/1998)",
+       "dur": 3750
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      }
+     ],
+     "dias": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "nome": "A Praça é Nossa",
+     "inicio": "22:00",
+     "itens": [
+      {
+       "id": "93XTCu9Smcg",
+       "titulo": "A Praça é Nossa (1998) (parte 1/5)",
+       "dur": 752,
+       "inicio": 0,
+       "fim": 752
+      },
+      {
+       "id": "H_CAA4Vvl2Y",
+       "titulo": "Intervalo – Sessão das Dez Especial 1996",
+       "dur": 189,
+       "inicio": 0,
+       "fim": 189
+      },
+      {
+       "id": "93XTCu9Smcg",
+       "titulo": "A Praça é Nossa (1998) (parte 2/5)",
+       "dur": 753,
+       "inicio": 752,
+       "fim": 1505
+      },
+      {
+       "id": "H_CAA4Vvl2Y",
+       "titulo": "Intervalo – Sessão das Dez Especial 1996",
+       "dur": 189,
+       "inicio": 189,
+       "fim": 378
+      },
+      {
+       "id": "93XTCu9Smcg",
+       "titulo": "A Praça é Nossa (1998) (parte 3/5)",
+       "dur": 752,
+       "inicio": 1505,
+       "fim": 2257
+      },
+      {
+       "id": "H_CAA4Vvl2Y",
+       "titulo": "Intervalo – Sessão das Dez Especial 1996",
+       "dur": 189,
+       "inicio": 378,
+       "fim": 567
+      },
+      {
+       "id": "93XTCu9Smcg",
+       "titulo": "A Praça é Nossa (1998) (parte 4/5)",
+       "dur": 753,
+       "inicio": 2257,
+       "fim": 3010
+      },
+      {
+       "id": "H_CAA4Vvl2Y",
+       "titulo": "Intervalo – Sessão das Dez Especial 1996",
+       "dur": 190,
+       "inicio": 567,
+       "fim": 757
+      },
+      {
+       "id": "93XTCu9Smcg",
+       "titulo": "A Praça é Nossa (1998) (parte 5/5)",
+       "dur": 753,
+       "inicio": 3010,
+       "fim": 3763
+      },
+      {
+       "id": "H_CAA4Vvl2Y",
+       "titulo": "Intervalo – Sessão das Dez Especial 1996",
+       "dur": 189,
+       "inicio": 757,
+       "fim": 946
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "cf1e5I83FgU",
+       "titulo": "A Praça é Nossa (01/02/1990) (parte 1/4)",
+       "dur": 796,
+       "inicio": 0,
+       "fim": 796
+      },
+      {
+       "id": "H_CAA4Vvl2Y",
+       "titulo": "Intervalo – Sessão das Dez Especial 1996",
+       "dur": 189,
+       "inicio": 946,
+       "fim": 1135
+      },
+      {
+       "id": "cf1e5I83FgU",
+       "titulo": "A Praça é Nossa (01/02/1990) (parte 2/4)",
+       "dur": 797,
+       "inicio": 796,
+       "fim": 1593
+      },
+      {
+       "id": "H_CAA4Vvl2Y",
+       "titulo": "Intervalo – Sessão das Dez Especial 1996",
+       "dur": 189,
+       "inicio": 1135,
+       "fim": 1324
+      },
+      {
+       "id": "cf1e5I83FgU",
+       "titulo": "A Praça é Nossa (01/02/1990) (parte 3/4)",
+       "dur": 796,
+       "inicio": 1593,
+       "fim": 2389
+      },
+      {
+       "id": "H_CAA4Vvl2Y",
+       "titulo": "Intervalo – Sessão das Dez Especial 1996",
+       "dur": 190,
+       "inicio": 1324,
+       "fim": 1514
+      },
+      {
+       "id": "cf1e5I83FgU",
+       "titulo": "A Praça é Nossa (01/02/1990) (parte 4/4)",
+       "dur": 797,
+       "inicio": 2389,
+       "fim": 3186
+      },
+      {
+       "id": "CiTtshdOV9k",
+       "titulo": "Intervalo – Sessão das Dez 1997",
+       "dur": 139,
+       "inicio": 0,
+       "fim": 139
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "EmreVXdExAA",
+       "titulo": "A Praça é Nossa – trechos (1996)",
+       "dur": 894
+      },
+      {
+       "id": "CiTtshdOV9k",
+       "titulo": "Intervalo – Sessão das Dez 1997",
+       "dur": 140,
+       "inicio": 139,
+       "fim": 279
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "XyhFhnBjeMI",
+       "titulo": "A Praça é Nossa – O Profeta (Ronald Golias, 1996)",
+       "dur": 443
+      },
+      {
+       "id": "bgISCNCOFys",
+       "titulo": "Intervalo – A Praça é Nossa 02/10/1999",
+       "dur": 172,
+       "inicio": 0,
+       "fim": 172
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      }
+     ],
+     "dias": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "nome": "Passa ou Repassa / Fantasia",
+     "inicio": "12:00",
+     "itens": [
+      {
+       "id": "SPYEDjxczww",
+       "titulo": "Passa ou Repassa: Disney Club x Chiquititas + Fantasia",
+       "dur": 7785
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "8RqyXTl688s",
+       "titulo": "Topa Tudo por Dinheiro (19/02/1995)",
+       "dur": 1008
+      },
+      {
+       "id": "AkJrVc7LzXM",
+       "titulo": "Intervalo – manhã de domingo 1995",
+       "dur": 189,
+       "inicio": 0,
+       "fim": 189
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "Nqw6oXUijJM",
+       "titulo": "Topa Tudo por Dinheiro (30/04/1995)",
+       "dur": 1085
+      },
+      {
+       "id": "AkJrVc7LzXM",
+       "titulo": "Intervalo – manhã de domingo 1995",
+       "dur": 190,
+       "inicio": 189,
+       "fim": 379
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      }
+     ],
+     "dias": [
+      6
+     ]
+    },
+    {
+     "nome": "Sábado à noite",
+     "inicio": "19:00",
+     "itens": [
+      {
+       "id": "DzASUroDpZU",
+       "titulo": "Topa Tudo por Dinheiro (08/09/1996)",
+       "dur": 5949
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "Gi2rLJoY5sk",
+       "titulo": "Jô Soares entrevista Hebe Camargo (parte 1/3)",
+       "dur": 785,
+       "inicio": 0,
+       "fim": 785
+      },
+      {
+       "id": "LL2S28bzs_0",
+       "titulo": "Intervalo – Domingo Legal 05/10/1997",
+       "dur": 173,
+       "inicio": 0,
+       "fim": 173
+      },
+      {
+       "id": "Gi2rLJoY5sk",
+       "titulo": "Jô Soares entrevista Hebe Camargo (parte 2/3)",
+       "dur": 785,
+       "inicio": 785,
+       "fim": 1570
+      },
+      {
+       "id": "LL2S28bzs_0",
+       "titulo": "Intervalo – Domingo Legal 05/10/1997",
+       "dur": 174,
+       "inicio": 173,
+       "fim": 347
+      },
+      {
+       "id": "Gi2rLJoY5sk",
+       "titulo": "Jô Soares entrevista Hebe Camargo (parte 3/3)",
+       "dur": 786,
+       "inicio": 1570,
+       "fim": 2356
+      },
+      {
+       "id": "LL2S28bzs_0",
+       "titulo": "Intervalo – Domingo Legal 05/10/1997",
+       "dur": 174,
+       "inicio": 347,
+       "fim": 521
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      }
+     ],
+     "dias": [
+      6
+     ]
+    },
+    {
+     "nome": "Domingo de manhã",
+     "inicio": "06:00",
+     "itens": [
+      {
+       "id": "ljpkm8hpoTg",
+       "titulo": "Show Maravilha (1991) (parte 1/3)",
+       "dur": 702,
+       "inicio": 0,
+       "fim": 702
+      },
+      {
+       "id": "PYtFt-rY2yc",
+       "titulo": "Intervalo – Sessão Desenho 1991",
+       "dur": 159,
+       "inicio": 0,
+       "fim": 159
+      },
+      {
+       "id": "ljpkm8hpoTg",
+       "titulo": "Show Maravilha (1991) (parte 2/3)",
+       "dur": 703,
+       "inicio": 702,
+       "fim": 1405
+      },
+      {
+       "id": "PYtFt-rY2yc",
+       "titulo": "Intervalo – Sessão Desenho 1991",
+       "dur": 159,
+       "inicio": 159,
+       "fim": 318
+      },
+      {
+       "id": "ljpkm8hpoTg",
+       "titulo": "Show Maravilha (1991) (parte 3/3)",
+       "dur": 703,
+       "inicio": 1405,
+       "fim": 2108
+      },
+      {
+       "id": "tEH6C-Hb-VI",
+       "titulo": "Intervalo – Sessão Desenho 1993",
+       "dur": 252,
+       "inicio": 0,
+       "fim": 252
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "HGaXT8BEYsA",
+       "titulo": "Disney Club – Especial de Natal (1997)",
+       "dur": 6592
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      }
+     ],
+     "dias": [
+      0
+     ]
+    },
+    {
+     "nome": "Domingo Legal",
+     "inicio": "11:00",
+     "itens": [
+      {
+       "id": "Y7bvTt2o910",
+       "titulo": "Domingo Legal com Gugu (17/08/1997)",
+       "dur": 9519
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "XBHxdTflFqE",
+       "titulo": "Domingo Legal (08/08/1993)",
+       "dur": 5711
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "aMs472pwa_U",
+       "titulo": "Domingo Legal – trechos (1997) (parte 1/5)",
+       "dur": 743,
+       "inicio": 0,
+       "fim": 743
+      },
+      {
+       "id": "LL2S28bzs_0",
+       "titulo": "Intervalo – Domingo Legal 05/10/1997",
+       "dur": 173,
+       "inicio": 0,
+       "fim": 173
+      },
+      {
+       "id": "aMs472pwa_U",
+       "titulo": "Domingo Legal – trechos (1997) (parte 2/5)",
+       "dur": 743,
+       "inicio": 743,
+       "fim": 1486
+      },
+      {
+       "id": "LL2S28bzs_0",
+       "titulo": "Intervalo – Domingo Legal 05/10/1997",
+       "dur": 174,
+       "inicio": 173,
+       "fim": 347
+      },
+      {
+       "id": "aMs472pwa_U",
+       "titulo": "Domingo Legal – trechos (1997) (parte 3/5)",
+       "dur": 743,
+       "inicio": 1486,
+       "fim": 2229
+      },
+      {
+       "id": "LL2S28bzs_0",
+       "titulo": "Intervalo – Domingo Legal 05/10/1997",
+       "dur": 174,
+       "inicio": 347,
+       "fim": 521
+      },
+      {
+       "id": "aMs472pwa_U",
+       "titulo": "Domingo Legal – trechos (1997) (parte 4/5)",
+       "dur": 743,
+       "inicio": 2229,
+       "fim": 2972
+      },
+      {
+       "id": "WcsBp-HCd0A",
+       "titulo": "Intervalo – Sabadão Especial 1997",
+       "dur": 177,
+       "inicio": 0,
+       "fim": 177
+      },
+      {
+       "id": "aMs472pwa_U",
+       "titulo": "Domingo Legal – trechos (1997) (parte 5/5)",
+       "dur": 744,
+       "inicio": 2972,
+       "fim": 3716
+      },
+      {
+       "id": "WcsBp-HCd0A",
+       "titulo": "Intervalo – Sabadão Especial 1997",
+       "dur": 178,
+       "inicio": 177,
+       "fim": 355
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      }
+     ],
+     "dias": [
+      0
+     ]
+    },
+    {
+     "nome": "Programa Silvio Santos",
+     "inicio": "18:00",
+     "itens": [
+      {
+       "id": "DzASUroDpZU",
+       "titulo": "Topa Tudo por Dinheiro (08/09/1996)",
+       "dur": 5949
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "TS8_hKB-qSA",
+       "titulo": "Show do Milhão – Especial do Milênio (02/01/2000)",
+       "dur": 5919
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "SYjmsTN-M3M",
+       "titulo": "Topa Tudo por Dinheiro (1997)",
+       "dur": 5376
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "SD3xOyNOQSg",
+       "titulo": "Show do Milhão (11/06/2000)",
+       "dur": 2548
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "y6pBYny-Wzs",
+       "titulo": "Topa Tudo por Dinheiro (01/03/1998)",
+       "dur": 4723
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "XI4k-z6b01Q",
+       "titulo": "Show do Milhão (10/09/2000)",
+       "dur": 2984
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      },
+      {
+       "id": "v8VOc-h6c0g",
+       "titulo": "Topa Tudo por Dinheiro – Prog. 421 (30/05/1999)",
+       "dur": 3648
+      },
+      {
+       "id": "pgMhcFqVOJM",
+       "titulo": "Vinheta de intervalo SBT",
+       "dur": 15,
+       "inicio": 0,
+       "fim": 15
+      }
+     ],
+     "dias": [
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "nome": "GLOBO",
+   "cor": "#e8e8e8",
+   "faixas": [
+    {
+     "nome": "Madrugada / Corujão",
+     "inicio": "00:00",
+     "itens": [
+      {
+       "id": "UvKU2YarKfY",
+       "titulo": "Jornal da Globo – 22/06/1995",
+       "dur": 1948
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "DcQREDOnKCU",
+       "titulo": "Globo Repórter – Solidão (29/09/1995) (parte 1/4)",
+       "dur": 701,
+       "inicio": 0,
+       "fim": 701
+      },
+      {
+       "id": "j8jLBryKLaM",
+       "titulo": "Intervalo – Corujão 10/08/1996",
+       "dur": 180,
+       "inicio": 0,
+       "fim": 180
+      },
+      {
+       "id": "DcQREDOnKCU",
+       "titulo": "Globo Repórter – Solidão (29/09/1995) (parte 2/4)",
+       "dur": 702,
+       "inicio": 701,
+       "fim": 1403
+      },
+      {
+       "id": "j8jLBryKLaM",
+       "titulo": "Intervalo – Corujão 10/08/1996",
+       "dur": 180,
+       "inicio": 180,
+       "fim": 360
+      },
+      {
+       "id": "DcQREDOnKCU",
+       "titulo": "Globo Repórter – Solidão (29/09/1995) (parte 3/4)",
+       "dur": 701,
+       "inicio": 1403,
+       "fim": 2104
+      },
+      {
+       "id": "j8jLBryKLaM",
+       "titulo": "Intervalo – Corujão 10/08/1996",
+       "dur": 181,
+       "inicio": 360,
+       "fim": 541
+      },
+      {
+       "id": "DcQREDOnKCU",
+       "titulo": "Globo Repórter – Solidão (29/09/1995) (parte 4/4)",
+       "dur": 702,
+       "inicio": 2104,
+       "fim": 2806
+      },
+      {
+       "id": "7oDexOUDqzM",
+       "titulo": "Intervalo – Madrugada na Globo 1996",
+       "dur": 206,
+       "inicio": 0,
+       "fim": 206
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "U9oaBDxj_Zc",
+       "titulo": "Jornal da Globo – edição completa (1995)",
+       "dur": 1540
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "l2AAbpWEEqE",
+       "titulo": "Retrospectiva 1995 (29/12/1995)",
+       "dur": 5791
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "CD-OxlzRLa0",
+       "titulo": "Globo Repórter – Presídios femininos (20/10/1995)",
+       "dur": 3717
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "iZMCoqCMc6U",
+       "titulo": "Globo Ciência (18/07/1993)",
+       "dur": 1971
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "l4QcgxV5tiQ",
+       "titulo": "Globo Ecologia (18/07/1993)",
+       "dur": 1255
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "nyFj2tDHDOg",
+       "titulo": "Retrospectiva 1995 (parte 1/6)",
+       "dur": 791,
+       "inicio": 0,
+       "fim": 791
+      },
+      {
+       "id": "7oDexOUDqzM",
+       "titulo": "Intervalo – Madrugada na Globo 1996",
+       "dur": 206,
+       "inicio": 206,
+       "fim": 412
+      },
+      {
+       "id": "nyFj2tDHDOg",
+       "titulo": "Retrospectiva 1995 (parte 2/6)",
+       "dur": 792,
+       "inicio": 791,
+       "fim": 1583
+      },
+      {
+       "id": "7oDexOUDqzM",
+       "titulo": "Intervalo – Madrugada na Globo 1996",
+       "dur": 206,
+       "inicio": 412,
+       "fim": 618
+      },
+      {
+       "id": "nyFj2tDHDOg",
+       "titulo": "Retrospectiva 1995 (parte 3/6)",
+       "dur": 792,
+       "inicio": 1583,
+       "fim": 2375
+      },
+      {
+       "id": "MWvqSeaVmDo",
+       "titulo": "Intervalo – Sessão de Gala e Corujão 1995",
+       "dur": 189,
+       "inicio": 0,
+       "fim": 189
+      },
+      {
+       "id": "nyFj2tDHDOg",
+       "titulo": "Retrospectiva 1995 (parte 4/6)",
+       "dur": 792,
+       "inicio": 2375,
+       "fim": 3167
+      },
+      {
+       "id": "MWvqSeaVmDo",
+       "titulo": "Intervalo – Sessão de Gala e Corujão 1995",
+       "dur": 190,
+       "inicio": 189,
+       "fim": 379
+      },
+      {
+       "id": "nyFj2tDHDOg",
+       "titulo": "Retrospectiva 1995 (parte 5/6)",
+       "dur": 792,
+       "inicio": 3167,
+       "fim": 3959
+      },
+      {
+       "id": "MWvqSeaVmDo",
+       "titulo": "Intervalo – Sessão de Gala e Corujão 1995",
+       "dur": 190,
+       "inicio": 379,
+       "fim": 569
+      },
+      {
+       "id": "nyFj2tDHDOg",
+       "titulo": "Retrospectiva 1995 (parte 6/6)",
+       "dur": 792,
+       "inicio": 3959,
+       "fim": 4751
+      },
+      {
+       "id": "MWvqSeaVmDo",
+       "titulo": "Intervalo – Sessão de Gala e Corujão 1995",
+       "dur": 190,
+       "inicio": 569,
+       "fim": 759
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      }
+     ]
+    },
+    {
+     "nome": "Telecurso 2000 / Bom Dia Brasil",
+     "inicio": "06:00",
+     "itens": [
+      {
+       "id": "rKOZDZ20LNM",
+       "titulo": "Telecurso 2000 + Bom Dia Brasil + Bom Dia SP (02/08/1995)",
+       "dur": 2183
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "y9P_1LtG_bc",
+       "titulo": "Bom Dia Brasil / Bom Dia SP (04/12/1995)",
+       "dur": 1863
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "KugR7c6gYA0",
+       "titulo": "Bom Dia Brasil / SP (11/10/1995)",
+       "dur": 1277
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "5fMqMC0qClw",
+       "titulo": "Bom Dia Brasil (16/06/1997)",
+       "dur": 3514
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "xcEsDyFGoU8",
+       "titulo": "Bom Dia Brasil (01/04/1997)",
+       "dur": 3057
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      }
+     ],
+     "dias": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "nome": "Manhã infantil – TV Colosso / Angel Mix / Xuxa",
+     "inicio": "08:00",
+     "itens": [
+      {
+       "id": "1DJv6rdtdQw",
+       "titulo": "Angel Mix – estreia (16/09/1996)",
+       "dur": 1377
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "sp9usJg7RPE",
+       "titulo": "TV Colosso (10/10/1995)",
+       "dur": 3756
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "v5pwOoJkQOA",
+       "titulo": "Angel Mix (1997)",
+       "dur": 1545
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "av1JKQXOHTs",
+       "titulo": "Xou da Xuxa (1990)",
+       "dur": 5378
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "vbX8w6P-lIw",
+       "titulo": "TV Colosso – manhã completa (05/02/1996)",
+       "dur": 17575
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "t0vUuYlm8eE",
+       "titulo": "Angel Mix (1999)",
+       "dur": 1872
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "_EhOvngLUNk",
+       "titulo": "Angel Mix – Especial Dia das Crianças (1996)",
+       "dur": 4425
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "ldNJeIEEz5A",
+       "titulo": "TV Colosso – episódio completo",
+       "dur": 1667
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      }
+     ],
+     "dias": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "nome": "Xuxa Park",
+     "inicio": "08:00",
+     "itens": [
+      {
+       "id": "UQ4QFqcO060",
+       "titulo": "Xuxa Park (13/08/1994)",
+       "dur": 5242
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "xFmWUNB6yCM",
+       "titulo": "1º Xuxa Park (1994)",
+       "dur": 6671
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "qK90wsZqcms",
+       "titulo": "Xuxa Park (23/05/1998)",
+       "dur": 5913
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "1qX12hdIaiY",
+       "titulo": "Xuxa Park Hits (22/05/1996)",
+       "dur": 6499
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      }
+     ],
+     "dias": [
+      6
+     ]
+    },
+    {
+     "nome": "Globo Esporte / Vídeo Show",
+     "inicio": "12:00",
+     "itens": [
+      {
+       "id": "gAitxpoRGxQ",
+       "titulo": "Globo Esporte (10/04/1996)",
+       "dur": 855
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "SyIdM2ujjIc",
+       "titulo": "Vídeo Show Especial (1995) (parte 1/3)",
+       "dur": 821,
+       "inicio": 0,
+       "fim": 821
+      },
+      {
+       "id": "poz_lap5KX8",
+       "titulo": "Intervalo – Globo 1996",
+       "dur": 163,
+       "inicio": 0,
+       "fim": 163
+      },
+      {
+       "id": "SyIdM2ujjIc",
+       "titulo": "Vídeo Show Especial (1995) (parte 2/3)",
+       "dur": 821,
+       "inicio": 821,
+       "fim": 1642
+      },
+      {
+       "id": "poz_lap5KX8",
+       "titulo": "Intervalo – Globo 1996",
+       "dur": 164,
+       "inicio": 163,
+       "fim": 327
+      },
+      {
+       "id": "SyIdM2ujjIc",
+       "titulo": "Vídeo Show Especial (1995) (parte 3/3)",
+       "dur": 822,
+       "inicio": 1642,
+       "fim": 2464
+      },
+      {
+       "id": "poz_lap5KX8",
+       "titulo": "Intervalo – Globo 1996",
+       "dur": 164,
+       "inicio": 327,
+       "fim": 491
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "gMWIplC5sls",
+       "titulo": "Globo Esporte RJ (11/04/1996)",
+       "dur": 811
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "6l03cmet28I",
+       "titulo": "Vídeo Show (agosto de 1995) (parte 1/2)",
+       "dur": 564,
+       "inicio": 0,
+       "fim": 564
+      },
+      {
+       "id": "poz_lap5KX8",
+       "titulo": "Intervalo – Globo 1996",
+       "dur": 164,
+       "inicio": 491,
+       "fim": 655
+      },
+      {
+       "id": "6l03cmet28I",
+       "titulo": "Vídeo Show (agosto de 1995) (parte 2/2)",
+       "dur": 564,
+       "inicio": 564,
+       "fim": 1128
+      },
+      {
+       "id": "FOMIdxe0IKk",
+       "titulo": "Intervalo – Sessão da Tarde 30/08/1993",
+       "dur": 182,
+       "inicio": 0,
+       "fim": 182
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "qRy7UrAhWRI",
+       "titulo": "Globo Esporte – Atlanta 1996",
+       "dur": 837
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "LfS8Vt8JMYQ",
+       "titulo": "Intervalos no Vídeo Show (20/03/1995)",
+       "dur": 638
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      }
+     ],
+     "dias": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "nome": "Sessão da Tarde",
+     "inicio": "13:30",
+     "itens": [
+      {
+       "id": "ite6IkuRolg",
+       "titulo": "Os Trapalhões – Uma Escola Atrapalhada (1990) (parte 1/4)",
+       "dur": 1465,
+       "inicio": 0,
+       "fim": 1465
+      },
+      {
+       "id": "poz_lap5KX8",
+       "titulo": "Intervalo – Globo 1996",
+       "dur": 163,
+       "inicio": 0,
+       "fim": 163
+      },
+      {
+       "id": "ite6IkuRolg",
+       "titulo": "Os Trapalhões – Uma Escola Atrapalhada (1990) (parte 2/4)",
+       "dur": 1465,
+       "inicio": 1465,
+       "fim": 2930
+      },
+      {
+       "id": "poz_lap5KX8",
+       "titulo": "Intervalo – Globo 1996",
+       "dur": 164,
+       "inicio": 163,
+       "fim": 327
+      },
+      {
+       "id": "ite6IkuRolg",
+       "titulo": "Os Trapalhões – Uma Escola Atrapalhada (1990) (parte 3/4)",
+       "dur": 1465,
+       "inicio": 2930,
+       "fim": 4395
+      },
+      {
+       "id": "poz_lap5KX8",
+       "titulo": "Intervalo – Globo 1996",
+       "dur": 164,
+       "inicio": 327,
+       "fim": 491
+      },
+      {
+       "id": "ite6IkuRolg",
+       "titulo": "Os Trapalhões – Uma Escola Atrapalhada (1990) (parte 4/4)",
+       "dur": 1466,
+       "inicio": 4395,
+       "fim": 5861
+      },
+      {
+       "id": "poz_lap5KX8",
+       "titulo": "Intervalo – Globo 1996",
+       "dur": 164,
+       "inicio": 491,
+       "fim": 655
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "qDNQKziEKYI",
+       "titulo": "Os Trapalhões – O Mistério de Robin Hood (1990) (parte 1/4)",
+       "dur": 1322,
+       "inicio": 0,
+       "fim": 1322
+      },
+      {
+       "id": "FOMIdxe0IKk",
+       "titulo": "Intervalo – Sessão da Tarde 30/08/1993",
+       "dur": 182,
+       "inicio": 0,
+       "fim": 182
+      },
+      {
+       "id": "qDNQKziEKYI",
+       "titulo": "Os Trapalhões – O Mistério de Robin Hood (1990) (parte 2/4)",
+       "dur": 1323,
+       "inicio": 1322,
+       "fim": 2645
+      },
+      {
+       "id": "FOMIdxe0IKk",
+       "titulo": "Intervalo – Sessão da Tarde 30/08/1993",
+       "dur": 183,
+       "inicio": 182,
+       "fim": 365
+      },
+      {
+       "id": "qDNQKziEKYI",
+       "titulo": "Os Trapalhões – O Mistério de Robin Hood (1990) (parte 3/4)",
+       "dur": 1323,
+       "inicio": 2645,
+       "fim": 3968
+      },
+      {
+       "id": "FOMIdxe0IKk",
+       "titulo": "Intervalo – Sessão da Tarde 30/08/1993",
+       "dur": 182,
+       "inicio": 365,
+       "fim": 547
+      },
+      {
+       "id": "qDNQKziEKYI",
+       "titulo": "Os Trapalhões – O Mistério de Robin Hood (1990) (parte 4/4)",
+       "dur": 1323,
+       "inicio": 3968,
+       "fim": 5291
+      },
+      {
+       "id": "FOMIdxe0IKk",
+       "titulo": "Intervalo – Sessão da Tarde 30/08/1993",
+       "dur": 183,
+       "inicio": 547,
+       "fim": 730
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "J9Q-oAO8vJg",
+       "titulo": "Os Trapalhões – Os Três Mosqueteiros Trapalhões (parte 1/5)",
+       "dur": 1203,
+       "inicio": 0,
+       "fim": 1203
+      },
+      {
+       "id": "57GGMVvHv_k",
+       "titulo": "Intervalo – Sessão da Tarde 29/05/1995",
+       "dur": 173,
+       "inicio": 0,
+       "fim": 173
+      },
+      {
+       "id": "J9Q-oAO8vJg",
+       "titulo": "Os Trapalhões – Os Três Mosqueteiros Trapalhões (parte 2/5)",
+       "dur": 1204,
+       "inicio": 1203,
+       "fim": 2407
+      },
+      {
+       "id": "57GGMVvHv_k",
+       "titulo": "Intervalo – Sessão da Tarde 29/05/1995",
+       "dur": 173,
+       "inicio": 173,
+       "fim": 346
+      },
+      {
+       "id": "J9Q-oAO8vJg",
+       "titulo": "Os Trapalhões – Os Três Mosqueteiros Trapalhões (parte 3/5)",
+       "dur": 1204,
+       "inicio": 2407,
+       "fim": 3611
+      },
+      {
+       "id": "57GGMVvHv_k",
+       "titulo": "Intervalo – Sessão da Tarde 29/05/1995",
+       "dur": 173,
+       "inicio": 346,
+       "fim": 519
+      },
+      {
+       "id": "J9Q-oAO8vJg",
+       "titulo": "Os Trapalhões – Os Três Mosqueteiros Trapalhões (parte 4/5)",
+       "dur": 1204,
+       "inicio": 3611,
+       "fim": 4815
+      },
+      {
+       "id": "57GGMVvHv_k",
+       "titulo": "Intervalo – Sessão da Tarde 29/05/1995",
+       "dur": 173,
+       "inicio": 519,
+       "fim": 692
+      },
+      {
+       "id": "J9Q-oAO8vJg",
+       "titulo": "Os Trapalhões – Os Três Mosqueteiros Trapalhões (parte 5/5)",
+       "dur": 1204,
+       "inicio": 4815,
+       "fim": 6019
+      },
+      {
+       "id": "57GGMVvHv_k",
+       "titulo": "Intervalo – Sessão da Tarde 29/05/1995",
+       "dur": 173,
+       "inicio": 692,
+       "fim": 865
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      }
+     ],
+     "dias": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "nome": "Escolinha do Professor Raimundo",
+     "inicio": "16:30",
+     "itens": [
+      {
+       "id": "5VG-3O1-2tQ",
+       "titulo": "Escolinha do Prof. Raimundo – Ep. 1111 (23/07/1994) (parte 1/3)",
+       "dur": 894,
+       "inicio": 0,
+       "fim": 894
+      },
+      {
+       "id": "poz_lap5KX8",
+       "titulo": "Intervalo – Globo 1996",
+       "dur": 163,
+       "inicio": 0,
+       "fim": 163
+      },
+      {
+       "id": "5VG-3O1-2tQ",
+       "titulo": "Escolinha do Prof. Raimundo – Ep. 1111 (23/07/1994) (parte 2/3)",
+       "dur": 895,
+       "inicio": 894,
+       "fim": 1789
+      },
+      {
+       "id": "poz_lap5KX8",
+       "titulo": "Intervalo – Globo 1996",
+       "dur": 164,
+       "inicio": 163,
+       "fim": 327
+      },
+      {
+       "id": "5VG-3O1-2tQ",
+       "titulo": "Escolinha do Prof. Raimundo – Ep. 1111 (23/07/1994) (parte 3/3)",
+       "dur": 895,
+       "inicio": 1789,
+       "fim": 2684
+      },
+      {
+       "id": "poz_lap5KX8",
+       "titulo": "Intervalo – Globo 1996",
+       "dur": 164,
+       "inicio": 327,
+       "fim": 491
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "Hr_JxJ2F0JA",
+       "titulo": "Escolinha do Professor Raimundo (1990) (parte 1/2)",
+       "dur": 671,
+       "inicio": 0,
+       "fim": 671
+      },
+      {
+       "id": "poz_lap5KX8",
+       "titulo": "Intervalo – Globo 1996",
+       "dur": 164,
+       "inicio": 491,
+       "fim": 655
+      },
+      {
+       "id": "Hr_JxJ2F0JA",
+       "titulo": "Escolinha do Professor Raimundo (1990) (parte 2/2)",
+       "dur": 672,
+       "inicio": 671,
+       "fim": 1343
+      },
+      {
+       "id": "FOMIdxe0IKk",
+       "titulo": "Intervalo – Sessão da Tarde 30/08/1993",
+       "dur": 182,
+       "inicio": 0,
+       "fim": 182
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "qTaNZx_z06Q",
+       "titulo": "Escolinha do Professor Raimundo (1991) (parte 1/2)",
+       "dur": 615,
+       "inicio": 0,
+       "fim": 615
+      },
+      {
+       "id": "FOMIdxe0IKk",
+       "titulo": "Intervalo – Sessão da Tarde 30/08/1993",
+       "dur": 183,
+       "inicio": 182,
+       "fim": 365
+      },
+      {
+       "id": "qTaNZx_z06Q",
+       "titulo": "Escolinha do Professor Raimundo (1991) (parte 2/2)",
+       "dur": 615,
+       "inicio": 615,
+       "fim": 1230
+      },
+      {
+       "id": "FOMIdxe0IKk",
+       "titulo": "Intervalo – Sessão da Tarde 30/08/1993",
+       "dur": 182,
+       "inicio": 365,
+       "fim": 547
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "wOs4tmoCqEI",
+       "titulo": "Escolinha do Professor Raimundo (parte 1/3)",
+       "dur": 792,
+       "inicio": 0,
+       "fim": 792
+      },
+      {
+       "id": "FOMIdxe0IKk",
+       "titulo": "Intervalo – Sessão da Tarde 30/08/1993",
+       "dur": 183,
+       "inicio": 547,
+       "fim": 730
+      },
+      {
+       "id": "wOs4tmoCqEI",
+       "titulo": "Escolinha do Professor Raimundo (parte 2/3)",
+       "dur": 793,
+       "inicio": 792,
+       "fim": 1585
+      },
+      {
+       "id": "57GGMVvHv_k",
+       "titulo": "Intervalo – Sessão da Tarde 29/05/1995",
+       "dur": 173,
+       "inicio": 0,
+       "fim": 173
+      },
+      {
+       "id": "wOs4tmoCqEI",
+       "titulo": "Escolinha do Professor Raimundo (parte 3/3)",
+       "dur": 793,
+       "inicio": 1585,
+       "fim": 2378
+      },
+      {
+       "id": "57GGMVvHv_k",
+       "titulo": "Intervalo – Sessão da Tarde 29/05/1995",
+       "dur": 173,
+       "inicio": 173,
+       "fim": 346
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      }
+     ],
+     "dias": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "nome": "Casseta & Planeta / Você Decide",
+     "inicio": "18:00",
+     "itens": [
+      {
+       "id": "NMvmRkV_YYQ",
+       "titulo": "Casseta & Planeta, Urgente! (26/09/1995) (parte 1/3)",
+       "dur": 855,
+       "inicio": 0,
+       "fim": 855
+      },
+      {
+       "id": "9g95_F9iylY",
+       "titulo": "Intervalo – Novela das 8 – 17/03/1995",
+       "dur": 170,
+       "inicio": 0,
+       "fim": 170
+      },
+      {
+       "id": "NMvmRkV_YYQ",
+       "titulo": "Casseta & Planeta, Urgente! (26/09/1995) (parte 2/3)",
+       "dur": 855,
+       "inicio": 855,
+       "fim": 1710
+      },
+      {
+       "id": "9g95_F9iylY",
+       "titulo": "Intervalo – Novela das 8 – 17/03/1995",
+       "dur": 171,
+       "inicio": 170,
+       "fim": 341
+      },
+      {
+       "id": "NMvmRkV_YYQ",
+       "titulo": "Casseta & Planeta, Urgente! (26/09/1995) (parte 3/3)",
+       "dur": 856,
+       "inicio": 1710,
+       "fim": 2566
+      },
+      {
+       "id": "9g95_F9iylY",
+       "titulo": "Intervalo – Novela das 8 – 17/03/1995",
+       "dur": 170,
+       "inicio": 341,
+       "fim": 511
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "ilEaRyi40QU",
+       "titulo": "Você Decide – Tragédia Brasileira (08/09/1993) (parte 1/2)",
+       "dur": 790,
+       "inicio": 0,
+       "fim": 790
+      },
+      {
+       "id": "9g95_F9iylY",
+       "titulo": "Intervalo – Novela das 8 – 17/03/1995",
+       "dur": 171,
+       "inicio": 511,
+       "fim": 682
+      },
+      {
+       "id": "ilEaRyi40QU",
+       "titulo": "Você Decide – Tragédia Brasileira (08/09/1993) (parte 2/2)",
+       "dur": 791,
+       "inicio": 790,
+       "fim": 1581
+      },
+      {
+       "id": "9g95_F9iylY",
+       "titulo": "Intervalo – Novela das 8 – 17/03/1995",
+       "dur": 170,
+       "inicio": 682,
+       "fim": 852
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "vp4k0RtFHZA",
+       "titulo": "Casseta & Planeta, Urgente! (07/06/1994) (parte 1/3)",
+       "dur": 853,
+       "inicio": 0,
+       "fim": 853
+      },
+      {
+       "id": "9g95_F9iylY",
+       "titulo": "Intervalo – Novela das 8 – 17/03/1995",
+       "dur": 171,
+       "inicio": 852,
+       "fim": 1023
+      },
+      {
+       "id": "vp4k0RtFHZA",
+       "titulo": "Casseta & Planeta, Urgente! (07/06/1994) (parte 2/3)",
+       "dur": 854,
+       "inicio": 853,
+       "fim": 1707
+      },
+      {
+       "id": "9g95_F9iylY",
+       "titulo": "Intervalo – Novela das 8 – 17/03/1995",
+       "dur": 171,
+       "inicio": 1023,
+       "fim": 1194
+      },
+      {
+       "id": "vp4k0RtFHZA",
+       "titulo": "Casseta & Planeta, Urgente! (07/06/1994) (parte 3/3)",
+       "dur": 854,
+       "inicio": 1707,
+       "fim": 2561
+      },
+      {
+       "id": "ZXqzIIUJIPY",
+       "titulo": "Intervalo – Novela das 8 – 02/10/1995",
+       "dur": 181,
+       "inicio": 0,
+       "fim": 181
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "bSkRtuiBDAY",
+       "titulo": "Você Decide (31/03/1994) (parte 1/4)",
+       "dur": 743,
+       "inicio": 0,
+       "fim": 743
+      },
+      {
+       "id": "ZXqzIIUJIPY",
+       "titulo": "Intervalo – Novela das 8 – 02/10/1995",
+       "dur": 181,
+       "inicio": 181,
+       "fim": 362
+      },
+      {
+       "id": "bSkRtuiBDAY",
+       "titulo": "Você Decide (31/03/1994) (parte 2/4)",
+       "dur": 743,
+       "inicio": 743,
+       "fim": 1486
+      },
+      {
+       "id": "ZXqzIIUJIPY",
+       "titulo": "Intervalo – Novela das 8 – 02/10/1995",
+       "dur": 181,
+       "inicio": 362,
+       "fim": 543
+      },
+      {
+       "id": "bSkRtuiBDAY",
+       "titulo": "Você Decide (31/03/1994) (parte 3/4)",
+       "dur": 743,
+       "inicio": 1486,
+       "fim": 2229
+      },
+      {
+       "id": "ZXqzIIUJIPY",
+       "titulo": "Intervalo – Novela das 8 – 02/10/1995",
+       "dur": 182,
+       "inicio": 543,
+       "fim": 725
+      },
+      {
+       "id": "bSkRtuiBDAY",
+       "titulo": "Você Decide (31/03/1994) (parte 4/4)",
+       "dur": 744,
+       "inicio": 2229,
+       "fim": 2973
+      },
+      {
+       "id": "ZXqzIIUJIPY",
+       "titulo": "Intervalo – Novela das 8 – 02/10/1995",
+       "dur": 181,
+       "inicio": 725,
+       "fim": 906
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "cUCRKfb5MQg",
+       "titulo": "Casseta & Planeta, Urgente! (08/09/1998) (parte 1/2)",
+       "dur": 676,
+       "inicio": 0,
+       "fim": 676
+      },
+      {
+       "id": "ZXqzIIUJIPY",
+       "titulo": "Intervalo – Novela das 8 – 02/10/1995",
+       "dur": 181,
+       "inicio": 906,
+       "fim": 1087
+      },
+      {
+       "id": "cUCRKfb5MQg",
+       "titulo": "Casseta & Planeta, Urgente! (08/09/1998) (parte 2/2)",
+       "dur": 676,
+       "inicio": 676,
+       "fim": 1352
+      },
+      {
+       "id": "ZXqzIIUJIPY",
+       "titulo": "Intervalo – Novela das 8 – 02/10/1995",
+       "dur": 182,
+       "inicio": 1087,
+       "fim": 1269
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "nhwKHeRnvbU",
+       "titulo": "Você Decide – Enrascada (22/05/1997) (parte 1/4)",
+       "dur": 690,
+       "inicio": 0,
+       "fim": 690
+      },
+      {
+       "id": "Av_xLDTaDuQ",
+       "titulo": "Intervalo – Novela das 8 – 02/08/1996",
+       "dur": 179,
+       "inicio": 0,
+       "fim": 179
+      },
+      {
+       "id": "nhwKHeRnvbU",
+       "titulo": "Você Decide – Enrascada (22/05/1997) (parte 2/4)",
+       "dur": 690,
+       "inicio": 690,
+       "fim": 1380
+      },
+      {
+       "id": "Av_xLDTaDuQ",
+       "titulo": "Intervalo – Novela das 8 – 02/08/1996",
+       "dur": 180,
+       "inicio": 179,
+       "fim": 359
+      },
+      {
+       "id": "nhwKHeRnvbU",
+       "titulo": "Você Decide – Enrascada (22/05/1997) (parte 3/4)",
+       "dur": 690,
+       "inicio": 1380,
+       "fim": 2070
+      },
+      {
+       "id": "Av_xLDTaDuQ",
+       "titulo": "Intervalo – Novela das 8 – 02/08/1996",
+       "dur": 180,
+       "inicio": 359,
+       "fim": 539
+      },
+      {
+       "id": "nhwKHeRnvbU",
+       "titulo": "Você Decide – Enrascada (22/05/1997) (parte 4/4)",
+       "dur": 690,
+       "inicio": 2070,
+       "fim": 2760
+      },
+      {
+       "id": "Av_xLDTaDuQ",
+       "titulo": "Intervalo – Novela das 8 – 02/08/1996",
+       "dur": 180,
+       "inicio": 539,
+       "fim": 719
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "x31gsx33_wo",
+       "titulo": "Casseta & Planeta – Melhores de 1995 (parte 1/3)",
+       "dur": 869,
+       "inicio": 0,
+       "fim": 869
+      },
+      {
+       "id": "Av_xLDTaDuQ",
+       "titulo": "Intervalo – Novela das 8 – 02/08/1996",
+       "dur": 179,
+       "inicio": 719,
+       "fim": 898
+      },
+      {
+       "id": "x31gsx33_wo",
+       "titulo": "Casseta & Planeta – Melhores de 1995 (parte 2/3)",
+       "dur": 869,
+       "inicio": 869,
+       "fim": 1738
+      },
+      {
+       "id": "Av_xLDTaDuQ",
+       "titulo": "Intervalo – Novela das 8 – 02/08/1996",
+       "dur": 180,
+       "inicio": 898,
+       "fim": 1078
+      },
+      {
+       "id": "x31gsx33_wo",
+       "titulo": "Casseta & Planeta – Melhores de 1995 (parte 3/3)",
+       "dur": 869,
+       "inicio": 1738,
+       "fim": 2607
+      },
+      {
+       "id": "Av_xLDTaDuQ",
+       "titulo": "Intervalo – Novela das 8 – 02/08/1996",
+       "dur": 180,
+       "inicio": 1078,
+       "fim": 1258
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "taOJDYnBJ10",
+       "titulo": "Você Decide – Na Marca do Pênalti (1992) (parte 1/4)",
+       "dur": 853,
+       "inicio": 0,
+       "fim": 853
+      },
+      {
+       "id": "Av_xLDTaDuQ",
+       "titulo": "Intervalo – Novela das 8 – 02/08/1996",
+       "dur": 180,
+       "inicio": 1258,
+       "fim": 1438
+      },
+      {
+       "id": "taOJDYnBJ10",
+       "titulo": "Você Decide – Na Marca do Pênalti (1992) (parte 2/4)",
+       "dur": 853,
+       "inicio": 853,
+       "fim": 1706
+      },
+      {
+       "id": "EdhIBZnFV2c",
+       "titulo": "Intervalo – Novela das 8 – 20/06/1996",
+       "dur": 180,
+       "inicio": 0,
+       "fim": 180
+      },
+      {
+       "id": "taOJDYnBJ10",
+       "titulo": "Você Decide – Na Marca do Pênalti (1992) (parte 3/4)",
+       "dur": 853,
+       "inicio": 1706,
+       "fim": 2559
+      },
+      {
+       "id": "EdhIBZnFV2c",
+       "titulo": "Intervalo – Novela das 8 – 20/06/1996",
+       "dur": 181,
+       "inicio": 180,
+       "fim": 361
+      },
+      {
+       "id": "taOJDYnBJ10",
+       "titulo": "Você Decide – Na Marca do Pênalti (1992) (parte 4/4)",
+       "dur": 854,
+       "inicio": 2559,
+       "fim": 3413
+      },
+      {
+       "id": "EdhIBZnFV2c",
+       "titulo": "Intervalo – Novela das 8 – 20/06/1996",
+       "dur": 180,
+       "inicio": 361,
+       "fim": 541
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      }
+     ],
+     "dias": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "nome": "Jornal Nacional",
+     "inicio": "20:00",
+     "itens": [
+      {
+       "id": "_hH672_eTFM",
+       "titulo": "Jornal Nacional – 12/05/1994",
+       "dur": 2259
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "UT4NaTu2d6g",
+       "titulo": "Jornal Nacional – 28/02/1996",
+       "dur": 1979
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "vmujMoD8rE4",
+       "titulo": "Jornal Nacional – 06/04/1996",
+       "dur": 2228
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "5QO2b7JCBwg",
+       "titulo": "Jornal Nacional – edição completa (1994)",
+       "dur": 2079
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      }
+     ],
+     "dias": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "nome": "Horário nobre",
+     "inicio": "20:40",
+     "itens": [
+      {
+       "id": "LdoUScDIXdE",
+       "titulo": "Você Decide – Em Nome do Filho (08/04/1992) (parte 1/3)",
+       "dur": 817,
+       "inicio": 0,
+       "fim": 817
+      },
+      {
+       "id": "9g95_F9iylY",
+       "titulo": "Intervalo – Novela das 8 – 17/03/1995",
+       "dur": 170,
+       "inicio": 0,
+       "fim": 170
+      },
+      {
+       "id": "LdoUScDIXdE",
+       "titulo": "Você Decide – Em Nome do Filho (08/04/1992) (parte 2/3)",
+       "dur": 818,
+       "inicio": 817,
+       "fim": 1635
+      },
+      {
+       "id": "9g95_F9iylY",
+       "titulo": "Intervalo – Novela das 8 – 17/03/1995",
+       "dur": 171,
+       "inicio": 170,
+       "fim": 341
+      },
+      {
+       "id": "LdoUScDIXdE",
+       "titulo": "Você Decide – Em Nome do Filho (08/04/1992) (parte 3/3)",
+       "dur": 818,
+       "inicio": 1635,
+       "fim": 2453
+      },
+      {
+       "id": "9g95_F9iylY",
+       "titulo": "Intervalo – Novela das 8 – 17/03/1995",
+       "dur": 170,
+       "inicio": 341,
+       "fim": 511
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "eZQ7uGbtQqI",
+       "titulo": "Você Decide (18/09/1996) (parte 1/2)",
+       "dur": 788,
+       "inicio": 0,
+       "fim": 788
+      },
+      {
+       "id": "9g95_F9iylY",
+       "titulo": "Intervalo – Novela das 8 – 17/03/1995",
+       "dur": 171,
+       "inicio": 511,
+       "fim": 682
+      },
+      {
+       "id": "eZQ7uGbtQqI",
+       "titulo": "Você Decide (18/09/1996) (parte 2/2)",
+       "dur": 789,
+       "inicio": 788,
+       "fim": 1577
+      },
+      {
+       "id": "9g95_F9iylY",
+       "titulo": "Intervalo – Novela das 8 – 17/03/1995",
+       "dur": 170,
+       "inicio": 682,
+       "fim": 852
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "nfaU2-zvWYk",
+       "titulo": "Globo Repórter – Crack (1995) (parte 1/4)",
+       "dur": 683,
+       "inicio": 0,
+       "fim": 683
+      },
+      {
+       "id": "9g95_F9iylY",
+       "titulo": "Intervalo – Novela das 8 – 17/03/1995",
+       "dur": 171,
+       "inicio": 852,
+       "fim": 1023
+      },
+      {
+       "id": "nfaU2-zvWYk",
+       "titulo": "Globo Repórter – Crack (1995) (parte 2/4)",
+       "dur": 683,
+       "inicio": 683,
+       "fim": 1366
+      },
+      {
+       "id": "9g95_F9iylY",
+       "titulo": "Intervalo – Novela das 8 – 17/03/1995",
+       "dur": 171,
+       "inicio": 1023,
+       "fim": 1194
+      },
+      {
+       "id": "nfaU2-zvWYk",
+       "titulo": "Globo Repórter – Crack (1995) (parte 3/4)",
+       "dur": 683,
+       "inicio": 1366,
+       "fim": 2049
+      },
+      {
+       "id": "ZXqzIIUJIPY",
+       "titulo": "Intervalo – Novela das 8 – 02/10/1995",
+       "dur": 181,
+       "inicio": 0,
+       "fim": 181
+      },
+      {
+       "id": "nfaU2-zvWYk",
+       "titulo": "Globo Repórter – Crack (1995) (parte 4/4)",
+       "dur": 684,
+       "inicio": 2049,
+       "fim": 2733
+      },
+      {
+       "id": "ZXqzIIUJIPY",
+       "titulo": "Intervalo – Novela das 8 – 02/10/1995",
+       "dur": 181,
+       "inicio": 181,
+       "fim": 362
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "Kqlziayh0c4",
+       "titulo": "Criança Esperança (1995) (parte 1/10)",
+       "dur": 874,
+       "inicio": 0,
+       "fim": 874
+      },
+      {
+       "id": "ZXqzIIUJIPY",
+       "titulo": "Intervalo – Novela das 8 – 02/10/1995",
+       "dur": 181,
+       "inicio": 362,
+       "fim": 543
+      },
+      {
+       "id": "Kqlziayh0c4",
+       "titulo": "Criança Esperança (1995) (parte 2/10)",
+       "dur": 874,
+       "inicio": 874,
+       "fim": 1748
+      },
+      {
+       "id": "ZXqzIIUJIPY",
+       "titulo": "Intervalo – Novela das 8 – 02/10/1995",
+       "dur": 182,
+       "inicio": 543,
+       "fim": 725
+      },
+      {
+       "id": "Kqlziayh0c4",
+       "titulo": "Criança Esperança (1995) (parte 3/10)",
+       "dur": 874,
+       "inicio": 1748,
+       "fim": 2622
+      },
+      {
+       "id": "ZXqzIIUJIPY",
+       "titulo": "Intervalo – Novela das 8 – 02/10/1995",
+       "dur": 181,
+       "inicio": 725,
+       "fim": 906
+      },
+      {
+       "id": "Kqlziayh0c4",
+       "titulo": "Criança Esperança (1995) (parte 4/10)",
+       "dur": 874,
+       "inicio": 2622,
+       "fim": 3496
+      },
+      {
+       "id": "ZXqzIIUJIPY",
+       "titulo": "Intervalo – Novela das 8 – 02/10/1995",
+       "dur": 181,
+       "inicio": 906,
+       "fim": 1087
+      },
+      {
+       "id": "Kqlziayh0c4",
+       "titulo": "Criança Esperança (1995) (parte 5/10)",
+       "dur": 875,
+       "inicio": 3496,
+       "fim": 4371
+      },
+      {
+       "id": "ZXqzIIUJIPY",
+       "titulo": "Intervalo – Novela das 8 – 02/10/1995",
+       "dur": 182,
+       "inicio": 1087,
+       "fim": 1269
+      },
+      {
+       "id": "Kqlziayh0c4",
+       "titulo": "Criança Esperança (1995) (parte 6/10)",
+       "dur": 874,
+       "inicio": 4371,
+       "fim": 5245
+      },
+      {
+       "id": "Av_xLDTaDuQ",
+       "titulo": "Intervalo – Novela das 8 – 02/08/1996",
+       "dur": 179,
+       "inicio": 0,
+       "fim": 179
+      },
+      {
+       "id": "Kqlziayh0c4",
+       "titulo": "Criança Esperança (1995) (parte 7/10)",
+       "dur": 874,
+       "inicio": 5245,
+       "fim": 6119
+      },
+      {
+       "id": "Av_xLDTaDuQ",
+       "titulo": "Intervalo – Novela das 8 – 02/08/1996",
+       "dur": 180,
+       "inicio": 179,
+       "fim": 359
+      },
+      {
+       "id": "Kqlziayh0c4",
+       "titulo": "Criança Esperança (1995) (parte 8/10)",
+       "dur": 874,
+       "inicio": 6119,
+       "fim": 6993
+      },
+      {
+       "id": "Av_xLDTaDuQ",
+       "titulo": "Intervalo – Novela das 8 – 02/08/1996",
+       "dur": 180,
+       "inicio": 359,
+       "fim": 539
+      },
+      {
+       "id": "Kqlziayh0c4",
+       "titulo": "Criança Esperança (1995) (parte 9/10)",
+       "dur": 874,
+       "inicio": 6993,
+       "fim": 7867
+      },
+      {
+       "id": "Av_xLDTaDuQ",
+       "titulo": "Intervalo – Novela das 8 – 02/08/1996",
+       "dur": 180,
+       "inicio": 539,
+       "fim": 719
+      },
+      {
+       "id": "Kqlziayh0c4",
+       "titulo": "Criança Esperança (1995) (parte 10/10)",
+       "dur": 875,
+       "inicio": 7867,
+       "fim": 8742
+      },
+      {
+       "id": "Av_xLDTaDuQ",
+       "titulo": "Intervalo – Novela das 8 – 02/08/1996",
+       "dur": 179,
+       "inicio": 719,
+       "fim": 898
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      }
+     ],
+     "dias": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "nome": "Sai de Baixo",
+     "inicio": "22:00",
+     "itens": [
+      {
+       "id": "hp1s5MtwsbY",
+       "titulo": "Sai de Baixo – O Pecado Mora em Cima (parte 1/4)",
+       "dur": 677,
+       "inicio": 0,
+       "fim": 677
+      },
+      {
+       "id": "9g95_F9iylY",
+       "titulo": "Intervalo – Novela das 8 – 17/03/1995",
+       "dur": 170,
+       "inicio": 0,
+       "fim": 170
+      },
+      {
+       "id": "hp1s5MtwsbY",
+       "titulo": "Sai de Baixo – O Pecado Mora em Cima (parte 2/4)",
+       "dur": 678,
+       "inicio": 677,
+       "fim": 1355
+      },
+      {
+       "id": "9g95_F9iylY",
+       "titulo": "Intervalo – Novela das 8 – 17/03/1995",
+       "dur": 171,
+       "inicio": 170,
+       "fim": 341
+      },
+      {
+       "id": "hp1s5MtwsbY",
+       "titulo": "Sai de Baixo – O Pecado Mora em Cima (parte 3/4)",
+       "dur": 678,
+       "inicio": 1355,
+       "fim": 2033
+      },
+      {
+       "id": "9g95_F9iylY",
+       "titulo": "Intervalo – Novela das 8 – 17/03/1995",
+       "dur": 170,
+       "inicio": 341,
+       "fim": 511
+      },
+      {
+       "id": "hp1s5MtwsbY",
+       "titulo": "Sai de Baixo – O Pecado Mora em Cima (parte 4/4)",
+       "dur": 678,
+       "inicio": 2033,
+       "fim": 2711
+      },
+      {
+       "id": "9g95_F9iylY",
+       "titulo": "Intervalo – Novela das 8 – 17/03/1995",
+       "dur": 171,
+       "inicio": 511,
+       "fim": 682
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "Ys7DMI_ubbw",
+       "titulo": "Sai de Baixo – Demissão Impossível (parte 1/4)",
+       "dur": 689,
+       "inicio": 0,
+       "fim": 689
+      },
+      {
+       "id": "9g95_F9iylY",
+       "titulo": "Intervalo – Novela das 8 – 17/03/1995",
+       "dur": 170,
+       "inicio": 682,
+       "fim": 852
+      },
+      {
+       "id": "Ys7DMI_ubbw",
+       "titulo": "Sai de Baixo – Demissão Impossível (parte 2/4)",
+       "dur": 689,
+       "inicio": 689,
+       "fim": 1378
+      },
+      {
+       "id": "9g95_F9iylY",
+       "titulo": "Intervalo – Novela das 8 – 17/03/1995",
+       "dur": 171,
+       "inicio": 852,
+       "fim": 1023
+      },
+      {
+       "id": "Ys7DMI_ubbw",
+       "titulo": "Sai de Baixo – Demissão Impossível (parte 3/4)",
+       "dur": 689,
+       "inicio": 1378,
+       "fim": 2067
+      },
+      {
+       "id": "9g95_F9iylY",
+       "titulo": "Intervalo – Novela das 8 – 17/03/1995",
+       "dur": 171,
+       "inicio": 1023,
+       "fim": 1194
+      },
+      {
+       "id": "Ys7DMI_ubbw",
+       "titulo": "Sai de Baixo – Demissão Impossível (parte 4/4)",
+       "dur": 690,
+       "inicio": 2067,
+       "fim": 2757
+      },
+      {
+       "id": "ZXqzIIUJIPY",
+       "titulo": "Intervalo – Novela das 8 – 02/10/1995",
+       "dur": 181,
+       "inicio": 0,
+       "fim": 181
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "dd4-LRCZa74",
+       "titulo": "Sai de Baixo – Pedras e Danos (parte 1/4)",
+       "dur": 751,
+       "inicio": 0,
+       "fim": 751
+      },
+      {
+       "id": "ZXqzIIUJIPY",
+       "titulo": "Intervalo – Novela das 8 – 02/10/1995",
+       "dur": 181,
+       "inicio": 181,
+       "fim": 362
+      },
+      {
+       "id": "dd4-LRCZa74",
+       "titulo": "Sai de Baixo – Pedras e Danos (parte 2/4)",
+       "dur": 751,
+       "inicio": 751,
+       "fim": 1502
+      },
+      {
+       "id": "ZXqzIIUJIPY",
+       "titulo": "Intervalo – Novela das 8 – 02/10/1995",
+       "dur": 181,
+       "inicio": 362,
+       "fim": 543
+      },
+      {
+       "id": "dd4-LRCZa74",
+       "titulo": "Sai de Baixo – Pedras e Danos (parte 3/4)",
+       "dur": 751,
+       "inicio": 1502,
+       "fim": 2253
+      },
+      {
+       "id": "ZXqzIIUJIPY",
+       "titulo": "Intervalo – Novela das 8 – 02/10/1995",
+       "dur": 182,
+       "inicio": 543,
+       "fim": 725
+      },
+      {
+       "id": "dd4-LRCZa74",
+       "titulo": "Sai de Baixo – Pedras e Danos (parte 4/4)",
+       "dur": 751,
+       "inicio": 2253,
+       "fim": 3004
+      },
+      {
+       "id": "ZXqzIIUJIPY",
+       "titulo": "Intervalo – Novela das 8 – 02/10/1995",
+       "dur": 181,
+       "inicio": 725,
+       "fim": 906
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "QmC6cEuS-F8",
+       "titulo": "Sai de Baixo – Ligeiramente Grávidos (parte 1/4)",
+       "dur": 752,
+       "inicio": 0,
+       "fim": 752
+      },
+      {
+       "id": "ZXqzIIUJIPY",
+       "titulo": "Intervalo – Novela das 8 – 02/10/1995",
+       "dur": 181,
+       "inicio": 906,
+       "fim": 1087
+      },
+      {
+       "id": "QmC6cEuS-F8",
+       "titulo": "Sai de Baixo – Ligeiramente Grávidos (parte 2/4)",
+       "dur": 752,
+       "inicio": 752,
+       "fim": 1504
+      },
+      {
+       "id": "ZXqzIIUJIPY",
+       "titulo": "Intervalo – Novela das 8 – 02/10/1995",
+       "dur": 182,
+       "inicio": 1087,
+       "fim": 1269
+      },
+      {
+       "id": "QmC6cEuS-F8",
+       "titulo": "Sai de Baixo – Ligeiramente Grávidos (parte 3/4)",
+       "dur": 752,
+       "inicio": 1504,
+       "fim": 2256
+      },
+      {
+       "id": "Av_xLDTaDuQ",
+       "titulo": "Intervalo – Novela das 8 – 02/08/1996",
+       "dur": 179,
+       "inicio": 0,
+       "fim": 179
+      },
+      {
+       "id": "QmC6cEuS-F8",
+       "titulo": "Sai de Baixo – Ligeiramente Grávidos (parte 4/4)",
+       "dur": 752,
+       "inicio": 2256,
+       "fim": 3008
+      },
+      {
+       "id": "Av_xLDTaDuQ",
+       "titulo": "Intervalo – Novela das 8 – 02/08/1996",
+       "dur": 180,
+       "inicio": 179,
+       "fim": 359
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "D--o6BkOGgY",
+       "titulo": "Sai de Baixo – Mães ao Alto (parte 1/4)",
+       "dur": 708,
+       "inicio": 0,
+       "fim": 708
+      },
+      {
+       "id": "Av_xLDTaDuQ",
+       "titulo": "Intervalo – Novela das 8 – 02/08/1996",
+       "dur": 180,
+       "inicio": 359,
+       "fim": 539
+      },
+      {
+       "id": "D--o6BkOGgY",
+       "titulo": "Sai de Baixo – Mães ao Alto (parte 2/4)",
+       "dur": 708,
+       "inicio": 708,
+       "fim": 1416
+      },
+      {
+       "id": "Av_xLDTaDuQ",
+       "titulo": "Intervalo – Novela das 8 – 02/08/1996",
+       "dur": 180,
+       "inicio": 539,
+       "fim": 719
+      },
+      {
+       "id": "D--o6BkOGgY",
+       "titulo": "Sai de Baixo – Mães ao Alto (parte 3/4)",
+       "dur": 708,
+       "inicio": 1416,
+       "fim": 2124
+      },
+      {
+       "id": "Av_xLDTaDuQ",
+       "titulo": "Intervalo – Novela das 8 – 02/08/1996",
+       "dur": 179,
+       "inicio": 719,
+       "fim": 898
+      },
+      {
+       "id": "D--o6BkOGgY",
+       "titulo": "Sai de Baixo – Mães ao Alto (parte 4/4)",
+       "dur": 708,
+       "inicio": 2124,
+       "fim": 2832
+      },
+      {
+       "id": "Av_xLDTaDuQ",
+       "titulo": "Intervalo – Novela das 8 – 02/08/1996",
+       "dur": 180,
+       "inicio": 898,
+       "fim": 1078
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      }
+     ],
+     "dias": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "nome": "Jornal da Globo",
+     "inicio": "23:30",
+     "itens": [
+      {
+       "id": "UvKU2YarKfY",
+       "titulo": "Jornal da Globo – 22/06/1995",
+       "dur": 1948
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "U9oaBDxj_Zc",
+       "titulo": "Jornal da Globo – edição completa (1995)",
+       "dur": 1540
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "2nF0ULJljB0",
+       "titulo": "Jornal da Globo / Jornal Hoje / Bom Dia SP (1995)",
+       "dur": 809
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      }
+     ],
+     "dias": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "nome": "Planeta Xuxa",
+     "inicio": "13:30",
+     "itens": [
+      {
+       "id": "hFHiXmhBVls",
+       "titulo": "Planeta Xuxa (1998)",
+       "dur": 5999
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "XJQjiV9YvHc",
+       "titulo": "Planeta Xuxa – estreia (05/04/1997)",
+       "dur": 6198
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "g_z06HOe0aQ",
+       "titulo": "Planeta Xuxa (19/04/1998)",
+       "dur": 6347
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "2w6RGvc6V7A",
+       "titulo": "Planeta Xuxa (26/04/1998)",
+       "dur": 5745
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      }
+     ],
+     "dias": [
+      6
+     ]
+    },
+    {
+     "nome": "Domingo de manhã",
+     "inicio": "06:00",
+     "itens": [
+      {
+       "id": "kGUGUr4A4zI",
+       "titulo": "Angel Mix – Especial de Natal (25/12/1996)",
+       "dur": 2353
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "ldNJeIEEz5A",
+       "titulo": "TV Colosso – episódio completo",
+       "dur": 1667
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "ZFPDIQ7zx0c",
+       "titulo": "Esporte Espetacular (01/12/1996)",
+       "dur": 9037
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      }
+     ],
+     "dias": [
+      0
+     ]
+    },
+    {
+     "nome": "Domingão do Faustão",
+     "inicio": "12:00",
+     "itens": [
+      {
+       "id": "ypNch96GlvI",
+       "titulo": "Domingão do Faustão (23/04/1995)",
+       "dur": 12366
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "DDjNALX34xE",
+       "titulo": "Domingão do Faustão (16/03/1997)",
+       "dur": 5131
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "99PhgfSfG3Y",
+       "titulo": "Domingão do Faustão (23/03/1997)",
+       "dur": 2581
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "EeRBEgOjtSA",
+       "titulo": "Domingão: Carlinhos Brown, Timbalada, Molejo (1995)",
+       "dur": 2373
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "XqgLqbIvnj4",
+       "titulo": "Domingão do Faustão (1997)",
+       "dur": 6642
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      }
+     ],
+     "dias": [
+      0
+     ]
+    },
+    {
+     "nome": "Fantástico",
+     "inicio": "19:30",
+     "itens": [
+      {
+       "id": "jm__Tfd2c4Q",
+       "titulo": "Fantástico (1993, com intervalos)",
+       "dur": 6225
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "uzhkrwaK8_8",
+       "titulo": "Fantástico (10/09/1995)",
+       "dur": 7694
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "S1pUWBq1ytQ",
+       "titulo": "Fantástico (17/12/1995)",
+       "dur": 7807
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "0izYCDpxnAY",
+       "titulo": "Fantástico (23/04/1995)",
+       "dur": 5010
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      }
+     ],
+     "dias": [
+      0
+     ]
+    },
+    {
+     "nome": "Domingo Maior",
+     "inicio": "22:00",
+     "itens": [
+      {
+       "id": "XExNxn718fM",
+       "titulo": "Brasil x Itália – final da Copa de 1994 (com intervalos)",
+       "dur": 3657
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      },
+      {
+       "id": "UNQNsWQ-2GU",
+       "titulo": "Criança Esperança (1996) (parte 1/10)",
+       "dur": 888,
+       "inicio": 0,
+       "fim": 888
+      },
+      {
+       "id": "bofx1DCW4qw",
+       "titulo": "Intervalo – Domingo Maior 11/06/1995",
+       "dur": 164,
+       "inicio": 0,
+       "fim": 164
+      },
+      {
+       "id": "UNQNsWQ-2GU",
+       "titulo": "Criança Esperança (1996) (parte 2/10)",
+       "dur": 888,
+       "inicio": 888,
+       "fim": 1776
+      },
+      {
+       "id": "bofx1DCW4qw",
+       "titulo": "Intervalo – Domingo Maior 11/06/1995",
+       "dur": 165,
+       "inicio": 164,
+       "fim": 329
+      },
+      {
+       "id": "UNQNsWQ-2GU",
+       "titulo": "Criança Esperança (1996) (parte 3/10)",
+       "dur": 889,
+       "inicio": 1776,
+       "fim": 2665
+      },
+      {
+       "id": "bofx1DCW4qw",
+       "titulo": "Intervalo – Domingo Maior 11/06/1995",
+       "dur": 164,
+       "inicio": 329,
+       "fim": 493
+      },
+      {
+       "id": "UNQNsWQ-2GU",
+       "titulo": "Criança Esperança (1996) (parte 4/10)",
+       "dur": 888,
+       "inicio": 2665,
+       "fim": 3553
+      },
+      {
+       "id": "bofx1DCW4qw",
+       "titulo": "Intervalo – Domingo Maior 11/06/1995",
+       "dur": 165,
+       "inicio": 493,
+       "fim": 658
+      },
+      {
+       "id": "UNQNsWQ-2GU",
+       "titulo": "Criança Esperança (1996) (parte 5/10)",
+       "dur": 889,
+       "inicio": 3553,
+       "fim": 4442
+      },
+      {
+       "id": "Ohfzx8Smd7Y",
+       "titulo": "Intervalo – Domingo Maior 14/09/1997",
+       "dur": 193,
+       "inicio": 0,
+       "fim": 193
+      },
+      {
+       "id": "UNQNsWQ-2GU",
+       "titulo": "Criança Esperança (1996) (parte 6/10)",
+       "dur": 888,
+       "inicio": 4442,
+       "fim": 5330
+      },
+      {
+       "id": "Ohfzx8Smd7Y",
+       "titulo": "Intervalo – Domingo Maior 14/09/1997",
+       "dur": 193,
+       "inicio": 193,
+       "fim": 386
+      },
+      {
+       "id": "UNQNsWQ-2GU",
+       "titulo": "Criança Esperança (1996) (parte 7/10)",
+       "dur": 888,
+       "inicio": 5330,
+       "fim": 6218
+      },
+      {
+       "id": "Ohfzx8Smd7Y",
+       "titulo": "Intervalo – Domingo Maior 14/09/1997",
+       "dur": 193,
+       "inicio": 386,
+       "fim": 579
+      },
+      {
+       "id": "UNQNsWQ-2GU",
+       "titulo": "Criança Esperança (1996) (parte 8/10)",
+       "dur": 889,
+       "inicio": 6218,
+       "fim": 7107
+      },
+      {
+       "id": "Ohfzx8Smd7Y",
+       "titulo": "Intervalo – Domingo Maior 14/09/1997",
+       "dur": 193,
+       "inicio": 579,
+       "fim": 772
+      },
+      {
+       "id": "UNQNsWQ-2GU",
+       "titulo": "Criança Esperança (1996) (parte 9/10)",
+       "dur": 888,
+       "inicio": 7107,
+       "fim": 7995
+      },
+      {
+       "id": "Ohfzx8Smd7Y",
+       "titulo": "Intervalo – Domingo Maior 14/09/1997",
+       "dur": 193,
+       "inicio": 772,
+       "fim": 965
+      },
+      {
+       "id": "UNQNsWQ-2GU",
+       "titulo": "Criança Esperança (1996) (parte 10/10)",
+       "dur": 889,
+       "inicio": 7995,
+       "fim": 8884
+      },
+      {
+       "id": "Ohfzx8Smd7Y",
+       "titulo": "Intervalo – Domingo Maior 14/09/1997",
+       "dur": 194,
+       "inicio": 965,
+       "fim": 1159
+      },
+      {
+       "id": "W0p7cwWFpwQ",
+       "titulo": "Vinheta de cartunista da Globo",
+       "dur": 30,
+       "inicio": 0,
+       "fim": 30
+      }
+     ],
+     "dias": [
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 32,
+   "nome": "MTV",
+   "cor": "#ffffff",
+   "faixas": [
+    {
+     "nome": "Madrugada de clipes",
+     "inicio": "00:00",
+     "itens": [
+      {
+       "id": "WboxXvJnLC8",
+       "titulo": "Clipes – fita MTV 1997 nº 1 – bloco 1/7",
+       "dur": 2238,
+       "inicio": 0,
+       "fim": 2238
+      },
+      {
+       "id": "pv4TB9vj8w8",
+       "titulo": "Intervalo – MTV 1997",
+       "dur": 204,
+       "inicio": 0,
+       "fim": 204
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 0,
+       "fim": 40
+      },
+      {
+       "id": "WboxXvJnLC8",
+       "titulo": "Clipes – fita MTV 1997 nº 1 – bloco 2/7",
+       "dur": 2238,
+       "inicio": 2238,
+       "fim": 4476
+      },
+      {
+       "id": "pv4TB9vj8w8",
+       "titulo": "Intervalo – MTV 1997",
+       "dur": 204,
+       "inicio": 204,
+       "fim": 408
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 40,
+       "fim": 80
+      },
+      {
+       "id": "WboxXvJnLC8",
+       "titulo": "Clipes – fita MTV 1997 nº 1 – bloco 3/7",
+       "dur": 2238,
+       "inicio": 4476,
+       "fim": 6714
+      },
+      {
+       "id": "pv4TB9vj8w8",
+       "titulo": "Intervalo – MTV 1997",
+       "dur": 205,
+       "inicio": 408,
+       "fim": 613
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 80,
+       "fim": 121
+      },
+      {
+       "id": "WboxXvJnLC8",
+       "titulo": "Clipes – fita MTV 1997 nº 1 – bloco 4/7",
+       "dur": 2239,
+       "inicio": 6714,
+       "fim": 8953
+      },
+      {
+       "id": "m_JDGrHICT4",
+       "titulo": "Intervalo – MTV outubro 1997",
+       "dur": 202,
+       "inicio": 0,
+       "fim": 202
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 121,
+       "fim": 161
+      },
+      {
+       "id": "WboxXvJnLC8",
+       "titulo": "Clipes – fita MTV 1997 nº 1 – bloco 5/7",
+       "dur": 2238,
+       "inicio": 8953,
+       "fim": 11191
+      },
+      {
+       "id": "m_JDGrHICT4",
+       "titulo": "Intervalo – MTV outubro 1997",
+       "dur": 202,
+       "inicio": 202,
+       "fim": 404
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 161,
+       "fim": 202
+      },
+      {
+       "id": "WboxXvJnLC8",
+       "titulo": "Clipes – fita MTV 1997 nº 1 – bloco 6/7",
+       "dur": 2238,
+       "inicio": 11191,
+       "fim": 13429
+      },
+      {
+       "id": "m_JDGrHICT4",
+       "titulo": "Intervalo – MTV outubro 1997",
+       "dur": 203,
+       "inicio": 404,
+       "fim": 607
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 202,
+       "fim": 242
+      },
+      {
+       "id": "WboxXvJnLC8",
+       "titulo": "Clipes – fita MTV 1997 nº 1 – bloco 7/7",
+       "dur": 2239,
+       "inicio": 13429,
+       "fim": 15668
+      },
+      {
+       "id": "Pfxq-lM4hYk",
+       "titulo": "Intervalo – MTV 1991",
+       "dur": 170,
+       "inicio": 0,
+       "fim": 170
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 242,
+       "fim": 282
+      },
+      {
+       "id": "QeXOqXiNQOE",
+       "titulo": "Clipes – fita MTV 1997 nº 3 – bloco 1/9",
+       "dur": 2297,
+       "inicio": 0,
+       "fim": 2297
+      },
+      {
+       "id": "Pfxq-lM4hYk",
+       "titulo": "Intervalo – MTV 1991",
+       "dur": 171,
+       "inicio": 170,
+       "fim": 341
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 282,
+       "fim": 323
+      },
+      {
+       "id": "QeXOqXiNQOE",
+       "titulo": "Clipes – fita MTV 1997 nº 3 – bloco 2/9",
+       "dur": 2298,
+       "inicio": 2297,
+       "fim": 4595
+      },
+      {
+       "id": "Pfxq-lM4hYk",
+       "titulo": "Intervalo – MTV 1991",
+       "dur": 171,
+       "inicio": 341,
+       "fim": 512
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 323,
+       "fim": 363
+      },
+      {
+       "id": "QeXOqXiNQOE",
+       "titulo": "Clipes – fita MTV 1997 nº 3 – bloco 3/9",
+       "dur": 2298,
+       "inicio": 4595,
+       "fim": 6893
+      },
+      {
+       "id": "euUDt1Oj4rE",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 166,
+       "inicio": 0,
+       "fim": 166
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 363,
+       "fim": 404
+      },
+      {
+       "id": "QeXOqXiNQOE",
+       "titulo": "Clipes – fita MTV 1997 nº 3 – bloco 4/9",
+       "dur": 2297,
+       "inicio": 6893,
+       "fim": 9190
+      },
+      {
+       "id": "euUDt1Oj4rE",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 166,
+       "inicio": 166,
+       "fim": 332
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 404,
+       "fim": 444
+      },
+      {
+       "id": "QeXOqXiNQOE",
+       "titulo": "Clipes – fita MTV 1997 nº 3 – bloco 5/9",
+       "dur": 2298,
+       "inicio": 9190,
+       "fim": 11488
+      },
+      {
+       "id": "euUDt1Oj4rE",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 166,
+       "inicio": 332,
+       "fim": 498
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 444,
+       "fim": 485
+      },
+      {
+       "id": "QeXOqXiNQOE",
+       "titulo": "Clipes – fita MTV 1997 nº 3 – bloco 6/9",
+       "dur": 2298,
+       "inicio": 11488,
+       "fim": 13786
+      },
+      {
+       "id": "w5s7lWHcl6s",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 183,
+       "inicio": 0,
+       "fim": 183
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 0,
+       "fim": 40
+      },
+      {
+       "id": "QeXOqXiNQOE",
+       "titulo": "Clipes – fita MTV 1997 nº 3 – bloco 7/9",
+       "dur": 2297,
+       "inicio": 13786,
+       "fim": 16083
+      },
+      {
+       "id": "w5s7lWHcl6s",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 184,
+       "inicio": 183,
+       "fim": 367
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 40,
+       "fim": 80
+      },
+      {
+       "id": "QeXOqXiNQOE",
+       "titulo": "Clipes – fita MTV 1997 nº 3 – bloco 8/9",
+       "dur": 2298,
+       "inicio": 16083,
+       "fim": 18381
+      },
+      {
+       "id": "-pjLW-Ga54M",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 171,
+       "inicio": 0,
+       "fim": 171
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 80,
+       "fim": 121
+      },
+      {
+       "id": "QeXOqXiNQOE",
+       "titulo": "Clipes – fita MTV 1997 nº 3 – bloco 9/9",
+       "dur": 2298,
+       "inicio": 18381,
+       "fim": 20679
+      },
+      {
+       "id": "-pjLW-Ga54M",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 172,
+       "inicio": 171,
+       "fim": 343
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 121,
+       "fim": 161
+      },
+      {
+       "id": "c1UYwNf-o9E",
+       "titulo": "Clipes – fita MTV 1997 nº 4 – bloco 1/8",
+       "dur": 2268,
+       "inicio": 0,
+       "fim": 2268
+      },
+      {
+       "id": "-pjLW-Ga54M",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 171,
+       "inicio": 343,
+       "fim": 514
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 161,
+       "fim": 202
+      },
+      {
+       "id": "c1UYwNf-o9E",
+       "titulo": "Clipes – fita MTV 1997 nº 4 – bloco 2/8",
+       "dur": 2269,
+       "inicio": 2268,
+       "fim": 4537
+      },
+      {
+       "id": "-pjLW-Ga54M",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 172,
+       "inicio": 514,
+       "fim": 686
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 202,
+       "fim": 242
+      },
+      {
+       "id": "c1UYwNf-o9E",
+       "titulo": "Clipes – fita MTV 1997 nº 4 – bloco 3/8",
+       "dur": 2268,
+       "inicio": 4537,
+       "fim": 6805
+      },
+      {
+       "id": "-pjLW-Ga54M",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 172,
+       "inicio": 686,
+       "fim": 858
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 242,
+       "fim": 282
+      },
+      {
+       "id": "c1UYwNf-o9E",
+       "titulo": "Clipes – fita MTV 1997 nº 4 – bloco 4/8",
+       "dur": 2269,
+       "inicio": 6805,
+       "fim": 9074
+      },
+      {
+       "id": "Qa34DE7x1m4",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 163,
+       "inicio": 0,
+       "fim": 163
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 282,
+       "fim": 323
+      },
+      {
+       "id": "c1UYwNf-o9E",
+       "titulo": "Clipes – fita MTV 1997 nº 4 – bloco 5/8",
+       "dur": 2269,
+       "inicio": 9074,
+       "fim": 11343
+      },
+      {
+       "id": "Qa34DE7x1m4",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 164,
+       "inicio": 163,
+       "fim": 327
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 323,
+       "fim": 363
+      },
+      {
+       "id": "c1UYwNf-o9E",
+       "titulo": "Clipes – fita MTV 1997 nº 4 – bloco 6/8",
+       "dur": 2268,
+       "inicio": 11343,
+       "fim": 13611
+      },
+      {
+       "id": "Qa34DE7x1m4",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 163,
+       "inicio": 327,
+       "fim": 490
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 363,
+       "fim": 404
+      },
+      {
+       "id": "c1UYwNf-o9E",
+       "titulo": "Clipes – fita MTV 1997 nº 4 – bloco 7/8",
+       "dur": 2269,
+       "inicio": 13611,
+       "fim": 15880
+      },
+      {
+       "id": "Qa34DE7x1m4",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 164,
+       "inicio": 490,
+       "fim": 654
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 404,
+       "fim": 444
+      },
+      {
+       "id": "c1UYwNf-o9E",
+       "titulo": "Clipes – fita MTV 1997 nº 4 – bloco 8/8",
+       "dur": 2269,
+       "inicio": 15880,
+       "fim": 18149
+      },
+      {
+       "id": "zJHy9R4BQBM",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 171,
+       "inicio": 0,
+       "fim": 171
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 444,
+       "fim": 485
+      },
+      {
+       "id": "jAPPsDYJirU",
+       "titulo": "Clipes – fita MTV 1997/98 – bloco 1/5",
+       "dur": 2570,
+       "inicio": 0,
+       "fim": 2570
+      },
+      {
+       "id": "zJHy9R4BQBM",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 171,
+       "inicio": 171,
+       "fim": 342
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 0,
+       "fim": 40
+      },
+      {
+       "id": "jAPPsDYJirU",
+       "titulo": "Clipes – fita MTV 1997/98 – bloco 2/5",
+       "dur": 2571,
+       "inicio": 2570,
+       "fim": 5141
+      },
+      {
+       "id": "zJHy9R4BQBM",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 171,
+       "inicio": 342,
+       "fim": 513
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 40,
+       "fim": 80
+      },
+      {
+       "id": "jAPPsDYJirU",
+       "titulo": "Clipes – fita MTV 1997/98 – bloco 3/5",
+       "dur": 2571,
+       "inicio": 5141,
+       "fim": 7712
+      },
+      {
+       "id": "zJHy9R4BQBM",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 172,
+       "inicio": 513,
+       "fim": 685
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 80,
+       "fim": 121
+      },
+      {
+       "id": "jAPPsDYJirU",
+       "titulo": "Clipes – fita MTV 1997/98 – bloco 4/5",
+       "dur": 2571,
+       "inicio": 7712,
+       "fim": 10283
+      },
+      {
+       "id": "zJHy9R4BQBM",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 171,
+       "inicio": 685,
+       "fim": 856
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 121,
+       "fim": 161
+      },
+      {
+       "id": "jAPPsDYJirU",
+       "titulo": "Clipes – fita MTV 1997/98 – bloco 5/5",
+       "dur": 2571,
+       "inicio": 10283,
+       "fim": 12854
+      },
+      {
+       "id": "zJHy9R4BQBM",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 171,
+       "inicio": 856,
+       "fim": 1027
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 161,
+       "fim": 202
+      }
+     ]
+    },
+    {
+     "nome": "Clipes da manhã",
+     "inicio": "06:00",
+     "itens": [
+      {
+       "id": "88sJZgseqq0",
+       "titulo": "Clipes – fita MTV 1998 (com Chico Science) – bloco 1/7",
+       "dur": 2510,
+       "inicio": 0,
+       "fim": 2510
+      },
+      {
+       "id": "pv4TB9vj8w8",
+       "titulo": "Intervalo – MTV 1997",
+       "dur": 204,
+       "inicio": 0,
+       "fim": 204
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 202,
+       "fim": 242
+      },
+      {
+       "id": "88sJZgseqq0",
+       "titulo": "Clipes – fita MTV 1998 (com Chico Science) – bloco 2/7",
+       "dur": 2510,
+       "inicio": 2510,
+       "fim": 5020
+      },
+      {
+       "id": "pv4TB9vj8w8",
+       "titulo": "Intervalo – MTV 1997",
+       "dur": 204,
+       "inicio": 204,
+       "fim": 408
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 242,
+       "fim": 282
+      },
+      {
+       "id": "88sJZgseqq0",
+       "titulo": "Clipes – fita MTV 1998 (com Chico Science) – bloco 3/7",
+       "dur": 2510,
+       "inicio": 5020,
+       "fim": 7530
+      },
+      {
+       "id": "pv4TB9vj8w8",
+       "titulo": "Intervalo – MTV 1997",
+       "dur": 205,
+       "inicio": 408,
+       "fim": 613
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 282,
+       "fim": 323
+      },
+      {
+       "id": "88sJZgseqq0",
+       "titulo": "Clipes – fita MTV 1998 (com Chico Science) – bloco 4/7",
+       "dur": 2510,
+       "inicio": 7530,
+       "fim": 10040
+      },
+      {
+       "id": "m_JDGrHICT4",
+       "titulo": "Intervalo – MTV outubro 1997",
+       "dur": 202,
+       "inicio": 0,
+       "fim": 202
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 323,
+       "fim": 363
+      },
+      {
+       "id": "88sJZgseqq0",
+       "titulo": "Clipes – fita MTV 1998 (com Chico Science) – bloco 5/7",
+       "dur": 2510,
+       "inicio": 10040,
+       "fim": 12550
+      },
+      {
+       "id": "m_JDGrHICT4",
+       "titulo": "Intervalo – MTV outubro 1997",
+       "dur": 202,
+       "inicio": 202,
+       "fim": 404
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 363,
+       "fim": 404
+      },
+      {
+       "id": "88sJZgseqq0",
+       "titulo": "Clipes – fita MTV 1998 (com Chico Science) – bloco 6/7",
+       "dur": 2510,
+       "inicio": 12550,
+       "fim": 15060
+      },
+      {
+       "id": "m_JDGrHICT4",
+       "titulo": "Intervalo – MTV outubro 1997",
+       "dur": 203,
+       "inicio": 404,
+       "fim": 607
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 404,
+       "fim": 444
+      },
+      {
+       "id": "88sJZgseqq0",
+       "titulo": "Clipes – fita MTV 1998 (com Chico Science) – bloco 7/7",
+       "dur": 2511,
+       "inicio": 15060,
+       "fim": 17571
+      },
+      {
+       "id": "Pfxq-lM4hYk",
+       "titulo": "Intervalo – MTV 1991",
+       "dur": 170,
+       "inicio": 0,
+       "fim": 170
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 444,
+       "fim": 485
+      },
+      {
+       "id": "GvAFETxuJBE",
+       "titulo": "Clipes – fita MTV 1998/2000 – bloco 1/6",
+       "dur": 2502,
+       "inicio": 0,
+       "fim": 2502
+      },
+      {
+       "id": "Pfxq-lM4hYk",
+       "titulo": "Intervalo – MTV 1991",
+       "dur": 171,
+       "inicio": 170,
+       "fim": 341
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 0,
+       "fim": 40
+      },
+      {
+       "id": "GvAFETxuJBE",
+       "titulo": "Clipes – fita MTV 1998/2000 – bloco 2/6",
+       "dur": 2502,
+       "inicio": 2502,
+       "fim": 5004
+      },
+      {
+       "id": "Pfxq-lM4hYk",
+       "titulo": "Intervalo – MTV 1991",
+       "dur": 171,
+       "inicio": 341,
+       "fim": 512
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 40,
+       "fim": 80
+      },
+      {
+       "id": "GvAFETxuJBE",
+       "titulo": "Clipes – fita MTV 1998/2000 – bloco 3/6",
+       "dur": 2503,
+       "inicio": 5004,
+       "fim": 7507
+      },
+      {
+       "id": "euUDt1Oj4rE",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 166,
+       "inicio": 0,
+       "fim": 166
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 80,
+       "fim": 121
+      },
+      {
+       "id": "GvAFETxuJBE",
+       "titulo": "Clipes – fita MTV 1998/2000 – bloco 4/6",
+       "dur": 2502,
+       "inicio": 7507,
+       "fim": 10009
+      },
+      {
+       "id": "euUDt1Oj4rE",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 166,
+       "inicio": 166,
+       "fim": 332
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 121,
+       "fim": 161
+      },
+      {
+       "id": "GvAFETxuJBE",
+       "titulo": "Clipes – fita MTV 1998/2000 – bloco 5/6",
+       "dur": 2502,
+       "inicio": 10009,
+       "fim": 12511
+      },
+      {
+       "id": "euUDt1Oj4rE",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 166,
+       "inicio": 332,
+       "fim": 498
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 161,
+       "fim": 202
+      },
+      {
+       "id": "GvAFETxuJBE",
+       "titulo": "Clipes – fita MTV 1998/2000 – bloco 6/6",
+       "dur": 2503,
+       "inicio": 12511,
+       "fim": 15014
+      },
+      {
+       "id": "w5s7lWHcl6s",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 183,
+       "inicio": 0,
+       "fim": 183
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 202,
+       "fim": 242
+      },
+      {
+       "id": "OQXTDSzP2Ag",
+       "titulo": "Clipes – Rock Brasil MTV 2000/01 – bloco 1/9",
+       "dur": 2464,
+       "inicio": 0,
+       "fim": 2464
+      },
+      {
+       "id": "w5s7lWHcl6s",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 184,
+       "inicio": 183,
+       "fim": 367
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 242,
+       "fim": 282
+      },
+      {
+       "id": "OQXTDSzP2Ag",
+       "titulo": "Clipes – Rock Brasil MTV 2000/01 – bloco 2/9",
+       "dur": 2464,
+       "inicio": 2464,
+       "fim": 4928
+      },
+      {
+       "id": "-pjLW-Ga54M",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 171,
+       "inicio": 0,
+       "fim": 171
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 282,
+       "fim": 323
+      },
+      {
+       "id": "OQXTDSzP2Ag",
+       "titulo": "Clipes – Rock Brasil MTV 2000/01 – bloco 3/9",
+       "dur": 2464,
+       "inicio": 4928,
+       "fim": 7392
+      },
+      {
+       "id": "-pjLW-Ga54M",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 172,
+       "inicio": 171,
+       "fim": 343
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 323,
+       "fim": 363
+      },
+      {
+       "id": "OQXTDSzP2Ag",
+       "titulo": "Clipes – Rock Brasil MTV 2000/01 – bloco 4/9",
+       "dur": 2464,
+       "inicio": 7392,
+       "fim": 9856
+      },
+      {
+       "id": "-pjLW-Ga54M",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 171,
+       "inicio": 343,
+       "fim": 514
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 363,
+       "fim": 404
+      },
+      {
+       "id": "OQXTDSzP2Ag",
+       "titulo": "Clipes – Rock Brasil MTV 2000/01 – bloco 5/9",
+       "dur": 2464,
+       "inicio": 9856,
+       "fim": 12320
+      },
+      {
+       "id": "-pjLW-Ga54M",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 172,
+       "inicio": 514,
+       "fim": 686
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 404,
+       "fim": 444
+      },
+      {
+       "id": "OQXTDSzP2Ag",
+       "titulo": "Clipes – Rock Brasil MTV 2000/01 – bloco 6/9",
+       "dur": 2464,
+       "inicio": 12320,
+       "fim": 14784
+      },
+      {
+       "id": "-pjLW-Ga54M",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 172,
+       "inicio": 686,
+       "fim": 858
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 444,
+       "fim": 485
+      },
+      {
+       "id": "OQXTDSzP2Ag",
+       "titulo": "Clipes – Rock Brasil MTV 2000/01 – bloco 7/9",
+       "dur": 2464,
+       "inicio": 14784,
+       "fim": 17248
+      },
+      {
+       "id": "Qa34DE7x1m4",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 163,
+       "inicio": 0,
+       "fim": 163
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 0,
+       "fim": 40
+      },
+      {
+       "id": "OQXTDSzP2Ag",
+       "titulo": "Clipes – Rock Brasil MTV 2000/01 – bloco 8/9",
+       "dur": 2464,
+       "inicio": 17248,
+       "fim": 19712
+      },
+      {
+       "id": "Qa34DE7x1m4",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 164,
+       "inicio": 163,
+       "fim": 327
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 40,
+       "fim": 80
+      },
+      {
+       "id": "OQXTDSzP2Ag",
+       "titulo": "Clipes – Rock Brasil MTV 2000/01 – bloco 9/9",
+       "dur": 2465,
+       "inicio": 19712,
+       "fim": 22177
+      },
+      {
+       "id": "Qa34DE7x1m4",
+       "titulo": "Intervalo – MTV 1998",
+       "dur": 163,
+       "inicio": 327,
+       "fim": 490
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 80,
+       "fim": 121
+      }
+     ]
+    },
+    {
+     "nome": "Disk MTV / Top 20 Brasil",
+     "inicio": "12:00",
+     "itens": [
+      {
+       "id": "cPjZroz22z0",
+       "titulo": "Disk MTV (10/08/2000, íntegra)",
+       "dur": 2992
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 121,
+       "fim": 161
+      },
+      {
+       "id": "1Z0XpydWS10",
+       "titulo": "Top 20 Brasil (1991)",
+       "dur": 3233
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 161,
+       "fim": 202
+      },
+      {
+       "id": "VIqlDg24REU",
+       "titulo": "Disk MTV com Sarah Oliveira (15/11/2000)",
+       "dur": 2472
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 202,
+       "fim": 242
+      },
+      {
+       "id": "wS0rei_5c-M",
+       "titulo": "Disk MTV com Legião Urbana (1994)",
+       "dur": 1306
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 242,
+       "fim": 282
+      },
+      {
+       "id": "9_fYts1h2lY",
+       "titulo": "Disk MTV com Chico Science & Nação Zumbi (1994)",
+       "dur": 909
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 282,
+       "fim": 323
+      },
+      {
+       "id": "h_HZzskxTjs",
+       "titulo": "Disk MTV especial – despedida de Sabrina Parlatore (2000)",
+       "dur": 849
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 323,
+       "fim": 363
+      }
+     ]
+    },
+    {
+     "nome": "Rock Brasil ao vivo – Luau, Supernova e MTV na Estrada",
+     "inicio": "14:00",
+     "itens": [
+      {
+       "id": "VcHA_uka9x0",
+       "titulo": "Charlie Brown Jr. no Luau MTV (1999)",
+       "dur": 2732
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 363,
+       "fim": 404
+      },
+      {
+       "id": "XsOzWtNTpCU",
+       "titulo": "O Rappa – Luau MTV (2000)",
+       "dur": 2838
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 404,
+       "fim": 444
+      },
+      {
+       "id": "1vLyD3xH6xw",
+       "titulo": "Raimundos – Balada MTV (1999)",
+       "dur": 2863
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 444,
+       "fim": 485
+      },
+      {
+       "id": "BiEbMR7gVI4",
+       "titulo": "Los Hermanos – show em São Paulo, MTV (1999)",
+       "dur": 1329
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 0,
+       "fim": 40
+      },
+      {
+       "id": "VkPUIJnCoMs",
+       "titulo": "Planet Hemp – MTV ao vivo (2000)",
+       "dur": 2843
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 40,
+       "fim": 80
+      },
+      {
+       "id": "iV1bdXikMlQ",
+       "titulo": "Mamonas Assassinas – MTV na Estrada (1996)",
+       "dur": 3208
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 80,
+       "fim": 121
+      },
+      {
+       "id": "MEHMuKTG8Ro",
+       "titulo": "Skank – MTV ao vivo (1994)",
+       "dur": 2684
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 121,
+       "fim": 161
+      },
+      {
+       "id": "kXlRCQGC_Uo",
+       "titulo": "Sepultura – MTV na Estrada (1996)",
+       "dur": 1749
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 161,
+       "fim": 202
+      },
+      {
+       "id": "2CCps9BvoDU",
+       "titulo": "Charlie Brown Jr. – Supernova MTV (2001)",
+       "dur": 1722
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 202,
+       "fim": 242
+      },
+      {
+       "id": "nZMAsVDSnRA",
+       "titulo": "Raimundos – Luau MTV",
+       "dur": 2943
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 242,
+       "fim": 282
+      },
+      {
+       "id": "_KlWGmfg6CI",
+       "titulo": "O Rappa – Luau MTV (2004)",
+       "dur": 2471
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 282,
+       "fim": 323
+      },
+      {
+       "id": "j-3ID94rpdk",
+       "titulo": "Los Hermanos – Luau MTV",
+       "dur": 3023
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 323,
+       "fim": 363
+      },
+      {
+       "id": "wjFwsNFwl1o",
+       "titulo": "Pato Fu – Luau MTV (2003)",
+       "dur": 2996
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 363,
+       "fim": 404
+      },
+      {
+       "id": "BLssqx9jvnA",
+       "titulo": "Natiruts – Luau MTV",
+       "dur": 1656
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 404,
+       "fim": 444
+      },
+      {
+       "id": "KYwnso1qqFw",
+       "titulo": "Raimundos – Supernova MTV (2001)",
+       "dur": 1882
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 444,
+       "fim": 485
+      },
+      {
+       "id": "Riv4sElE93g",
+       "titulo": "Sepultura – MTV na Estrada (1998)",
+       "dur": 1332
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 0,
+       "fim": 40
+      },
+      {
+       "id": "D3602NQ8zeM",
+       "titulo": "Charlie Brown Jr. – Garagem do Edgard (2004)",
+       "dur": 1377
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 40,
+       "fim": 80
+      },
+      {
+       "id": "Jv9s6yEvn0U",
+       "titulo": "Cássia Eller – Supernova MTV (2001)",
+       "dur": 958
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 80,
+       "fim": 121
+      }
+     ]
+    },
+    {
+     "nome": "Programas da tarde – Barraco, Rock Gol, Piores Clipes",
+     "inicio": "17:00",
+     "itens": [
+      {
+       "id": "RETCFe-vNks",
+       "titulo": "Barraco MTV (1997)",
+       "dur": 3946
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 121,
+       "fim": 161
+      },
+      {
+       "id": "1FjoM2PI96g",
+       "titulo": "Final do MTV Rock e Gol 98 (22/05/1998)",
+       "dur": 1216
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 161,
+       "fim": 202
+      },
+      {
+       "id": "gZW3dqX7nh4",
+       "titulo": "Piores Clipes do Mundo (out/2001)",
+       "dur": 2428
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 202,
+       "fim": 242
+      },
+      {
+       "id": "7F-0MdLylXA",
+       "titulo": "Hermes & Renato – 1ª temporada",
+       "dur": 1994
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 242,
+       "fim": 282
+      },
+      {
+       "id": "flwyhIPz0E8",
+       "titulo": "Barraco MTV (1996) – cantar em inglês x português",
+       "dur": 2984
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 282,
+       "fim": 323
+      },
+      {
+       "id": "rvLWrND9ZCw",
+       "titulo": "Rock e Gol 1997 – Viper x MTV Team",
+       "dur": 1155
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 323,
+       "fim": 363
+      },
+      {
+       "id": "51RRHxoPBXo",
+       "titulo": "Lado B (2000)",
+       "dur": 2471
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 363,
+       "fim": 404
+      },
+      {
+       "id": "zSDOtErURAk",
+       "titulo": "Piores Clipes do Mundo – com a banda Garagem (1999)",
+       "dur": 1162
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 404,
+       "fim": 444
+      },
+      {
+       "id": "bAEPGVzeins",
+       "titulo": "Fúria Metal – Especial Super Metal Festival (1994)",
+       "dur": 2731
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 444,
+       "fim": 485
+      },
+      {
+       "id": "RZluy_y5iTA",
+       "titulo": "Gordo a Go-Go – Sérgio Mallandro e Bozo (2000)",
+       "dur": 2174
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 0,
+       "fim": 40
+      },
+      {
+       "id": "LlWhpuUAxys",
+       "titulo": "MTV Rock e Gol 1998 – melhores momentos",
+       "dur": 522
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 40,
+       "fim": 80
+      },
+      {
+       "id": "Kj-U4-9vo0U",
+       "titulo": "Romance MTV (1997)",
+       "dur": 2679
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 80,
+       "fim": 121
+      },
+      {
+       "id": "OrhMDE6oVhk",
+       "titulo": "Hermes e Renato – programa completo (2004)",
+       "dur": 1264
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 121,
+       "fim": 161
+      },
+      {
+       "id": "EpDkDarM8CY",
+       "titulo": "Festa MTV (1995)",
+       "dur": 638
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 161,
+       "fim": 202
+      },
+      {
+       "id": "K1dZI-Ten7Y",
+       "titulo": "Aglomerado + comerciais (1995)",
+       "dur": 909
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 202,
+       "fim": 242
+      }
+     ]
+    },
+    {
+     "nome": "Especial bandas nacionais",
+     "inicio": "20:00",
+     "itens": [
+      {
+       "id": "dBfXB279W2U",
+       "titulo": "Charlie Brown Jr. – Especial MTV (2003)",
+       "dur": 2699
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 242,
+       "fim": 282
+      },
+      {
+       "id": "WiFxAVJcTOk",
+       "titulo": "Planet Hemp – documentário + show MTV (2000)",
+       "dur": 4077
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 282,
+       "fim": 323
+      },
+      {
+       "id": "LB8tugjfYqM",
+       "titulo": "Racionais MC's no Yo! MTV (1994)",
+       "dur": 1251
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 323,
+       "fim": 363
+      },
+      {
+       "id": "TEGSHSUGwxw",
+       "titulo": "Skank – lançamento de Samba Poconé na MTV (1996)",
+       "dur": 2824
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 363,
+       "fim": 404
+      },
+      {
+       "id": "r5bxeKbliOM",
+       "titulo": "Chico Science & Nação Zumbi (1994)",
+       "dur": 2658
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 404,
+       "fim": 444
+      },
+      {
+       "id": "w0hVkyhs36M",
+       "titulo": "Titãs no Gás Total (1995)",
+       "dur": 1322
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 444,
+       "fim": 485
+      },
+      {
+       "id": "Zo4auMvNqJI",
+       "titulo": "Racionais MC's – entrevista completa ao Yo! MTV",
+       "dur": 2691
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 0,
+       "fim": 40
+      },
+      {
+       "id": "y_uCYLNZGNs",
+       "titulo": "Gordo a Go-Go – Raimundos + Felinas (2001)",
+       "dur": 3001
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 40,
+       "fim": 80
+      },
+      {
+       "id": "6ZIXCQfBAW0",
+       "titulo": "Sepultura no Fúria MTV (1997)",
+       "dur": 1168
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 80,
+       "fim": 121
+      },
+      {
+       "id": "Z2S3WlqMyr4",
+       "titulo": "Yo! Especial Sabotage (2003)",
+       "dur": 2947
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 121,
+       "fim": 161
+      },
+      {
+       "id": "4SN9q70C9-g",
+       "titulo": "Mr. Catra, Dr. Rocha e DJ Edgar no Yo! MTV Raps (1996)",
+       "dur": 666
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 161,
+       "fim": 202
+      },
+      {
+       "id": "ZTEF8dSAh-s",
+       "titulo": "Charlie Brown Jr. – Família MTV com Chorão (2005)",
+       "dur": 5220
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 202,
+       "fim": 242
+      }
+     ]
+    },
+    {
+     "nome": "Acústico MTV",
+     "inicio": "22:00",
+     "itens": [
+      {
+       "id": "uO66M52Yp-A",
+       "titulo": "Acústico MTV – Barão Vermelho (1991)",
+       "dur": 2102
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 242,
+       "fim": 282
+      },
+      {
+       "id": "Df4rsdTRgb4",
+       "titulo": "Acústico MTV – Titãs (1997)",
+       "dur": 4585
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 282,
+       "fim": 323
+      },
+      {
+       "id": "LtsAiAbeFvI",
+       "titulo": "Acústico MTV – Legião Urbana (1992)",
+       "dur": 4592
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 323,
+       "fim": 363
+      },
+      {
+       "id": "TVB5xB_K29c",
+       "titulo": "Acústico MTV – Cidade Negra (2002)",
+       "dur": 5000
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 363,
+       "fim": 404
+      },
+      {
+       "id": "YYJLTtuibFg",
+       "titulo": "Acústico MTV – Gal Costa (1997)",
+       "dur": 5006
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 404,
+       "fim": 444
+      },
+      {
+       "id": "L-DM4eL2Cqs",
+       "titulo": "Acústico MTV – O Rappa (2005)",
+       "dur": 4547
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 444,
+       "fim": 485
+      },
+      {
+       "id": "6ObczHX7ufI",
+       "titulo": "Acústico MTV – Charlie Brown Jr. (2003)",
+       "dur": 4259
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 0,
+       "fim": 40
+      },
+      {
+       "id": "9BgiIfaXTtA",
+       "titulo": "Acústico MTV – Engenheiros do Hawaii (2004)",
+       "dur": 3955
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 40,
+       "fim": 80
+      },
+      {
+       "id": "6yzvj5fZGi8",
+       "titulo": "Acústico MTV – Ira! (2004)",
+       "dur": 5037
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 80,
+       "fim": 121
+      },
+      {
+       "id": "15JIaQE_Zwo",
+       "titulo": "Acústico MTV – Capital Inicial (2000)",
+       "dur": 3455
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 121,
+       "fim": 161
+      },
+      {
+       "id": "FNCR0x81-4I",
+       "titulo": "Acústico MTV – Kid Abelha (2002)",
+       "dur": 4235
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 161,
+       "fim": 202
+      }
+     ]
+    },
+    {
+     "nome": "Video Music Brasil",
+     "inicio": "20:00",
+     "itens": [
+      {
+       "id": "5MR-19xyts0",
+       "titulo": "MTV Video Music Brasil 1996",
+       "dur": 4365
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 202,
+       "fim": 242
+      },
+      {
+       "id": "EUIJqY-oEuU",
+       "titulo": "MTV Video Music Brasil 1997",
+       "dur": 3601
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 242,
+       "fim": 282
+      },
+      {
+       "id": "QRTEBy5hifA",
+       "titulo": "MTV Video Music Brasil 1998",
+       "dur": 3610
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 282,
+       "fim": 323
+      },
+      {
+       "id": "qL27HOa3YWg",
+       "titulo": "MTV Video Music Brasil 1999",
+       "dur": 6430
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 40,
+       "inicio": 323,
+       "fim": 363
+      },
+      {
+       "id": "gVrkA4CQT2A",
+       "titulo": "Primeiro VMB – trecho (1995)",
+       "dur": 1365
+      },
+      {
+       "id": "fw9LQYCa6NA",
+       "titulo": "Vinheta – MTV Brasil",
+       "dur": 41,
+       "inicio": 363,
+       "fim": 404
+      }
+     ],
+     "dias": [
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 41,
+   "nome": "FOX KIDS",
+   "cor": "#ff7a00",
+   "faixas": [
+    {
+     "nome": "Madrugada Fox Kids (reprises)",
+     "inicio": "00:00",
+     "itens": [
+      {
+       "serie": "BOBBY",
+       "titulo": "O Fantástico Mundo de Bobby",
+       "dur": 1275
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 0,
+       "fim": 144
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "VR",
+       "titulo": "VR Troopers",
+       "dur": 1277
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 144,
+       "fim": 288
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "MMPR",
+       "titulo": "Power Rangers Mighty Morphin",
+       "dur": 1218
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 288,
+       "fim": 432
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "BEETLE",
+       "titulo": "Big Bad Beetleborgs",
+       "dur": 1230
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 432,
+       "fim": 576
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "ARANHA",
+       "titulo": "Homem-Aranha (1994)",
+       "dur": 1210
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 576,
+       "fim": 720
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "BOBBY",
+       "titulo": "O Fantástico Mundo de Bobby",
+       "dur": 1275
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 720,
+       "fim": 864
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "VR",
+       "titulo": "VR Troopers",
+       "dur": 1277
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 864,
+       "fim": 1008
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "MMPR",
+       "titulo": "Power Rangers Mighty Morphin",
+       "dur": 1218
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 1008,
+       "fim": 1152
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "BEETLE",
+       "titulo": "Big Bad Beetleborgs",
+       "dur": 1230
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 1152,
+       "fim": 1296
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "ARANHA",
+       "titulo": "Homem-Aranha (1994)",
+       "dur": 1210
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 145,
+       "inicio": 1296,
+       "fim": 1441
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "BOBBY",
+       "titulo": "O Fantástico Mundo de Bobby",
+       "dur": 1275
+      },
+      {
+       "id": "VhJy1wkohqA",
+       "titulo": "Intervalo – Fox Kids fim de 1999",
+       "dur": 163,
+       "inicio": 0,
+       "fim": 163
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "VR",
+       "titulo": "VR Troopers",
+       "dur": 1277
+      },
+      {
+       "id": "VhJy1wkohqA",
+       "titulo": "Intervalo – Fox Kids fim de 1999",
+       "dur": 164,
+       "inicio": 163,
+       "fim": 327
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "MMPR",
+       "titulo": "Power Rangers Mighty Morphin",
+       "dur": 1218
+      },
+      {
+       "id": "VhJy1wkohqA",
+       "titulo": "Intervalo – Fox Kids fim de 1999",
+       "dur": 163,
+       "inicio": 327,
+       "fim": 490
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "BEETLE",
+       "titulo": "Big Bad Beetleborgs",
+       "dur": 1230
+      },
+      {
+       "id": "VhJy1wkohqA",
+       "titulo": "Intervalo – Fox Kids fim de 1999",
+       "dur": 164,
+       "inicio": 490,
+       "fim": 654
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "ARANHA",
+       "titulo": "Homem-Aranha (1994)",
+       "dur": 1210
+      },
+      {
+       "id": "VhJy1wkohqA",
+       "titulo": "Intervalo – Fox Kids fim de 1999",
+       "dur": 164,
+       "inicio": 654,
+       "fim": 818
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "id": "KLt0IwV-UCQ",
+       "titulo": "Intervalo – Fox Kids Brasil",
+       "dur": 142,
+       "inicio": 141,
+       "fim": 283
+      },
+      {
+       "id": "KLt0IwV-UCQ",
+       "titulo": "Intervalo – Fox Kids Brasil",
+       "dur": 141,
+       "inicio": 283,
+       "fim": 424
+      },
+      {
+       "id": "KLt0IwV-UCQ",
+       "titulo": "Intervalo – Fox Kids Brasil",
+       "dur": 142,
+       "inicio": 424,
+       "fim": 566
+      },
+      {
+       "id": "HzUBLPw8nbI",
+       "titulo": "Intervalo – comerciais Fox Kids",
+       "dur": 147,
+       "inicio": 0,
+       "fim": 147
+      },
+      {
+       "id": "HzUBLPw8nbI",
+       "titulo": "Intervalo – comerciais Fox Kids",
+       "dur": 64,
+       "inicio": 147,
+       "fim": 211
+      }
+     ]
+    },
+    {
+     "nome": "O Fantástico Mundo de Bobby",
+     "inicio": "06:00",
+     "itens": [
+      {
+       "serie": "BOBBY",
+       "titulo": "O Fantástico Mundo de Bobby",
+       "dur": 1275
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 0,
+       "fim": 144
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "BOBBY",
+       "titulo": "O Fantástico Mundo de Bobby",
+       "dur": 1275
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 144,
+       "fim": 288
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "BOBBY",
+       "titulo": "O Fantástico Mundo de Bobby",
+       "dur": 1275
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 288,
+       "fim": 432
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "BOBBY",
+       "titulo": "O Fantástico Mundo de Bobby",
+       "dur": 1275
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 432,
+       "fim": 576
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "BOBBY",
+       "titulo": "O Fantástico Mundo de Bobby",
+       "dur": 1275
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 576,
+       "fim": 720
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 80,
+       "inicio": 864,
+       "fim": 944
+      }
+     ]
+    },
+    {
+     "nome": "VR Troopers",
+     "inicio": "08:00",
+     "itens": [
+      {
+       "serie": "VR",
+       "titulo": "VR Troopers",
+       "dur": 1277
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 0,
+       "fim": 144
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "VR",
+       "titulo": "VR Troopers",
+       "dur": 1277
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 144,
+       "fim": 288
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "VR",
+       "titulo": "VR Troopers",
+       "dur": 1277
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 288,
+       "fim": 432
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "VR",
+       "titulo": "VR Troopers",
+       "dur": 1277
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 432,
+       "fim": 576
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "VR",
+       "titulo": "VR Troopers",
+       "dur": 1277
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 576,
+       "fim": 720
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 70,
+       "inicio": 864,
+       "fim": 934
+      }
+     ]
+    },
+    {
+     "nome": "Power Rangers Mighty Morphin",
+     "inicio": "10:00",
+     "itens": [
+      {
+       "serie": "MMPR",
+       "titulo": "Power Rangers Mighty Morphin",
+       "dur": 1218
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 0,
+       "fim": 144
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "MMPR",
+       "titulo": "Power Rangers Mighty Morphin",
+       "dur": 1218
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 144,
+       "fim": 288
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "MMPR",
+       "titulo": "Power Rangers Mighty Morphin",
+       "dur": 1218
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 288,
+       "fim": 432
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "MMPR",
+       "titulo": "Power Rangers Mighty Morphin",
+       "dur": 1218
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 432,
+       "fim": 576
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "MMPR",
+       "titulo": "Power Rangers Mighty Morphin",
+       "dur": 1218
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 576,
+       "fim": 720
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 864,
+       "fim": 1008
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 1008,
+       "fim": 1152
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 77,
+       "inicio": 1152,
+       "fim": 1229
+      }
+     ]
+    },
+    {
+     "nome": "Eek! The Cat + Bobby (reprise)",
+     "inicio": "12:00",
+     "itens": [
+      {
+       "serie": "EEK",
+       "titulo": "Eek! The Cat",
+       "dur": 800
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 0,
+       "fim": 144
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "BOBBY",
+       "titulo": "O Fantástico Mundo de Bobby",
+       "dur": 1275
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 144,
+       "fim": 288
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "EEK",
+       "titulo": "Eek! The Cat",
+       "dur": 800
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 288,
+       "fim": 432
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "BOBBY",
+       "titulo": "O Fantástico Mundo de Bobby",
+       "dur": 1275
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 432,
+       "fim": 576
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "EEK",
+       "titulo": "Eek! The Cat",
+       "dur": 800
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 576,
+       "fim": 720
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "BOBBY",
+       "titulo": "O Fantástico Mundo de Bobby",
+       "dur": 1275
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 720,
+       "fim": 864
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 81,
+       "inicio": 1008,
+       "fim": 1089
+      }
+     ]
+    },
+    {
+     "nome": "Homem-Aranha",
+     "inicio": "14:00",
+     "itens": [
+      {
+       "serie": "ARANHA",
+       "titulo": "Homem-Aranha (1994)",
+       "dur": 1210
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 0,
+       "fim": 144
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "ARANHA",
+       "titulo": "Homem-Aranha (1994)",
+       "dur": 1210
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 144,
+       "fim": 288
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "ARANHA",
+       "titulo": "Homem-Aranha (1994)",
+       "dur": 1210
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 288,
+       "fim": 432
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "ARANHA",
+       "titulo": "Homem-Aranha (1994)",
+       "dur": 1210
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 432,
+       "fim": 576
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "ARANHA",
+       "titulo": "Homem-Aranha (1994)",
+       "dur": 1210
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 576,
+       "fim": 720
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 864,
+       "fim": 1008
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 1008,
+       "fim": 1152
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 117,
+       "inicio": 1152,
+       "fim": 1269
+      }
+     ]
+    },
+    {
+     "nome": "Big Bad Beetleborgs",
+     "inicio": "16:00",
+     "itens": [
+      {
+       "serie": "BEETLE",
+       "titulo": "Big Bad Beetleborgs",
+       "dur": 1230
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 0,
+       "fim": 144
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "BEETLE",
+       "titulo": "Big Bad Beetleborgs",
+       "dur": 1230
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 144,
+       "fim": 288
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "BEETLE",
+       "titulo": "Big Bad Beetleborgs",
+       "dur": 1230
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 288,
+       "fim": 432
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "BEETLE",
+       "titulo": "Big Bad Beetleborgs",
+       "dur": 1230
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 432,
+       "fim": 576
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "BEETLE",
+       "titulo": "Big Bad Beetleborgs",
+       "dur": 1230
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 576,
+       "fim": 720
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 864,
+       "fim": 1008
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 1008,
+       "fim": 1152
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 17,
+       "inicio": 1152,
+       "fim": 1169
+      }
+     ]
+    },
+    {
+     "nome": "Power Rangers Zeo / Turbo",
+     "inicio": "18:00",
+     "itens": [
+      {
+       "serie": "ZEO",
+       "titulo": "Power Rangers Zeo / Turbo",
+       "dur": 1250
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 0,
+       "fim": 144
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "ZEO",
+       "titulo": "Power Rangers Zeo / Turbo",
+       "dur": 1250
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 144,
+       "fim": 288
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "ZEO",
+       "titulo": "Power Rangers Zeo / Turbo",
+       "dur": 1250
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 288,
+       "fim": 432
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "ZEO",
+       "titulo": "Power Rangers Zeo / Turbo",
+       "dur": 1250
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 432,
+       "fim": 576
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "ZEO",
+       "titulo": "Power Rangers Zeo / Turbo",
+       "dur": 1250
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 576,
+       "fim": 720
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 864,
+       "fim": 1008
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 61,
+       "inicio": 1008,
+       "fim": 1069
+      }
+     ]
+    },
+    {
+     "nome": "Noite do Goosebumps",
+     "inicio": "20:00",
+     "itens": [
+      {
+       "id": "b7AAtgU4OJw",
+       "titulo": "Goosebumps – A Garota que Gritava Monstro e mais (parte 1/3)",
+       "dur": 1210,
+       "inicio": 0,
+       "fim": 1210
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 0,
+       "fim": 144
+      },
+      {
+       "id": "b7AAtgU4OJw",
+       "titulo": "Goosebumps – A Garota que Gritava Monstro e mais (parte 2/3)",
+       "dur": 1210,
+       "inicio": 1210,
+       "fim": 2420
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 144,
+       "fim": 288
+      },
+      {
+       "id": "b7AAtgU4OJw",
+       "titulo": "Goosebumps – A Garota que Gritava Monstro e mais (parte 3/3)",
+       "dur": 1211,
+       "inicio": 2420,
+       "fim": 3631
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 288,
+       "fim": 432
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "id": "_NkxfX6ijYQ",
+       "titulo": "Goosebumps – Sorria e Morra e mais (parte 1/3)",
+       "dur": 1209,
+       "inicio": 0,
+       "fim": 1209
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 432,
+       "fim": 576
+      },
+      {
+       "id": "_NkxfX6ijYQ",
+       "titulo": "Goosebumps – Sorria e Morra e mais (parte 2/3)",
+       "dur": 1209,
+       "inicio": 1209,
+       "fim": 2418
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 576,
+       "fim": 720
+      },
+      {
+       "id": "_NkxfX6ijYQ",
+       "titulo": "Goosebumps – Sorria e Morra e mais (parte 3/3)",
+       "dur": 1209,
+       "inicio": 2418,
+       "fim": 3627
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 720,
+       "fim": 864
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "id": "zwcWfj8mJWo",
+       "titulo": "Goosebumps – Bem-vindos ao Acampamento dos Pesadelos e mais (parte 1/3)",
+       "dur": 1221,
+       "inicio": 0,
+       "fim": 1221
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 864,
+       "fim": 1008
+      },
+      {
+       "id": "zwcWfj8mJWo",
+       "titulo": "Goosebumps – Bem-vindos ao Acampamento dos Pesadelos e mais (parte 2/3)",
+       "dur": 1222,
+       "inicio": 1221,
+       "fim": 2443
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 1008,
+       "fim": 1152
+      },
+      {
+       "id": "zwcWfj8mJWo",
+       "titulo": "Goosebumps – Bem-vindos ao Acampamento dos Pesadelos e mais (parte 3/3)",
+       "dur": 1222,
+       "inicio": 2443,
+       "fim": 3665
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 1152,
+       "fim": 1296
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "id": "xy7UTwxWFWk",
+       "titulo": "Goosebumps – Episódios sobre fantasmas (parte 1/3)",
+       "dur": 1220,
+       "inicio": 0,
+       "fim": 1220
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 145,
+       "inicio": 1296,
+       "fim": 1441
+      },
+      {
+       "id": "xy7UTwxWFWk",
+       "titulo": "Goosebumps – Episódios sobre fantasmas (parte 2/3)",
+       "dur": 1221,
+       "inicio": 1220,
+       "fim": 2441
+      },
+      {
+       "id": "VhJy1wkohqA",
+       "titulo": "Intervalo – Fox Kids fim de 1999",
+       "dur": 163,
+       "inicio": 0,
+       "fim": 163
+      },
+      {
+       "id": "xy7UTwxWFWk",
+       "titulo": "Goosebumps – Episódios sobre fantasmas (parte 3/3)",
+       "dur": 1221,
+       "inicio": 2441,
+       "fim": 3662
+      },
+      {
+       "id": "VhJy1wkohqA",
+       "titulo": "Intervalo – Fox Kids fim de 1999",
+       "dur": 164,
+       "inicio": 163,
+       "fim": 327
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "id": "1eIcpm6dS5A",
+       "titulo": "Goosebumps – Diga Queijo e Morra (parte 1/1)",
+       "dur": 1223,
+       "inicio": 0,
+       "fim": 1223
+      },
+      {
+       "id": "VhJy1wkohqA",
+       "titulo": "Intervalo – Fox Kids fim de 1999",
+       "dur": 163,
+       "inicio": 327,
+       "fim": 490
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      }
+     ]
+    },
+    {
+     "nome": "Sessão Marvel – Homem de Ferro + Homem-Aranha (reprise)",
+     "inicio": "22:00",
+     "itens": [
+      {
+       "serie": "FERRO",
+       "titulo": "Homem de Ferro (1994)",
+       "dur": 1365
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 0,
+       "fim": 144
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "ARANHA",
+       "titulo": "Homem-Aranha (1994)",
+       "dur": 1210
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 144,
+       "fim": 288
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "FERRO",
+       "titulo": "Homem de Ferro (1994)",
+       "dur": 1365
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 288,
+       "fim": 432
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "serie": "ARANHA",
+       "titulo": "Homem-Aranha (1994)",
+       "dur": 1210
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 432,
+       "fim": 576
+      },
+      {
+       "id": "N-ZaPyPyC10",
+       "titulo": "Vinheta Fox Kids",
+       "dur": 5
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 720,
+       "fim": 864
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 864,
+       "fim": 1008
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 1008,
+       "fim": 1152
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 144,
+       "inicio": 1152,
+       "fim": 1296
+      },
+      {
+       "id": "CkLgYncKEuY",
+       "titulo": "Intervalo – chamadas Fox Kids 1998",
+       "dur": 145,
+       "inicio": 1296,
+       "fim": 1441
+      },
+      {
+       "id": "VhJy1wkohqA",
+       "titulo": "Intervalo – Fox Kids fim de 1999",
+       "dur": 163,
+       "inicio": 0,
+       "fim": 163
+      },
+      {
+       "id": "VhJy1wkohqA",
+       "titulo": "Intervalo – Fox Kids fim de 1999",
+       "dur": 164,
+       "inicio": 163,
+       "fim": 327
+      },
+      {
+       "id": "VhJy1wkohqA",
+       "titulo": "Intervalo – Fox Kids fim de 1999",
+       "dur": 163,
+       "inicio": 327,
+       "fim": 490
+      },
+      {
+       "id": "VhJy1wkohqA",
+       "titulo": "Intervalo – Fox Kids fim de 1999",
+       "dur": 164,
+       "inicio": 490,
+       "fim": 654
+      },
+      {
+       "id": "VhJy1wkohqA",
+       "titulo": "Intervalo – Fox Kids fim de 1999",
+       "dur": 79,
+       "inicio": 654,
+       "fim": 733
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
