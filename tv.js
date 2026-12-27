@@ -266,7 +266,8 @@ function vaiPara(canal, i) { var q = filaDe(canal); i = ((i % q.length) + q.leng
 function anotaPonto() {
   if (!atual || !atual.item || !atual.faixa.semHora || !player || !player.getVideoData) return;
   var st = estado(), d = player.getVideoData(); if ((st !== 1 && st !== 2) || !d || d.video_id !== atual.item.id) return;
-  ponto[atual.canal.numero] = { k: atual.item.id, t: Math.floor(player.getCurrentTime()) }; gravar('fila', JSON.stringify(ponto));
+  var t = Math.floor(player.getCurrentTime()), p = ponto[atual.canal.numero]; if (p && p.k === atual.item.id && t < p.t - 10) return;
+  ponto[atual.canal.numero] = { k: atual.item.id, t: t }; gravar('fila', JSON.stringify(ponto));
 }
 setInterval(function () { if (ligada) anotaPonto(); }, 5000);
 addEventListener('pagehide', anotaPonto);
@@ -306,8 +307,16 @@ function foraDoAr(p) {
 var vigia = 0, ultimoErro = null, jaTocou = false, pollAnuncio = 0;
 function aviso(txt) { var a = $('#aviso'); a.textContent = txt || ''; a.style.display = txt ? 'block' : 'none'; }
 var estado = function () { return player && player.getPlayerState ? player.getPlayerState() : -9; };
-// anúncio: o player diz "não começou" (-1) mas já está carregando conteúdo
-var emAnuncio = function () { return estado() === -1 && (player.getVideoLoadedFraction() || 0) > 0; };
+// anúncio: o player diz "não começou" (-1) ou "carregando" (3), mas o tempo está correndo
+var tempoVisto = -1, correndo = false;
+function observaAnuncio() {
+  if (!ligada || !ready || !atual || !atual.item) { tempoVisto = -1; correndo = false; return; }
+  var st = estado(), t = player.getCurrentTime() || 0;
+  correndo = (st === -1 || st === 3) && tempoVisto >= 0 && t > tempoVisto + .3 && t < tempoVisto + 3; tempoVisto = t;
+  if (correndo && !document.body.classList.contains('anuncio')) { clearTimeout(vigia); modoAnuncio(sintonia); }
+}
+setInterval(observaAnuncio, 1000);
+var emAnuncio = function () { return correndo || (estado() === -1 && (player.getVideoLoadedFraction() || 0) > 0); };
 function modoAnuncio(meu) {
   chiado(false); aviso(''); document.body.classList.add('anuncio'); clearInterval(pollAnuncio);
   pollAnuncio = setInterval(function () {
@@ -363,7 +372,7 @@ window.onYouTubeIframeAPIReady = function () {
       onReady: function () { ready = true; if (ligada) sintonizar(); },
       onStateChange: function (e) {
         if (e.data === 1) { chiado(false); jaTocou = true; }
-        if (e.data === 3) setTimeout(function () { if (estado() === 3 && ligada) chiado(true); }, 600);
+        if (e.data === 3) setTimeout(function () { if (estado() === 3 && ligada && !document.body.classList.contains('anuncio')) chiado(true); }, 600);
         if (e.data === 0) pular();
       },
       onError: function (e) { ultimoErro = e && e.data; if (atual && atual.item) { console.warn('Vídeo indisponível, pulando:', atual.item.id, atual.item.titulo); falhou(); } }
