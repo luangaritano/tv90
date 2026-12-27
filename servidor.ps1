@@ -3,7 +3,7 @@ param([int]$Porta = 9090)
 $ErrorActionPreference = 'Stop'
 $raiz = (Resolve-Path (Split-Path -Parent $MyInvocation.MyCommand.Path)).Path
 $tipos = @{ '.html' = 'text/html; charset=utf-8'; '.json' = 'application/json; charset=utf-8';
-            '.js' = 'text/javascript; charset=utf-8'; '.css' = 'text/css; charset=utf-8'; '.png' = 'image/png'; '.ico' = 'image/x-icon' }
+            '.js' = 'text/javascript; charset=utf-8'; '.css' = 'text/css; charset=utf-8'; '.png' = 'image/png'; '.svg' = 'image/svg+xml'; '.woff2' = 'font/woff2'; '.webmanifest' = 'application/manifest+json'; '.ico' = 'image/x-icon' }
 
 $l = New-Object System.Net.HttpListener
 $l.Prefixes.Add("http://localhost:$Porta/")

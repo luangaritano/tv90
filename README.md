@@ -1,8 +1,35 @@
 # TV 90
 
-TV dos anos 90 que roda no navegador: Globo, SBT, MTV, Fox Kids e Telecurso 2000, com grade por horário sincronizada com o relógio. Funciona no PC, no celular (instalável na tela inicial) e no navegador da Smart TV (controle remoto: ▲▼ canal, ◀▶ volume, OK info/guia).
+TV de tubo dos anos 90 que roda no navegador. No **modo ao vivo**, a TV vive a mesma data e hora de 28 anos atrás, com a grade publicada na época. O calendário se repete a cada 28 anos, então o dia da semana também bate.
 
-Os vídeos são incorporados do YouTube; nada é hospedado aqui.
+Funciona no PC, no celular (dá para instalar na tela inicial) e no navegador da Smart TV. Os vídeos são incorporados do YouTube; nada é hospedado aqui.
 
-- `grade.json` — a programação (gerada por `ferramentas/build_grade.py`)
-- `iniciar.bat` — roda localmente no Windows em http://localhost:9090
+## Canais
+
+2 Cultura, 3 Telecurso, 4 SBT, 5 Globo, 7 Record, 9 Manchete (RedeTV! a partir de novembro de 1999), 11 Gazeta, 13 Band, 32 MTV, 40 Cartoon, 41 Fox Kids.
+
+## Controles
+
+| Ação | PC | Smart TV |
+| --- | --- | --- |
+| Canal | ↑ ↓ ou número | ▲ ▼ ou número |
+| Volume | + − ou ← → | ◀ ▶ |
+| Informação e guia | I, G | OK, OK de novo |
+| Ao vivo ou maratona | L | verde |
+| Trocar o ano (1995 a 2000) | , e . | azul e amarelo |
+| Mexer no bombril | B ou clique na antena | |
+| Tela cheia | F | |
+
+## Arquivos
+
+- `epoca.json`: a grade real. `dias` tem 152 datas entre 1995 e 2000; cada emissora é uma lista de pares `minuto, título`, e `titulos` guarda `[nome, programa do acervo]`. Quando falta o dia exato, o app usa o mesmo dia da semana mais próximo. `remontadas` tem MTV, Cartoon, Fox Kids e Telecurso, que não saíam na programação do jornal.
+- `acervo.json`: os vídeos de cada programa. `i` = id do YouTube, `d` = duração em segundos, `p` = segundo inicial (quando um vídeo longo é dividido em episódios), `c` = já traz os comerciais da época, `a` e `dt` = ano e data da gravação. `"s": 1` faz o programa seguir em ordem.
+- `grade.json`: a grade fixa do modo maratona.
+- `tv.js`, `tv.css`, `index.html`: o aparelho.
+- `iniciar.bat`: roda no Windows em http://localhost:9090
+
+Para acrescentar um vídeo, coloque-o em `acervo.json` dentro do programa. O app prefere a gravação do próprio dia, depois a do mesmo ano.
+
+## Créditos
+
+Grades transcritas pelo blog [ÊHMB De Olho Na TV](https://ehmbdeolhonatv.blogspot.com/). Fontes DSEG, VT323, Abril Fatface e Archivo Narrow, todas com licença SIL Open Font.
