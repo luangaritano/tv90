@@ -1,6 +1,6 @@
 /* TV 90. Dois modos:
    AO VIVO   a TV vive a mesma data e hora de 28 anos atrás (ou o ano escolhido), com a grade real da época (epoca.json)
-   MARATONA  sem relógio: cada canal tem uma fila de vídeos inteiros, que começa do início, vai até o fim e lembra onde parou */
+   MARATONA  sem relógio: cada canal tem uma fila de vídeos inteiros, com intervalos comerciais da época entre eles, e lembra onde parou */
 'use strict';
 var $ = function (s) { return document.querySelector(s); };
 var DIA = 86400000, MIN = 60000;
@@ -22,11 +22,12 @@ var CANAIS = [
   { numero: 41, nome: 'FOX KIDS', remontada: 'foxkids', luz: '200,130,60' }
 ];
 var NOME_REDE = { redetv: 'REDETV!' };
-// programas do modo maratona nos canais que não existem em grade.json (chaves do acervo)
+// programas do modo maratona (chaves do acervo). Nos canais que existem em grade.json, somam-se aos de lá
 var MARATONA = {
+  4: ['chaves', 'chapolin'],
   2: ['ensaio', 'rodaviva', 'ratimbum', 'cocorico', 'castelo', 'glub', 'mundolua', 'beakman', 'xtudo', 'doug', 'tintim', 'confissoes', 'bembrasil', 'musikaos'],
   7: ['hora25', 'sertanejo', 'patetas', 'pokemon', 'elianarec', 'vicky', 'zorro', 'noteanote', 'cidadealerta', 'ratinholivre', 'barulho', 'leaolivre'],
-  9: ['usmanga', 'pantanal', 'shurato', 'campeoes', 'samurai', 'jaspion', 'yuyu', 'cdz', 'sailor', 'jmanchete', 'xica', 'cameramanchete', 'herois', 'sessaoanimada', 'classicosmanchete'],
+  9: ['usmanga', 'pantanal', 'shurato', 'campeoes', 'samurai', 'jaspion', 'yuyu', 'cdz', 'sailor', 'jmanchete', 'xica', 'cameramanchete', 'clubecrianca', 'herois', 'sessaoanimada', 'classicosmanchete'],
   11: ['mesaredonda', 'mulheres', 'cliptrip', 'cntjornal', 'urgente190', 'kfouri', 'r_gazeta'],
   13: ['amaury', 'gordomagro', 'caverna', 'esportetotal', 'dbz', 'laranjalima', 'supermarket', 'programah', 'bandkids', 'r_band'],
   40: ['dbz', 'tomjerry', 'flintstones', 'corrida', 'scooby', 'thundercats', 'speed', 'classicoscn', 'cartooncartoons']
@@ -161,8 +162,9 @@ function emPartes(id) {
 function comercial(f, resta) {
   if (!f.coms) f.coms = ordem('i_' + f.rede, f); var l = f.coms; if (!l.length) return null;
   var h = sorteio(Math.floor(f.ini / MIN) + f.nCom++ * 977), x = l[h % Math.min(l.length, 9)]; if (ruins[x.i]) x = l[(h + 1) % l.length];
-  var n = Math.max(1, Math.floor(x.d / INTERVALO)), ini = (h >>> 9) % n * INTERVALO;
-  return { id: x.i, dur: Math.max(5, Math.min(INTERVALO, x.d - ini, resta)), inicio: ini, titulo: x.t, comercial: 1, para: 1 };
+  var n = Math.max(1, Math.floor(x.d / INTERVALO)), ini = (h >>> 9) % n * INTERVALO, teto = Math.min(INTERVALO, resta), certo = 0;
+  if (x.b) { ini = x.b[(h >>> 9) % Math.max(1, x.b.length - 4)]; x.b.concat(x.d).forEach(function (c) { if (c > ini && c - ini <= teto) certo = c - ini; }); }     // para entre dois anúncios
+  return { id: x.i, dur: certo >= 20 ? certo : Math.max(5, Math.min(teto, x.d - ini)), inicio: ini, titulo: x.t, comercial: 1, para: 1 };
 }
 function partesDe(f, x) { return !x.c && x.d > LONGO && f.temCom ? Math.ceil(x.d / 1800) : 1; }
 function duracao(f, x) { return x.d + (partesDe(f, x) - 1) * INTERVALO; }
@@ -235,7 +237,12 @@ var MUITO_LONGO = 9000;                          // fitas de mais de 2h30 ficam 
 function filaDe(canal) {
   if (filas[canal.numero]) return filas[canal.numero];
   var grupos = [], visto = {}, v = velha[canal.numero], longos = [];
-  function novo(g, id, dur, titulo, prog) { if (visto[id] || !(dur >= 60)) return; visto[id] = 1; var x = { id: id, dur: dur, inicio: 0, titulo: titulo.replace(/ \((?:parte )?\d+\/\d+\)$/, '').replace(/ – bloco \d+\/\d+$/, ''), prog: prog || '' }; (dur > MUITO_LONGO ? longos : g).push(x); }
+  function novo(g, id, dur, titulo, prog, ini, para) { var k = id + (ini ? '@' + ini : ''); if (visto[k] || !(dur >= 60)) return; visto[k] = 1; var x = { k: k, id: id, dur: dur, inicio: ini || 0, para: para ? 1 : 0, titulo: titulo.replace(/ \((?:parte )?\d+\/\d+\)$/, '').replace(/ – bloco \d+\/\d+$/, ''), prog: prog || '' }; (dur > MUITO_LONGO ? longos : g).push(x); }
+  function doAcervo(chave) {
+    var g = [], p = ACERVO[chave], l = listaDe(chave), fim = {}; l.forEach(function (x) { fim[x.i] = Math.max(fim[x.i] || 0, (x.p || 0) + x.d); });
+    l.forEach(function (x) { if (p.e) novo(g, x.i, x.d, x.t, p.n, x.p, 1); else novo(g, x.i, fim[x.i], x.t, p.n); }); grupos.push(g);          // p.e: cada parte é um episódio e entra sozinha
+  }
+  (MARATONA[canal.numero] || []).forEach(doAcervo);
   if (v) (v.faixas || [v]).forEach(function (f) {
     var g = [], fim = {};
     f.itens.forEach(function (it) { if (it.id) fim[it.id] = Math.max(fim[it.id] || 0, (it.inicio || 0) + it.dur); });
@@ -245,29 +252,56 @@ function filaDe(canal) {
     });
     grupos.push(g);
   });
-  else MARATONA[canal.numero].forEach(function (chave) {
-    var g = [], l = listaDe(chave), fim = {}; l.forEach(function (x) { fim[x.i] = Math.max(fim[x.i] || 0, (x.p || 0) + x.d); });
-    l.forEach(function (x) { novo(g, x.i, fim[x.i], x.t, ACERVO[chave].n); }); grupos.push(g);
-  });
   // espalha os programas pela fila toda, sem mexer na ordem interna de cada um
   var q = []; grupos.forEach(function (g, a) { g.forEach(function (x, j) { q.push({ x: x, o: (j + .5) / g.length, a: a }); }); });
   q.sort(function (m, n) { return m.o - n.o || m.a - n.a; });
-  return filas[canal.numero] = q.map(function (y) { return y.x; }).concat(longos);
+  return filas[canal.numero] = comIntervalos(canal, q.map(function (y) { return y.x; }).concat(longos));
 }
-function ondeParou(canal) { var q = filaDe(canal), p = ponto[canal.numero]; if (p) for (var i = 0; i < q.length; i++) if (q[i].id === p.k) return i; return 0; }
+// ---- intervalos comerciais da maratona ----
+var RESPIRO = 900;                               // pelo menos 15 minutos de programa entre um intervalo e outro
+var semAcento = function (t) { return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); };
+// blocos de comerciais da emissora: gravações curtas inteiras, ou pedaços das longas cortados entre dois anúncios
+function blocosDe(rede) {
+  var l = (ACERVO['i_' + rede] || {}).v || [], certos = [], brutos = [], daEpoca = l.filter(function (x) { return !x.a || (x.a >= 1994 && x.a <= ANO_MAX); });
+  (daEpoca.length ? daEpoca : l).forEach(function (x) {
+    function bloco(lista, ini, dur, para) { lista.push({ id: x.i, inicio: ini, dur: dur, para: para, comercial: 1, titulo: x.t, tema: semAcento(x.t) }); }
+    if (x.b) { var a = x.b[0]; x.b.concat(x.d).forEach(function (c) { if (c - a < 110) return; if (c - a <= 260) bloco(certos, a, c - a, 1); a = c; }); }
+    else if (x.d <= 330) bloco(certos, 0, x.d, 0);
+    else for (var n = Math.round(x.d / 150), i = 0; i < n; i++) bloco(brutos, Math.round(i * x.d / n), Math.round(x.d / n), 1);
+  });
+  var r = certos.length >= 12 ? certos : certos.concat(brutos);
+  return r.map(function (b, i) { return { b: b, o: sorteio(i * 7919 + 13) }; }).sort(function (m, n) { return m.o - n.o; }).map(function (y) { return y.b; });
+}
+// palavra que liga o programa aos intervalos gravados durante ele (Chaves, Hakusho, Cavaleiros...)
+function temaDe(prog) { return semAcento(prog || '').split(/[^a-z0-9]+/).filter(function (p) { return p.length > 4 && !/^(manchete|globo|programa|classicos|jornal)$/.test(p); }).sort(function (a, b) { return b.length - a.length; })[0]; }
+function comIntervalos(canal, lista) {
+  var blocos = blocosDe(canal.remontada || canal.redes[0]), out = [], acum = 0, geral = 0, vez = {}, porTema = {}, temC = {}, ultimo = '';
+  Object.keys(ACERVO).forEach(function (c) { (ACERVO[c].v || []).forEach(function (x) { if (x.c) temC[x.i] = 1; }); });
+  lista.forEach(function (x, i) {
+    x.n = i + 1; out.push(x); if (temC[x.id]) { acum = 0; return; }                          // gravação que já traz os comerciais
+    acum += x.dur; if (!blocos.length || acum < RESPIRO || i === lista.length - 1) return; acum = 0;
+    var tema = temaDe(x.prog), l, b; if (tema && !porTema[tema]) porTema[tema] = blocos.filter(function (y) { return y.tema.indexOf(tema) >= 0; });
+    l = tema && porTema[tema]; vez[tema] = (vez[tema] || 0) + 1;
+    b = l && l.length && vez[tema] % 2 ? l[(vez[tema] >> 1) % l.length] : blocos[geral++ % blocos.length]; if (b.id === ultimo && blocos.length > 1) b = blocos[geral++ % blocos.length]; ultimo = b.id;
+    out.push({ k: 'c|' + x.k, id: b.id, dur: b.dur, inicio: b.inicio, para: b.para, comercial: 1, titulo: b.titulo });
+  });
+  out.total = lista.length; return out;
+}
+function programaDepois(q, i) { for (var n = 1; n <= q.length; n++) { var x = q[(i + n) % q.length]; if (!x.comercial) return x; } return q[i]; }
+function ondeParou(canal) { var q = filaDe(canal), p = ponto[canal.numero]; if (p) for (var i = 0; i < q.length; i++) if (q[i].k === p.k) return i; return 0; }
 function posicaoFila(canal) {
   var q = filaDe(canal), i = ondeParou(canal), n = 0, p = ponto[canal.numero]; if (!q.length) return null;
   while (ruins[q[i].id]) { if (n++ > q.length) return null; i = (i + 1) % q.length; }
-  var t = p && p.k === q[i].id ? p.t : 0;
-  return { canal: canal, faixa: { nome: q[i].prog || q[i].titulo, rede: canal.remontada || canal.redes[0], semHora: 1 }, item: q[i], i: i, offset: t > 8 ? t - 3 : 0 };
+  var t = p && p.k === q[i].k ? p.t : 0;
+  return { canal: canal, faixa: { nome: q[i].comercial ? 'Intervalo comercial' : q[i].prog || q[i].titulo, rede: canal.remontada || canal.redes[0], semHora: 1 }, item: q[i], i: i, offset: t > 8 ? t - 3 : 0 };
 }
-function vaiPara(canal, i) { var q = filaDe(canal); i = ((i % q.length) + q.length) % q.length; ponto[canal.numero] = { k: q[i].id, t: 0 }; }
+function vaiPara(canal, i) { var q = filaDe(canal); i = ((i % q.length) + q.length) % q.length; ponto[canal.numero] = { k: q[i].k, t: 0 }; }
 // anota o segundo em que o canal está; só vale com o vídeo certo na tela (anúncio não conta)
 function anotaPonto() {
   if (!atual || !atual.item || !atual.faixa.semHora || !player || !player.getVideoData) return;
   var st = estado(), d = player.getVideoData(); if ((st !== 1 && st !== 2) || !d || d.video_id !== atual.item.id) return;
-  var t = Math.floor(player.getCurrentTime()), p = ponto[atual.canal.numero]; if (p && p.k === atual.item.id && t < p.t - 10) return;
-  ponto[atual.canal.numero] = { k: atual.item.id, t: t }; gravar('fila', JSON.stringify(ponto));
+  var t = Math.floor(player.getCurrentTime() - atual.item.inicio), p = ponto[atual.canal.numero]; if (t < 0 || p && p.k === atual.item.k && t < p.t - 10) return;
+  ponto[atual.canal.numero] = { k: atual.item.k, t: t }; gravar('fila', JSON.stringify(ponto));
 }
 setInterval(function () { if (ligada) anotaPonto(); }, 5000);
 addEventListener('pagehide', anotaPonto);
@@ -426,11 +460,12 @@ function mostraCanal() {
   clearTimeout(osdTimer); osdTimer = setTimeout(function () { $('#osdCh').style.display = 'none'; }, 3500); mostraInfo(5000);
 }
 function seguinte(canal, f) { var g = faixaNoAr(canal, f.fimR + 1000); return g ? fmt(g.iniR) + ' ' + esc(g.nome) : ''; }
-function nomeNaFila(x) { return x.prog && x.titulo.toLowerCase().indexOf(x.prog.toLowerCase()) < 0 ? x.prog + ', ' + x.titulo : x.titulo; }
+function nomeNaFila(x) { return x.comercial ? 'Intervalo comercial' : x.prog && x.titulo.toLowerCase().indexOf(x.prog.toLowerCase()) < 0 ? x.prog + ', ' + x.titulo : x.titulo; }
 function infoFila(c, p) {
-  var q = filaDe(c), x = p.item, vale = atual && atual.item === x && estado() >= 1 && player.getVideoData().video_id === x.id, t = vale ? player.getCurrentTime() : p.offset, d = (vale && player.getDuration()) || x.dur;
-  return '<b>' + esc(x.prog || x.titulo) + '</b>' + (x.prog && x.prog.toLowerCase() !== x.titulo.toLowerCase() ? '<br><span class="fraca">' + esc(x.titulo) + '</span>' : '') + '<br>' + relogioDe(t) + ' de ' + relogioDe(d) + ' · vídeo ' + (p.i + 1) + ' de ' + q.length +
-    '<br>A seguir: ' + esc(nomeNaFila(q[(p.i + 1) % q.length])) + '<div class="bar"><i style="width:' + Math.min(100, Math.max(1, t / d * 100)).toFixed(1) + '%"></i></div>';
+  var q = filaDe(c), x = p.item, vale = atual && atual.item === x && estado() >= 1 && player.getVideoData().video_id === x.id, t = vale ? Math.max(0, player.getCurrentTime() - x.inicio) : p.offset, d = (vale && !x.para && player.getDuration()) || x.dur, depois = '<br>A seguir: ' + esc(nomeNaFila(programaDepois(q, p.i)));
+  if (x.comercial) return '<b>Intervalo comercial</b><br><span class="fraca">' + esc(x.titulo) + '</span>' + depois + '<div class="bar"><i style="width:' + Math.min(100, Math.max(1, t / d * 100)).toFixed(1) + '%"></i></div>';
+  return '<b>' + esc(x.prog || x.titulo) + '</b>' + (x.prog && x.prog.toLowerCase() !== x.titulo.toLowerCase() ? '<br><span class="fraca">' + esc(x.titulo) + '</span>' : '') + '<br>' + relogioDe(t) + ' de ' + relogioDe(d) + ' · vídeo ' + x.n + ' de ' + q.total + depois +
+    '<div class="bar"><i style="width:' + Math.min(100, Math.max(1, t / d * 100)).toFixed(1) + '%"></i></div>';
 }
 function mostraInfo(ms) {
   var c = CANAIS[idx], p = posicao(c); if (!p || p.faixa.fora === 2) { $('#info').style.display = 'none'; return; }
@@ -496,16 +531,18 @@ function topoDoGuia(vivo, data) {
   CANAIS.forEach(function (k, i) { h += '<button data-c="' + i + '" class="' + (i === guiaCanal ? 'sel' : '') + '"><b>' + k.numero + '</b>' + esc(nomeCanal(k, noAr(k))) + '</button>'; });
   return h + '</div>';
 }
+// o que o guia lista: o que está no ar e os próximos programas, sem os intervalos
+function listaDoGuia(q, i0) { var l = [i0]; for (var n = 1; n < q.length && l.length < NA_LISTA; n++) { var i = (i0 + n) % q.length; if (!q[i].comercial) l.push(i); } return l; }
 function guiaDaFila() {
   var c = CANAIS[guiaCanal], q = filaDe(c), p = posicaoFila(c), h = topoDoGuia(false, 'Maratona<br>sem horário'); if (!p) { $('#guide').innerHTML = h + '</div>'; return; }
   h += '<div class="colunas daFila"><div><h2>' + esc(nomeCanal(c, p.faixa)) + '</h2><ul class="lista fila">';
-  for (var n = 0; n < Math.min(NA_LISTA, q.length); n++) {
-    var i = (p.i + n) % q.length, x = q[i];
+  listaDoGuia(q, p.i).forEach(function (i, n) {
+    var x = q[i];
     h += '<li class="' + (n ? '' : 'agora') + (n === focoGuia && MODO === 'tv' ? ' foco' : '') + '"><button data-v="' + i + '"><time>' + (n ? tempoDe(x.dur) : p.offset ? relogioDe(p.offset) : 'agora') + '</time><span>' + esc(nomeNaFila(x)) + '</span></button></li>';
-  }
+  });
   h += '</ul></div><div class="destaques"><h3>Nos outros canais</h3>';
   CANAIS.forEach(function (k, i) { if (i === guiaCanal) return; var o = posicaoFila(k); if (!o) return; h += '<button data-c="' + i + '" data-ir="1"><time>' + k.numero + '</time><span>' + esc(nomeNaFila(o.item)) + '<small>' + (o.offset ? 'parou em ' + relogioDe(o.offset) + ' de ' + relogioDe(o.item.dur) : esc(nomeCanal(k, o.faixa)) + ', do início') + '</small></span></button>'; });
-  $('#guide').innerHTML = h + '</div></div><p class="nota">Cada vídeo começa do início e vai até o fim. ' + (MODO === 'tv' ? 'Use ▲ ▼ e OK para ir direto a um vídeo.' : 'Escolha um vídeo da lista para ir direto a ele.') + ' O canal continua daqui da próxima vez. ' + q.length + ' vídeos neste canal' + (q.length > NA_LISTA ? '; a lista mostra os próximos ' + NA_LISTA : '') + '.</p></div>';
+  $('#guide').innerHTML = h + '</div></div><p class="nota">Cada vídeo começa do início e vai até o fim, com intervalos da época entre eles. ' + (MODO === 'tv' ? 'Use ▲ ▼ e OK para ir direto a um vídeo.' : 'Escolha um vídeo da lista para ir direto a ele.') + ' O canal continua daqui da próxima vez. ' + q.total + ' vídeos neste canal' + (q.total > NA_LISTA ? '; a lista mostra os próximos ' + NA_LISTA : '') + '.</p></div>';
 }
 function tocaDaFila(i) { fechaGuia(); vaiPara(CANAIS[guiaCanal], i); atual = null; if (!ligada) { idx = guiaCanal; return ligar(); } trocar(guiaCanal); }
 function desenhaGuia() {
@@ -605,9 +642,9 @@ document.addEventListener('keydown', function (e) {
     var g = $('#guide');
     if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); guiaCanal = (guiaCanal + (e.key === 'ArrowRight' ? 1 : -1) + CANAIS.length) % CANAIS.length; focoGuia = 0; return desenhaGuia(); }
     if (modo !== 'vivo' && MODO === 'tv') {                // na TV, ▲ ▼ escolhem o vídeo da fila e OK toca
-      var q = filaDe(CANAIS[guiaCanal]), dir = e.key === 'ArrowDown' ? 1 : e.key === 'ArrowUp' ? -1 : 0;
-      if (dir) { e.preventDefault(); focoGuia = Math.max(0, Math.min(Math.min(NA_LISTA, q.length) - 1, focoGuia + dir)); var y = g.scrollTop; desenhaGuia(); g.scrollTop = y; var li = $('.fila .foco'); if (li && li.scrollIntoView) li.scrollIntoView({ block: 'nearest' }); return; }
-      if (ok && focoGuia) { e.preventDefault(); return tocaDaFila(posicaoFila(CANAIS[guiaCanal]).i + focoGuia); }
+      var q = filaDe(CANAIS[guiaCanal]), lg = listaDoGuia(q, posicaoFila(CANAIS[guiaCanal]).i), dir = e.key === 'ArrowDown' ? 1 : e.key === 'ArrowUp' ? -1 : 0;
+      if (dir) { e.preventDefault(); focoGuia = Math.max(0, Math.min(lg.length - 1, focoGuia + dir)); var y = g.scrollTop; desenhaGuia(); g.scrollTop = y; var li = $('.fila .foco'); if (li && li.scrollIntoView) li.scrollIntoView({ block: 'nearest' }); return; }
+      if (ok && focoGuia) { e.preventDefault(); return tocaDaFila(lg[focoGuia]); }
     }
     if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); g.scrollTop += (e.key === 'ArrowDown' ? 1 : -1) * g.clientHeight * .4; return; }
     if (ok && !noBotao) { e.preventDefault(); fechaGuia(); if (!ligada) ligar(); if (guiaCanal !== idx) trocar(guiaCanal); return; }
